@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-01T03:31+05:30",
+  "fetched_at": "2026-12-01T03:46+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -224,7 +224,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-01T03:31+05:30",
+  "fetched_at": "2026-12-01T03:46+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -779,7 +779,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-01T03:31+05:30",
+  "fetched_at": "2026-12-01T03:46+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1349,47 +1349,47 @@
     "detail": {
      "uses": [
       {
-       "use": "Capital Expense",
-       "cr": 231.78
+       "cr": 231.78,
+       "use": "Capital Expense"
       },
       {
-       "use": "Working Capital",
-       "cr": 165.95
+       "cr": 165.95,
+       "use": "Working Capital"
       }
      ],
      "years": [
       {
-       "y": "FY24",
-       "income": 248,
-       "pat": 15.1,
-       "ebitda": 22.39,
-       "net_worth": 55.42,
-       "debt": 22.86,
        "assets": 94.52,
+       "debt": 22.86,
+       "ebitda": 22.39,
+       "income": 248,
+       "net_worth": 55.42,
+       "pat": 15.1,
+       "roce": null,
        "roe": 27.25,
-       "roce": null
+       "y": "FY24"
       },
       {
-       "y": "FY25",
-       "income": 273.16,
-       "pat": 46.65,
-       "ebitda": 66.69,
-       "net_worth": 102.04,
-       "debt": 20.7,
        "assets": 172.12,
+       "debt": 20.7,
+       "ebitda": 66.69,
+       "income": 273.16,
+       "net_worth": 102.04,
+       "pat": 46.65,
+       "roce": null,
        "roe": 45.72,
-       "roce": null
+       "y": "FY25"
       },
       {
-       "y": "FY26",
-       "income": 419.65,
-       "pat": 95.71,
-       "ebitda": 133.05,
-       "net_worth": 205.33,
-       "debt": 117.42,
        "assets": 395.2,
+       "debt": 117.42,
+       "ebitda": 133.05,
+       "income": 419.65,
+       "net_worth": 205.33,
+       "pat": 95.71,
+       "roce": 79.31,
        "roe": 75.21,
-       "roce": 79.31
+       "y": "FY26"
       }
      ]
     }
