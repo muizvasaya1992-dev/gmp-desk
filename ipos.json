@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T12:45+05:30",
+  "generated_at": "2026-11-30T13:01+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-11-30T10:48+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-11-30T12:45+05:30",
+    "nse_ok_at": "2026-11-30T13:01+05:30",
     "bse_ok_at": "2026-11-30T10:53+05:30"
   },
   "ipos": [
@@ -1933,11 +1933,13 @@
       "size_cr": 110.0,
       "open": "2026-10-27",
       "close": "2026-10-29",
-      "boa": null,
+      "boa": "2026-10-30",
       "listing": "2026-11-03",
       "anchor": null,
       "rating": null,
-      "sub": null,
+      "sub": {
+        "total": 1.17
+      },
       "updated_on": "2026-10-22T18:00",
       "exchange": "BSE SME",
       "registrar": null,
@@ -1947,6 +1949,13 @@
       "bse_ipo_no": "8061",
       "official": true,
       "price_low": 194,
+      "tracker_rating": 1,
+      "sub_basis": "Tracker C",
+      "sub_asof": null,
+      "gmp_watch": {
+        "sources": 1,
+        "at": "2026-11-03T09:33"
+      },
       "gmp_sources": [],
       "gmp_history": [],
       "gmp": null,
@@ -4054,14 +4063,14 @@
       "segment": "SME",
       "sub": {
         "qib": 1.28,
-        "nii": 1.32,
-        "bnii": 1.22,
-        "snii": 1.52,
-        "retail": 5.45,
-        "total": 2.06
+        "nii": 1.35,
+        "bnii": 1.24,
+        "snii": 1.57,
+        "retail": 5.53,
+        "total": 2.08
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-11-30T12:42",
+      "sub_asof": "2026-11-30T12:57",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Equirus Capital Limited (formerly known as Equirus Capital Private Limited) and JM Financial Limited"
@@ -4201,12 +4210,21 @@
           "snii": 1.52,
           "retail": 5.45,
           "total": 2.06
+        },
+        {
+          "at": "2026-11-30T13:01+05:30",
+          "qib": 1.28,
+          "nii": 1.35,
+          "bnii": 1.24,
+          "snii": 1.57,
+          "retail": 5.53,
+          "total": 2.08
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 10474048.0,
-      "updated_on": "2026-11-30T12:45+05:30",
+      "updated_on": "2026-11-30T13:01+05:30",
       "bse_ipo_no": "8097",
       "reservation_detail": {
         "anchor": {
@@ -4385,7 +4403,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 3600000.0,
-      "updated_on": "2026-11-30T12:45+05:30",
+      "updated_on": "2026-11-30T13:01+05:30",
       "reservation": {
         "nii": 50.04,
         "retail": 49.96
@@ -4524,7 +4542,7 @@
       "series": "SME",
       "nse_status": "Forthcoming",
       "shares_offered": 3000000.0,
-      "updated_on": "2026-11-30T12:45+05:30",
+      "updated_on": "2026-11-30T13:01+05:30",
       "tracker_rating": 3,
       "reservation_detail": {
         "nii": {
@@ -4646,7 +4664,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 27000000.0,
-      "updated_on": "2026-11-30T12:45+05:30",
+      "updated_on": "2026-11-30T13:01+05:30",
       "bse_ipo_no": "8102",
       "gmp_sources": [],
       "gmp_history": [],
@@ -4695,7 +4713,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 7276981.0,
-      "updated_on": "2026-11-30T12:45+05:30",
+      "updated_on": "2026-11-30T13:01+05:30",
       "bse_ipo_no": "8100",
       "tracker_rating": 3,
       "uses": [
@@ -4811,7 +4829,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 76203006.0,
-      "updated_on": "2026-11-30T12:45+05:30",
+      "updated_on": "2026-11-30T13:01+05:30",
       "bse_ipo_no": "8105",
       "tracker_rating": 1,
       "uses": [
@@ -5103,7 +5121,7 @@
       "size_cr": 35.64,
       "tracker_rating": 1,
       "sub": {
-        "total": 0.84
+        "total": 0.8
       },
       "sub_basis": "Tracker C",
       "sub_asof": null,
@@ -5172,7 +5190,6 @@
       "price": 657,
       "segment": "MAIN",
       "size_cr": 2830.79,
-      "tracker_rating": 4,
       "uses": [
         {
           "cr": 2830.79,
@@ -5259,15 +5276,15 @@
       },
       "tracker_rating": 1,
       "sub": {
-        "retail": 5.45,
-        "nii": 1.32,
-        "bnii": 1.22,
-        "snii": 1.52,
+        "retail": 5.52,
+        "nii": 1.35,
+        "bnii": 1.24,
+        "snii": 1.56,
         "qib": 1.28,
-        "total": 2.06
+        "total": 2.08
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-11-30T12:43",
+      "sub_asof": "2026-11-30T12:57",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -5392,7 +5409,7 @@
       "price": 473,
       "segment": "MAIN",
       "size_cr": 1112.6,
-      "tracker_rating": 3,
+      "tracker_rating": 1,
       "uses": [
         {
           "cr": 509.85,
