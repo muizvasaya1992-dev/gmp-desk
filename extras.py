@@ -26,6 +26,9 @@ CSS_X = """<style>
 .art h2{margin-top:26px}.art li{margin:4px 0}.lh{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px;margin:14px 0}
 .lh a{display:block;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;text-decoration:none;color:var(--ink)}.lh a b{display:block;color:var(--blue);margin-bottom:4px}.lh a span{font-size:14px;color:var(--muted)}
 .mini{font-size:14px;color:var(--muted)}
+.art ul.list.plain{display:block}
+.art ul.list.plain li{padding:7px 0;border-bottom:1px solid var(--line)}
+.art ul.list.plain li:last-child{border-bottom:0}
 .ups{list-style:none;margin:0;padding:0}
 .ups li{border-left:3px solid var(--line);padding:0 0 16px 16px;margin:0;position:relative}
 .ups li:last-child{padding-bottom:0}
@@ -608,10 +611,180 @@ def learn_pages():
     return [("learn", hub)] + out
 
 
+# ------------------------------------------------------------------ about, privacy and terms
+# Who runs the site. A named owner is the strongest signal to a human reviewer that this is a real
+# publication and not a throwaway domain. Set OWNER to "" to leave the site anonymous.
+OWNER = "Muiz Vasaya"
+CONTACT = "contactiposhop@yahoo.com"
+
+
+def _mail(label=None):
+    return f'<a href="mailto:{CONTACT}">{esc(label or CONTACT)}</a>'
+
+
+def lp_about(ds=None, root=None):
+    run_by = (f"IPO Shop is written and run by {esc(OWNER)}, one person, in India."
+              if OWNER else "IPO Shop is written and run by one person in India.")
+    body = f'''<p class="lead">A free, independent record of every IPO in India: the dates, the price band,
+the lot size, how far it has been subscribed, the grey market premium, the allotment and the listing.</p>
+<article class="card art">
+<h2>Who runs this site</h2>
+<p>{run_by} It began as a way to keep track of IPO dates without wading through
+advertising, and it is kept up because other people found it useful. There is no company behind it,
+no investors and no staff.</p>
+<p>You can reach the site at {_mail()}. Every message is read.</p>
+
+<h2>What this site does not do</h2>
+<p>This matters more than what it does, so it is first:</p>
+<ul class="list plain">
+<li><b>We never ask you for money.</b> Every page is free. There is no subscription, no paid tier and no
+payment page anywhere on this site.</li>
+<li><b>We never ask for your bank, demat, card or UPI details,</b> your PAN, your Aadhaar or your broker
+password. No page on this site has a field for any of them. If something claiming to be IPO Shop asks you
+for these, it is not us.</li>
+<li><b>We do not take IPO applications.</b> You apply through your own bank or broker. We cannot apply on
+your behalf and would never offer to.</li>
+<li><b>We do not sell tips, allotment guarantees or paid groups,</b> and we have no "VIP" channel. Anyone
+promising guaranteed IPO allotment is lying, whoever they claim to be.</li>
+<li><b>We do not give investment advice.</b> We publish facts and label clearly the few numbers that are
+estimates.</li>
+</ul>
+
+<h2>Where the numbers come from</h2>
+<ul class="list plain">
+<li><b>Dates, price band, lot size, issue size and subscription</b> come from the exchanges, NSE and BSE.</li>
+<li><b>Grey market premium</b> is unofficial. It is not published by the exchanges or regulated by SEBI.
+We read it from public trackers and show when each figure was last checked. Where no tracker reports a
+premium, the page says so rather than showing a guess.</li>
+<li><b>Listing results</b> are the real first-day close, recorded after the fact.</li>
+<li><b>News headlines</b> are the headline, publisher and date from publishers\' own RSS feeds, and every
+link goes to the publisher\'s own page. We do not copy article text.</li>
+</ul>
+<p>Data is refreshed through the day on weekdays. Every page shows when its figures were last updated, so
+you can judge for yourself how fresh they are.</p>
+
+<h2>When we are wrong</h2>
+<p>Exchange feeds change format, trackers disagree and sometimes a number is simply wrong. If you spot a
+mistake, write to {_mail()} with the IPO\'s name and what looks wrong. Corrections are made the same day
+where possible. We would rather show nothing than show a number we cannot stand behind.</p>
+
+<h2>How it is paid for</h2>
+<p>It is not. The site is built on free hosting and costs almost nothing to run. There are no adverts,
+no affiliate links to brokers, and no paid placements. No IPO has ever paid to appear here or to be
+described in a particular way.</p>
+</article>
+<section class="card"><h2>Read next</h2><div class="lh">
+<a href="/privacy/"><b>Privacy</b><span>What we collect, which is almost nothing</span></a>
+<a href="/terms/"><b>Terms and disclaimer</b><span>What this site is and is not</span></a>
+<a href="/learn/"><b>Learn</b><span>How IPOs work, in plain English</span></a>
+</div></section>'''
+    faqs = [("Is IPO Shop a broker?",
+             "No. We are an information website. We cannot apply for an IPO on your behalf and we never handle money or shares."),
+            ("Does IPO Shop charge anything?",
+             "No. Every page is free and there is no paid version. We never ask for payment or for bank, card or demat details."),
+            ("Is the grey market premium official?",
+             "No. GMP is an unofficial price from informal markets. It is not published by NSE, BSE or SEBI, it changes quickly, and it often differs from the actual listing price.")]
+    return shell("about", "About IPO Shop: who runs it and where the data comes from",
+                 "About IPO Shop",
+                 "IPO Shop is a free, independent IPO information site for India. Who runs it, where the data comes from, and what we never do.",
+                 body, faqs, ld_type="AboutPage")
+
+
+def lp_privacy(ds=None, root=None):
+    body = f'''<p class="lead">The short version: there are no accounts, no sign-up and no tracking across
+other websites. We do not want your personal details and have built the site so it does not need them.</p>
+<article class="card art">
+<h2>What we collect</h2>
+<p>No accounts exist on this site, so there is nothing to sign up for and nothing to log in to. We hold no
+name, email address, phone number or financial detail about you, because no page asks for one.</p>
+<p>We count page visits with Cloudflare Web Analytics. It does not set cookies, does not use a device
+fingerprint and does not follow visitors from one website to another. It tells us how many people opened a
+page, which pages are read and roughly which country a visit came from. It cannot tell us who you are.</p>
+
+<h2>What stays on your own device</h2>
+<p>Two things are saved in your browser\'s own storage and never sent to us:</p>
+<ul class="list plain">
+<li><b>Your watchlist.</b> The IPOs you star are stored on your device only. Clearing your browser data
+clears the list, and it does not follow you to another phone or computer.</li>
+<li><b>Light or dark mode.</b> Your choice of theme, so the site opens the way you left it.</li>
+</ul>
+
+<h2>Email</h2>
+<p>If you write to {_mail()}, we have your message and your email address because you sent them. They are
+used to reply and nothing else: never added to a mailing list, never sold, never passed to anyone. Please
+do not send card, bank, demat or UPI details. We never need them and would delete them.</p>
+
+<h2>Other websites</h2>
+<p>Pages link out to the exchanges, to registrars, to offer documents and to news publishers. Once you
+follow a link you are on someone else\'s site under their rules, and we have no control over what they
+collect. Our WhatsApp channel is run by WhatsApp: following a channel does not reveal your number to us.</p>
+
+<h2>Children</h2>
+<p>This site is written for adults and a demat account cannot be opened without a PAN. We do not knowingly
+collect anything from children.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date below changes with it. Questions about privacy go to {_mail()}.</p>
+</article>
+<p class="mini">Last reviewed {LAST_REVIEWED}.</p>'''
+    return shell("privacy", "Privacy at IPO Shop", "Privacy",
+                 "IPO Shop has no accounts and collects no personal data. What the site stores, what stays on your device, and who we never share anything with.",
+                 body)
+
+
+def lp_terms(ds=None, root=None):
+    body = f'''<p class="lead">IPO Shop publishes facts about IPOs. It does not give advice, and nothing
+here should be read as a recommendation to apply for an IPO or to stay away from one.</p>
+<article class="card art">
+<h2>Not investment advice</h2>
+<p>We are not a SEBI-registered investment adviser, research analyst, broker or merchant banker. Nothing on
+this site is a recommendation, and nothing here is tailored to your circumstances, because we know nothing
+about them. Before you apply for any IPO, read the company\'s offer document, the RHP, which is linked on
+every IPO page, and decide for yourself or ask someone qualified to advise you.</p>
+
+<h2>Grey market premium</h2>
+<p>GMP is unofficial. It comes from informal markets that are not regulated by SEBI or reported by the
+exchanges, the figures circulating at any moment often disagree with each other, and they can change within
+hours. A high premium is not a promise of a listing gain, and shares frequently list below it. We show GMP
+because readers look for it and because showing it with its limitations stated is better than leaving them
+to find it somewhere that does not. Treat it as gossip with a number attached.</p>
+
+<h2>Accuracy</h2>
+<p>We take the data from the exchanges and check it where we can, but figures can be delayed, missing or
+wrong, and a page may be out of date by the time you read it. Every page shows when it was last updated.
+The exchange, the registrar and the offer document are the authority; this site is not. Please tell us at
+{_mail()} if something looks wrong.</p>
+
+<h2>Your own decisions</h2>
+<p>Investing in shares carries risk, including the loss of the amount invested. IPOs can and do list below
+their issue price. What you decide to do with your money is your decision and your responsibility, and we
+accept no liability for any loss arising from the use of this site.</p>
+
+<h2>Using what is here</h2>
+<p>You are welcome to read, print and share these pages and to link to them. Please do not scrape the site
+wholesale or republish it as your own. If you want to use the data for something, write to {_mail()} and
+ask: the answer is usually yes.</p>
+
+<h2>Impersonation</h2>
+<p>IPO Shop lives at <b>iposhop.in</b> and nowhere else. We have one email address, {_mail()}, and one
+WhatsApp channel, linked from the contact page. We will never contact you first asking for money, for
+account details or for a payment to secure an allotment. Anyone doing so while using this name is not us,
+and we would be glad to know about it.</p>
+</article>
+<p class="mini">Last reviewed {LAST_REVIEWED}.</p>'''
+    faqs = [("Is IPO Shop SEBI registered?",
+             "No, and it does not need to be: we publish information and do not advise anyone, manage money or handle applications. We are not an investment adviser, research analyst or broker."),
+            ("Can IPO Shop get me an IPO allotment?",
+             "No. Allotment in an oversubscribed IPO is decided by lottery through the registrar. Nobody can guarantee one, and anyone who says they can is defrauding you.")]
+    return shell("terms", "Terms and disclaimer: IPO Shop", "Terms and disclaimer",
+                 "IPO Shop publishes IPO facts and does not give investment advice. What the site is, how reliable the numbers are, and the limits of grey market premium.",
+                 body, faqs)
+
 def pages(ds, root):
     """(slug, html) for every extra page."""
     return [("ipo-listing-today", lp_listing(ds, root)), ("ipo-news", lp_updates(ds, root)), ("ipo-subscription-status", lp_subscription(ds, root)),
-            ("gmp-accuracy", lp_accuracy(ds, root)), ("compare-ipos", lp_compare(ds, root))] + learn_pages()
+            ("gmp-accuracy", lp_accuracy(ds, root)), ("compare-ipos", lp_compare(ds, root)),
+            ("about", lp_about()), ("privacy", lp_privacy()), ("terms", lp_terms())] + learn_pages()
 
 
-SLUGS = ["ipo-listing-today", "ipo-news", "ipo-subscription-status", "gmp-accuracy", "compare-ipos", "learn"] + [f"learn/{s}" for s in ORDER_ARTICLES]
+SLUGS = ["ipo-listing-today", "ipo-news", "ipo-subscription-status", "gmp-accuracy", "compare-ipos", "learn", "about", "privacy", "terms"] + [f"learn/{s}" for s in ORDER_ARTICLES]
