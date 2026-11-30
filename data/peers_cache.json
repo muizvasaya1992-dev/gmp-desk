@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-01T04:45+05:30",
+  "fetched_at": "2026-12-01T05:01+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -224,7 +224,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-01T04:45+05:30",
+  "fetched_at": "2026-12-01T05:01+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -779,7 +779,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-01T04:45+05:30",
+  "fetched_at": "2026-12-01T05:01+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -842,59 +842,59 @@
        15.0
       ]
      ],
-     "reservation": {
-      "anchor": {
-       "pct": 45.0,
-       "shares": 8499483
-      },
-      "bnii": {
-       "pct": 10.0,
-       "shares": 1888774
-      },
-      "nii": {
-       "pct": 15.0,
-       "shares": 2833161
-      },
-      "qib": {
-       "pct": 75.0,
-       "shares": 14165804
-      },
-      "qib_ex_anchor": {
-       "pct": 30.0,
-       "shares": 5666321
-      },
-      "retail": {
-       "pct": 10.0,
-       "shares": 1888774
-      },
-      "snii": {
-       "pct": 5.0,
-       "shares": 944387
-      }
-     },
      "sub": {
-      "nii": 2.98,
+      "total": 3.1,
       "qib": 1.77,
-      "retail": 7.31,
-      "total": 3.1
+      "nii": 2.98,
+      "retail": 7.31
      },
      "sub_at": "2026-11-30T17:15",
+     "reservation": {
+      "qib": {
+       "shares": 14165804,
+       "pct": 75.0
+      },
+      "anchor": {
+       "shares": 8499483,
+       "pct": 45.0
+      },
+      "qib_ex_anchor": {
+       "shares": 5666321,
+       "pct": 30.0
+      },
+      "nii": {
+       "shares": 2833161,
+       "pct": 15.0
+      },
+      "bnii": {
+       "shares": 1888774,
+       "pct": 10.0
+      },
+      "snii": {
+       "shares": 944387,
+       "pct": 5.0
+      },
+      "retail": {
+       "shares": 1888774,
+       "pct": 10.0
+      }
+     },
      "uses": [
       {
-       "cr": 21.4,
-       "use": "Capital Expense"
+       "use": "Capital Expense",
+       "cr": 21.4
       },
       {
-       "cr": 41.5,
-       "use": "Capital Expense"
+       "use": "Capital Expense",
+       "cr": 41.5
       },
       {
-       "cr": 50.81,
-       "use": "Investment"
+       "use": "Investment",
+       "cr": 50.81
       },
       {
-       "cr": 21.0,
-       "use": "Debt"
+       "use": "Debt",
+       "cr": 21.0
       }
      ]
     }
@@ -936,46 +936,46 @@
        4.0
       ]
      ],
-     "reservation": {
-      "nii": {
-       "pct": 50.04,
-       "shares": 1711200
-      },
-      "retail": {
-       "pct": 49.96,
-       "shares": 1708800
-      }
-     },
      "sub": {
+      "total": 1.04,
       "nii": 0.6,
-      "retail": 1.47,
-      "total": 1.04
+      "retail": 1.47
      },
      "sub_at": "2026-11-30T18:11",
+     "reservation": {
+      "nii": {
+       "shares": 1711200,
+       "pct": 50.04
+      },
+      "retail": {
+       "shares": 1708800,
+       "pct": 49.96
+      }
+     },
      "uses": [
       {
-       "cr": 2.0,
-       "use": "Asset"
+       "use": "Asset",
+       "cr": 2.0
       },
       {
-       "cr": 0.6,
-       "use": "Asset"
+       "use": "Asset",
+       "cr": 0.6
       },
       {
-       "cr": 3.97,
-       "use": "Factory"
+       "use": "Factory",
+       "cr": 3.97
       },
       {
-       "cr": 13.0,
-       "use": "Working Capital"
+       "use": "Working Capital",
+       "cr": 13.0
       },
       {
-       "cr": 4.34,
-       "use": "Other"
+       "use": "Other",
+       "cr": 4.34
       },
       {
-       "cr": 4.0,
-       "use": "Expenditure"
+       "use": "Expenditure",
+       "cr": 4.0
       }
      ]
     }
@@ -1033,58 +1033,58 @@
       ]
      ],
      "reservation": {
-      "nii": {
-       "pct": 15.88,
-       "shares": 432000
-      },
       "qib": {
-       "pct": 48.94,
-       "shares": 1331200
+       "shares": 1331200,
+       "pct": 48.94
+      },
+      "nii": {
+       "shares": 432000,
+       "pct": 15.88
       },
       "retail": {
-       "pct": 35.18,
-       "shares": 956800
+       "shares": 956800,
+       "pct": 35.18
       }
      },
      "uses": [
       {
-       "cr": 19.3,
-       "use": "Capital Expense"
+       "use": "Capital Expense",
+       "cr": 19.3
       }
      ],
      "years": [
       {
-       "assets": 15.02,
-       "debt": 8.47,
-       "ebitda": 1.3,
+       "y": "FY24",
        "income": 79.79,
-       "net_worth": 3.88,
        "pat": 0.73,
-       "roce": 9.71,
+       "ebitda": 1.3,
+       "net_worth": 3.88,
+       "debt": 8.47,
+       "assets": 15.02,
        "roe": 36.63,
-       "y": "FY24"
+       "roce": 9.71
       },
       {
-       "assets": 20.06,
-       "debt": 9.95,
-       "ebitda": 4.55,
+       "y": "FY25",
        "income": 237.3,
-       "net_worth": 6.96,
        "pat": 2.74,
-       "roce": 25.6,
+       "ebitda": 4.55,
+       "net_worth": 6.96,
+       "debt": 9.95,
+       "assets": 20.06,
        "roe": 50.49,
-       "y": "FY25"
+       "roce": 25.6
       },
       {
-       "assets": 28.56,
-       "debt": 10.79,
-       "ebitda": 7.74,
+       "y": "FY26",
        "income": 310.27,
-       "net_worth": 15.06,
        "pat": 5.06,
-       "roce": 28.04,
+       "ebitda": 7.74,
+       "net_worth": 15.06,
+       "debt": 10.79,
+       "assets": 28.56,
        "roe": 45.91,
-       "y": "FY26"
+       "roce": 28.04
       }
      ]
     }
@@ -1120,8 +1120,8 @@
      ],
      "uses": [
       {
-       "cr": 2830.79,
-       "use": "OFS"
+       "use": "OFS",
+       "cr": 2830.79
       }
      ]
     }
@@ -1172,27 +1172,27 @@
       ]
      ],
      "reservation": {
-      "nii": {
-       "pct": 15.16,
-       "shares": 432000
-      },
       "qib": {
-       "pct": 49.35,
-       "shares": 1406400
+       "shares": 1406400,
+       "pct": 49.35
+      },
+      "nii": {
+       "shares": 432000,
+       "pct": 15.16
       },
       "retail": {
-       "pct": 35.49,
-       "shares": 1011200
+       "shares": 1011200,
+       "pct": 35.49
       }
      },
      "uses": [
       {
-       "cr": 29.3,
-       "use": "Working Capital"
+       "use": "Working Capital",
+       "cr": 29.3
       },
       {
-       "cr": 7.0,
-       "use": "Debt"
+       "use": "Debt",
+       "cr": 7.0
       }
      ]
     }
@@ -1240,51 +1240,51 @@
      ],
      "uses": [
       {
-       "cr": 509.85,
-       "use": "Debt"
+       "use": "Debt",
+       "cr": 509.85
       },
       {
-       "cr": 93.87,
-       "use": "Subsidiaries"
+       "use": "Subsidiaries",
+       "cr": 93.87
       },
       {
-       "cr": 415.98,
-       "use": "Subsidiaries"
+       "use": "Subsidiaries",
+       "cr": 415.98
       }
      ],
      "years": [
       {
-       "assets": 2989.2,
-       "debt": 813.1,
-       "ebitda": 190.45,
+       "y": "FY24",
        "income": 1582.26,
-       "net_worth": 2681.02,
        "pat": -4.88,
-       "roce": 8.56,
+       "ebitda": 190.45,
+       "net_worth": 2681.02,
+       "debt": 813.1,
+       "assets": 2989.2,
        "roe": -0.31,
-       "y": "FY24"
+       "roce": 8.56
       },
       {
-       "assets": 3641.34,
-       "debt": 1729.46,
-       "ebitda": 309.4,
+       "y": "FY25",
        "income": 1959.58,
-       "net_worth": 2752.52,
        "pat": 70.68,
-       "roce": 14.54,
+       "ebitda": 309.4,
+       "net_worth": 2752.52,
+       "debt": 1729.46,
+       "assets": 3641.34,
        "roe": 5.35,
-       "y": "FY25"
+       "roce": 14.54
       },
       {
-       "assets": 4196.89,
-       "debt": 832.46,
-       "ebitda": 412.38,
+       "y": "FY26",
        "income": 2656.76,
-       "net_worth": 3789.75,
        "pat": 291.65,
-       "roce": 19.94,
+       "ebitda": 412.38,
+       "net_worth": 3789.75,
+       "debt": 832.46,
+       "assets": 4196.89,
        "roe": 12.63,
-       "y": "FY26"
+       "roce": 19.94
       }
      ]
     }
@@ -1314,12 +1314,12 @@
     "detail": {
      "uses": [
       {
-       "cr": 135.0,
-       "use": "Working Capital"
+       "use": "Working Capital",
+       "cr": 135.0
       },
       {
-       "cr": 45.0,
-       "use": "Debt"
+       "use": "Debt",
+       "cr": 45.0
       }
      ]
     }
@@ -1445,16 +1445,16 @@
      ],
      "uses": [
       {
-       "cr": 45.0,
-       "use": "Debt"
+       "use": "Debt",
+       "cr": 45.0
       },
       {
-       "cr": 19.06,
-       "use": "Facility"
+       "use": "Facility",
+       "cr": 19.06
       },
       {
-       "cr": 8.44,
-       "use": "Facility"
+       "use": "Facility",
+       "cr": 8.44
       }
      ]
     }
@@ -1494,51 +1494,51 @@
      ],
      "uses": [
       {
-       "cr": 198.2,
-       "use": "New Facility"
+       "use": "New Facility",
+       "cr": 198.2
       },
       {
-       "cr": 100.0,
-       "use": "Debt Payment"
+       "use": "Debt Payment",
+       "cr": 100.0
       },
       {
-       "cr": 27.5,
-       "use": "Debt Payment"
+       "use": "Debt Payment",
+       "cr": 27.5
       }
      ],
      "years": [
       {
-       "assets": 780.15,
-       "debt": 260.08,
-       "ebitda": 153.59,
+       "y": "FY24",
        "income": 766.61,
-       "net_worth": 319.36,
        "pat": 93.97,
-       "roce": 21.9,
+       "ebitda": 153.59,
+       "net_worth": 319.36,
+       "debt": 260.08,
+       "assets": 780.15,
        "roe": 34.5,
-       "y": "FY24"
+       "roce": 21.9
       },
       {
-       "assets": 1002.31,
-       "debt": 354.82,
-       "ebitda": 162.72,
+       "y": "FY25",
        "income": 959.67,
-       "net_worth": 399.92,
        "pat": 80.67,
-       "roce": 17.65,
+       "ebitda": 162.72,
+       "net_worth": 399.92,
+       "debt": 354.82,
+       "assets": 1002.31,
        "roe": 20.17,
-       "y": "FY25"
+       "roce": 17.65
       },
       {
-       "assets": 1368.2,
-       "debt": 443.06,
-       "ebitda": 192.77,
+       "y": "FY26",
        "income": 1212.44,
-       "net_worth": 553.22,
        "pat": 95.59,
-       "roce": 14.48,
+       "ebitda": 192.77,
+       "net_worth": 553.22,
+       "debt": 443.06,
+       "assets": 1368.2,
        "roe": 20.06,
-       "y": "FY26"
+       "roce": 14.48
       }
      ]
     }
@@ -1594,43 +1594,43 @@
      ],
      "uses": [
       {
-       "cr": 120.0,
-       "use": "Working Capital"
+       "use": "Working Capital",
+       "cr": 120.0
       }
      ],
      "years": [
       {
-       "assets": 0,
-       "debt": 0,
-       "ebitda": 0,
+       "y": "FY23",
        "income": 0,
-       "net_worth": 0,
        "pat": 0,
-       "roce": 10.53,
+       "ebitda": 0,
+       "net_worth": 0,
+       "debt": 0,
+       "assets": 0,
        "roe": 10.53,
-       "y": "FY23"
+       "roce": 10.53
       },
       {
-       "assets": 240.81,
-       "debt": 0,
-       "ebitda": 31.89,
+       "y": "FY24",
        "income": 392.14,
-       "net_worth": 9.68,
        "pat": 14.83,
-       "roce": 20.05,
+       "ebitda": 31.89,
+       "net_worth": 9.68,
+       "debt": 0,
+       "assets": 240.81,
        "roe": 24.67,
-       "y": "FY24"
+       "roce": 20.05
       },
       {
-       "assets": 294,
-       "debt": 0,
-       "ebitda": 39,
+       "y": "FY25",
        "income": 477.29,
-       "net_worth": 17,
        "pat": 18,
-       "roce": 21.95,
+       "ebitda": 39,
+       "net_worth": 17,
+       "debt": 0,
+       "assets": 294,
        "roe": 24.86,
-       "y": "FY25"
+       "roce": 21.95
       }
      ]
     }
