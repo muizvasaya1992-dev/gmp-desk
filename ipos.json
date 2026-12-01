@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:15+05:30",
+  "generated_at": "2026-12-01T15:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-01T12:58+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-01T15:15+05:30",
+    "nse_ok_at": "2026-12-01T15:31+05:30",
     "bse_ok_at": "2026-12-01T13:04+05:30"
   },
   "ipos": [
@@ -4267,7 +4267,7 @@
         "total": 1.68
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-01T15:10",
+      "sub_asof": "2026-12-01T15:25",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Horizon Management Private Limited"
@@ -4285,7 +4285,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 3600000.0,
-      "updated_on": "2026-12-01T15:15+05:30",
+      "updated_on": "2026-12-01T15:31+05:30",
       "reservation": {
         "nii": 50.04,
         "retail": 49.96
@@ -4424,7 +4424,7 @@
         "total": 3.55
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-01T15:13",
+      "sub_asof": "2026-12-01T15:29",
       "registrar": "Mufg Intime India Private Limited",
       "lead_managers": [
         "D and A Financial Service Private Limited"
@@ -4445,7 +4445,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 2160000.0,
-      "updated_on": "2026-12-01T15:15+05:30",
+      "updated_on": "2026-12-01T15:31+05:30",
       "reservation": {
         "qib": 49.35,
         "nii": 15.16,
@@ -4594,7 +4594,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 27000000.0,
-      "updated_on": "2026-12-01T15:15+05:30",
+      "updated_on": "2026-12-01T15:31+05:30",
       "bse_ipo_no": "8102",
       "gmp_sources": [],
       "gmp_history": [],
@@ -4633,14 +4633,14 @@
       "segment": "SME",
       "sub": {
         "qib": 10.5,
-        "nii": 8.05,
-        "bnii": 7.03,
-        "snii": 10.1,
-        "retail": 6.84,
-        "total": 8.15
+        "nii": 8.43,
+        "bnii": 7.34,
+        "snii": 10.6,
+        "retail": 7.11,
+        "total": 8.36
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-01T15:12",
+      "sub_asof": "2026-12-01T15:27",
       "registrar": "Bigshare Services Private Limited",
       "lead_managers": [
         "Sarthi Capital Advisors Private Limited"
@@ -4753,12 +4753,21 @@
           "snii": 10.1,
           "retail": 6.84,
           "total": 8.15
+        },
+        {
+          "at": "2026-12-01T15:31+05:30",
+          "qib": 10.5,
+          "nii": 8.43,
+          "bnii": 7.34,
+          "snii": 10.6,
+          "retail": 7.11,
+          "total": 8.36
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 5093891.0,
-      "updated_on": "2026-12-01T15:15+05:30",
+      "updated_on": "2026-12-01T15:31+05:30",
       "bse_ipo_no": "8100",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_25052026235319_Matangi_Draft_Red_Herring_Prospectus.pdf",
       "sector": "Tyres / Rubber Products / Auto Ancillary",
@@ -4908,7 +4917,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 76203006.0,
-      "updated_on": "2026-12-01T15:15+05:30",
+      "updated_on": "2026-12-01T15:31+05:30",
       "bse_ipo_no": "8105",
       "tracker_rating": 1,
       "uses": [
@@ -4967,8 +4976,8 @@
       "gmp_sources": [
         {
           "source": "Tracker C",
-          "gmp": 3.25,
-          "at": "2026-12-01T12:37"
+          "gmp": 3,
+          "at": "2026-12-01T14:02"
         },
         {
           "source": "Tracker D",
@@ -5000,10 +5009,10 @@
       "gmp_pct": 2.7,
       "gmp_spread": {
         "min": 3,
-        "max": 3.25,
-        "diff": 0.25,
+        "max": 3,
+        "diff": 0,
         "n": 2,
-        "diff_pct_of_price": 0.23
+        "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
         "dir": "steady",
@@ -5226,8 +5235,8 @@
       "gmp_sources": [
         {
           "source": "Tracker C",
-          "gmp": 166,
-          "at": "2026-12-01T12:37"
+          "gmp": 168,
+          "at": "2026-12-01T14:02"
         },
         {
           "source": "Tracker D",
@@ -5253,11 +5262,11 @@
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 25.88,
       "gmp_spread": {
-        "min": 166,
+        "min": 168,
         "max": 170,
-        "diff": 4,
+        "diff": 2,
         "n": 2,
-        "diff_pct_of_price": 0.61
+        "diff_pct_of_price": 0.3
       },
       "gmp_trend": {
         "dir": "steady",
@@ -5426,7 +5435,7 @@
       "size_cr": 35.64,
       "tracker_rating": 1,
       "sub": {
-        "total": 1.23
+        "total": 1.59
       },
       "sub_basis": "Tracker C",
       "sub_asof": null,
@@ -5723,8 +5732,8 @@
       "gmp_sources": [
         {
           "source": "Tracker C",
-          "gmp": 27,
-          "at": "2026-12-01T12:37"
+          "gmp": 24,
+          "at": "2026-12-01T14:02"
         },
         {
           "source": "Tracker D",
@@ -5751,10 +5760,10 @@
       "gmp_pct": 5.07,
       "gmp_spread": {
         "min": 24,
-        "max": 27,
-        "diff": 3,
+        "max": 24,
+        "diff": 0,
         "n": 2,
-        "diff_pct_of_price": 0.63
+        "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
         "dir": "falling",
@@ -5987,7 +5996,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-01T15:15"
+        "at": "2026-12-01T15:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -6017,7 +6026,7 @@
       "sector": "Engineering / Metal Fabrication",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-01T15:15"
+        "at": "2026-12-01T15:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -6042,7 +6051,7 @@
       "price": 642,
       "segment": "MAIN",
       "size_cr": 550.0,
-      "tracker_rating": 3,
+      "tracker_rating": 2,
       "uses": [
         {
           "cr": 231.78,
@@ -6095,8 +6104,8 @@
       "gmp_sources": [
         {
           "source": "Tracker C",
-          "gmp": 70,
-          "at": "2026-12-01T12:37"
+          "gmp": 55,
+          "at": "2026-12-01T14:02"
         },
         {
           "source": "Tracker D",
@@ -6111,18 +6120,18 @@
         }
       ],
       "history_source": "Tracker D",
-      "gmp_low": 63,
+      "gmp_low": 55,
       "gmp_high": 98,
       "gmp": 63,
       "gmp_asof": "2026-12-01T15:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 9.81,
       "gmp_spread": {
-        "min": 63,
-        "max": 70,
-        "diff": 7,
+        "min": 55,
+        "max": 63,
+        "diff": 8,
         "n": 2,
-        "diff_pct_of_price": 1.09
+        "diff_pct_of_price": 1.25
       },
       "status": "upcoming",
       "news": [
@@ -6179,7 +6188,7 @@
       "sector": "Tour, Travel Related Services",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-01T15:15"
+        "at": "2026-12-01T15:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
