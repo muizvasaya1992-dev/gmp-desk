@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:31+05:30",
+  "generated_at": "2026-12-01T09:45+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-11-30T10:48+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-01T09:31+05:30",
+    "nse_ok_at": "2026-12-01T09:45+05:30",
     "bse_ok_at": "2026-11-30T15:13+05:30"
   },
   "ipos": [
@@ -4328,7 +4328,7 @@
         "total": 1.04
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-01T09:25",
+      "sub_asof": "2026-12-01T09:43",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Horizon Management Private Limited"
@@ -4396,13 +4396,13 @@
       "gmp_sources": [
         {
           "source": "Tracker D",
-          "gmp": 3,
-          "at": "2026-12-01T09:15"
+          "gmp": 1.5,
+          "at": "2026-12-01T09:45"
         },
         {
           "source": "Tracker B",
-          "gmp": 2,
-          "at": "2026-12-01T08:40"
+          "gmp": 2.25,
+          "at": "2026-12-01T09:40"
         }
       ],
       "gmp_history": [
@@ -4424,27 +4424,27 @@
         },
         {
           "date": "2026-12-01",
-          "gmp": 3
+          "gmp": 1.5
         }
       ],
       "history_source": "Tracker D",
       "gmp_low": 1,
       "gmp_high": 4,
       "exchange": "SME",
-      "gmp": 3,
-      "gmp_asof": "2026-12-01T09:15",
+      "gmp": 1.5,
+      "gmp_asof": "2026-12-01T09:45",
       "gmp_source_latest": "Tracker D",
-      "gmp_pct": 3.03,
+      "gmp_pct": 1.52,
       "gmp_spread": {
-        "min": 2,
-        "max": 3,
-        "diff": 1,
+        "min": 1.5,
+        "max": 2.25,
+        "diff": 0.75,
         "n": 2,
-        "diff_pct_of_price": 1.01
+        "diff_pct_of_price": 0.76
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": 0,
+        "dir": "falling",
+        "change": -1.5,
         "days": 3,
         "since": "2026-11-27"
       },
@@ -4544,8 +4544,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 20,
-          "at": "2026-12-01T09:15"
+          "gmp": 26,
+          "at": "2026-12-01T09:45"
         },
         {
           "source": "Tracker B",
@@ -4580,7 +4580,7 @@
         },
         {
           "date": "2026-12-01",
-          "gmp": 20
+          "gmp": 26
         }
       ],
       "history_source": "Tracker D",
@@ -4588,19 +4588,19 @@
       "gmp_high": 26,
       "exchange": "SME",
       "gmp": 26,
-      "gmp_asof": "2026-12-01T09:25",
-      "gmp_source_latest": "Tracker B",
+      "gmp_asof": "2026-12-01T09:45",
+      "gmp_source_latest": "Tracker D",
       "gmp_pct": 14.44,
       "gmp_spread": {
-        "min": 20,
+        "min": 26,
         "max": 26,
-        "diff": 6,
+        "diff": 0,
         "n": 3,
-        "diff_pct_of_price": 3.33
+        "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
-        "dir": "falling",
-        "change": -3,
+        "dir": "rising",
+        "change": 3,
         "days": 3,
         "since": "2026-11-27"
       },
@@ -4695,6 +4695,7 @@
       "shares_offered": 5093891.0,
       "updated_on": "2026-12-01T00:01+05:30",
       "bse_ipo_no": "8100",
+      "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_25052026235319_Matangi_Draft_Red_Herring_Prospectus.pdf",
       "reservation": {
         "qib": 50.0,
         "nii": 15.0,
@@ -4733,8 +4734,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 28,
-          "at": "2026-12-01T09:15"
+          "gmp": 32,
+          "at": "2026-12-01T09:45"
         },
         {
           "source": "Tracker B",
@@ -4780,10 +4781,10 @@
       "gmp_low": 20,
       "gmp_high": 34,
       "exchange": "SME",
-      "gmp": 33,
-      "gmp_asof": "2026-12-01T09:25",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 19.19,
+      "gmp": 32,
+      "gmp_asof": "2026-12-01T09:45",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 18.6,
       "gmp_spread": {
         "min": 20,
         "max": 34,
@@ -4905,8 +4906,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 1.5,
-          "at": "2026-12-01T09:15"
+          "gmp": 2,
+          "at": "2026-12-01T09:45"
         }
       ],
       "gmp_history": [
@@ -4920,27 +4921,27 @@
         },
         {
           "date": "2026-12-01",
-          "gmp": 1.5
+          "gmp": 2
         }
       ],
       "history_source": "Tracker D",
       "gmp_low": 1.5,
       "gmp_high": 3,
       "exchange": "SME",
-      "gmp": 1.5,
-      "gmp_asof": "2026-12-01T09:15",
+      "gmp": 2,
+      "gmp_asof": "2026-12-01T09:45",
       "gmp_source_latest": "Tracker D",
-      "gmp_pct": 1.35,
+      "gmp_pct": 1.8,
       "gmp_spread": {
-        "min": 1.5,
+        "min": 2,
         "max": 2,
-        "diff": 0.5,
+        "diff": 0,
         "n": 2,
-        "diff_pct_of_price": 0.45
+        "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
-        "dir": "falling",
-        "change": -1.5,
+        "dir": "steady",
+        "change": -1,
         "days": 3,
         "since": "2026-11-27"
       },
@@ -5234,8 +5235,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 160,
-          "at": "2026-12-01T09:15"
+          "gmp": 166,
+          "at": "2026-12-01T09:45"
         }
       ],
       "gmp_history": [
@@ -5245,26 +5246,26 @@
         },
         {
           "date": "2026-12-01",
-          "gmp": 160
+          "gmp": 166
         }
       ],
       "history_source": "Tracker D",
       "gmp_low": 151,
       "gmp_high": 170,
-      "gmp": 160,
-      "gmp_asof": "2026-12-01T09:15",
+      "gmp": 166,
+      "gmp_asof": "2026-12-01T09:45",
       "gmp_source_latest": "Tracker D",
-      "gmp_pct": 24.35,
+      "gmp_pct": 25.27,
       "gmp_spread": {
-        "min": 160,
+        "min": 166,
         "max": 166,
-        "diff": 6,
+        "diff": 0,
         "n": 2,
-        "diff_pct_of_price": 0.91
+        "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": 0,
+        "change": 6,
         "days": 2,
         "since": "2026-11-30"
       },
@@ -5532,8 +5533,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 53,
-          "at": "2026-12-01T09:15"
+          "gmp": 45,
+          "at": "2026-12-01T09:45"
         }
       ],
       "gmp_history": [
@@ -5543,26 +5544,26 @@
         },
         {
           "date": "2026-12-01",
-          "gmp": 53
+          "gmp": 45
         }
       ],
       "history_source": "Tracker D",
       "gmp_low": 39,
       "gmp_high": 103,
-      "gmp": 53,
-      "gmp_asof": "2026-12-01T09:15",
+      "gmp": 45,
+      "gmp_asof": "2026-12-01T09:45",
       "gmp_source_latest": "Tracker D",
-      "gmp_pct": 11.21,
+      "gmp_pct": 9.51,
       "gmp_spread": {
         "min": 45,
-        "max": 53,
-        "diff": 8,
+        "max": 45,
+        "diff": 0,
         "n": 2,
-        "diff_pct_of_price": 1.69
+        "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": 0,
+        "dir": "falling",
+        "change": -8,
         "days": 2,
         "since": "2026-11-30"
       },
@@ -5661,8 +5662,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 17,
-          "at": "2026-12-01T09:15"
+          "gmp": 17.5,
+          "at": "2026-12-01T09:45"
         }
       ],
       "gmp_history": [
@@ -5692,26 +5693,26 @@
         },
         {
           "date": "2026-12-01",
-          "gmp": 17
+          "gmp": 17.5
         }
       ],
       "history_source": "Tracker D",
       "gmp_low": 17,
       "gmp_high": 24,
-      "gmp": 17,
-      "gmp_asof": "2026-12-01T09:15",
+      "gmp": 17.5,
+      "gmp_asof": "2026-12-01T09:45",
       "gmp_source_latest": "Tracker D",
-      "gmp_pct": 26.15,
+      "gmp_pct": 26.92,
       "gmp_spread": {
-        "min": 17,
+        "min": 17.5,
         "max": 17.5,
-        "diff": 0.5,
+        "diff": 0.0,
         "n": 2,
-        "diff_pct_of_price": 0.77
+        "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -6,
+        "change": -5.5,
         "days": 3,
         "since": "2026-11-27"
       },
