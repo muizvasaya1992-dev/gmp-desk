@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T22:15+05:30",
+  "generated_at": "2026-12-01T22:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-01T12:58+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-01T22:15+05:30",
+    "nse_ok_at": "2026-12-01T22:31+05:30",
     "bse_ok_at": "2026-12-01T13:04+05:30"
   },
   "ipos": [
@@ -3896,7 +3896,7 @@
         {
           "source": "Tracker B",
           "gmp": 1,
-          "at": "2026-12-01T19:25"
+          "at": "2026-12-01T22:25"
         }
       ],
       "gmp_history": [
@@ -3934,8 +3934,8 @@
       "gmp_high": 25,
       "exchange": "SME",
       "gmp": 1,
-      "gmp_asof": "2026-12-01T19:37",
-      "gmp_source_latest": "Tracker C",
+      "gmp_asof": "2026-12-01T22:25",
+      "gmp_source_latest": "Tracker B",
       "gmp_pct": 0.7,
       "gmp_spread": {
         "min": 1,
@@ -4424,7 +4424,7 @@
         "total": 5.02
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-01T22:12",
+      "sub_asof": "2026-12-01T22:23",
       "registrar": "Mufg Intime India Private Limited",
       "lead_managers": [
         "D and A Financial Service Private Limited"
@@ -5039,8 +5039,8 @@
       "gmp_sources": [
         {
           "source": "Tracker C",
-          "gmp": 2,
-          "at": "2026-12-01T20:37"
+          "gmp": 1,
+          "at": "2026-12-01T22:02"
         },
         {
           "source": "Tracker D",
@@ -5063,19 +5063,19 @@
         }
       ],
       "history_source": "Tracker D",
-      "gmp_low": 1.5,
+      "gmp_low": 1,
       "gmp_high": 3.25,
       "exchange": "SME",
-      "gmp": 2,
-      "gmp_asof": "2026-12-01T20:37",
+      "gmp": 1,
+      "gmp_asof": "2026-12-01T22:02",
       "gmp_source_latest": "Tracker C",
-      "gmp_pct": 1.8,
+      "gmp_pct": 0.9,
       "gmp_spread": {
-        "min": 2,
+        "min": 1,
         "max": 2,
-        "diff": 0,
+        "diff": 1,
         "n": 2,
-        "diff_pct_of_price": 0.0
+        "diff_pct_of_price": 0.9
       },
       "gmp_trend": {
         "dir": "steady",
@@ -5140,8 +5140,8 @@
       "gmp_sources": [
         {
           "source": "Tracker C",
-          "gmp": 186,
-          "at": "2026-12-01T20:37"
+          "gmp": 180,
+          "at": "2026-12-01T22:02"
         },
         {
           "source": "Tracker D",
@@ -5152,31 +5152,31 @@
       "gmp_history": [
         {
           "date": "2026-11-30",
-          "gmp": 167
+          "gmp": 160
         },
         {
           "date": "2026-12-01",
-          "gmp": 176
+          "gmp": 180
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker C",
       "gmp_low": 160,
       "gmp_high": 186,
       "exchange": "SME",
-      "gmp": 176,
-      "gmp_asof": "2026-12-01T21:31",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 26.79,
+      "gmp": 180,
+      "gmp_asof": "2026-12-01T22:02",
+      "gmp_source_latest": "Tracker C",
+      "gmp_pct": 27.4,
       "gmp_spread": {
         "min": 176,
-        "max": 186,
-        "diff": 10,
+        "max": 180,
+        "diff": 4,
         "n": 2,
-        "diff_pct_of_price": 1.52
+        "diff_pct_of_price": 0.61
       },
       "gmp_trend": {
         "dir": "rising",
-        "change": 9,
+        "change": 20,
         "days": 2,
         "since": "2026-11-30"
       },
@@ -5277,7 +5277,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-01T22:15"
+        "at": "2026-12-01T22:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -5854,7 +5854,7 @@
       "price": 473,
       "segment": "MAIN",
       "size_cr": 1112.6,
-      "tracker_rating": 2,
+      "tracker_rating": 1,
       "uses": [
         {
           "cr": 509.85,
@@ -5911,8 +5911,8 @@
       "gmp_sources": [
         {
           "source": "Tracker C",
-          "gmp": 24,
-          "at": "2026-12-01T19:37"
+          "gmp": 22,
+          "at": "2026-12-01T22:02"
         },
         {
           "source": "Tracker D",
@@ -5923,30 +5923,30 @@
       "gmp_history": [
         {
           "date": "2026-11-30",
-          "gmp": 78
+          "gmp": 103
         },
         {
           "date": "2026-12-01",
-          "gmp": 24
+          "gmp": 22
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker C",
       "gmp_low": 21,
       "gmp_high": 103,
-      "gmp": 24,
-      "gmp_asof": "2026-12-01T20:45",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 5.07,
+      "gmp": 22,
+      "gmp_asof": "2026-12-01T22:02",
+      "gmp_source_latest": "Tracker C",
+      "gmp_pct": 4.65,
       "gmp_spread": {
-        "min": 24,
+        "min": 22,
         "max": 24,
-        "diff": 0,
+        "diff": 2,
         "n": 2,
-        "diff_pct_of_price": 0.0
+        "diff_pct_of_price": 0.42
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -54,
+        "change": -81,
         "days": 2,
         "since": "2026-11-30"
       },
@@ -6169,7 +6169,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-01T22:15"
+        "at": "2026-12-01T22:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -6199,7 +6199,7 @@
       "sector": "Engineering / Metal Fabrication",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-01T22:15"
+        "at": "2026-12-01T22:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -6277,8 +6277,8 @@
       "gmp_sources": [
         {
           "source": "Tracker C",
-          "gmp": 56,
-          "at": "2026-12-01T20:37"
+          "gmp": 37,
+          "at": "2026-12-01T22:02"
         },
         {
           "source": "Tracker D",
@@ -6293,18 +6293,18 @@
         }
       ],
       "history_source": "Tracker D",
-      "gmp_low": 55,
+      "gmp_low": 37,
       "gmp_high": 98,
       "gmp": 56,
       "gmp_asof": "2026-12-01T22:15",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 8.72,
       "gmp_spread": {
-        "min": 56,
+        "min": 37,
         "max": 56,
-        "diff": 0,
+        "diff": 19,
         "n": 2,
-        "diff_pct_of_price": 0.0
+        "diff_pct_of_price": 2.96
       },
       "status": "upcoming",
       "news": [
