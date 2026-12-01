@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:45+05:30",
+  "generated_at": "2026-12-01T11:00+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-11-30T10:48+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-01T10:45+05:30",
+    "nse_ok_at": "2026-12-01T11:00+05:30",
     "bse_ok_at": "2026-11-30T15:13+05:30"
   },
   "ipos": [
@@ -1987,15 +1987,17 @@
       "name": "Carver Roboweld",
       "segment": "SME",
       "price": 80,
-      "lot": null,
-      "size_cr": null,
+      "lot": 1600,
+      "size_cr": 28.29,
       "open": "2026-10-28",
       "close": "2026-10-30",
-      "boa": null,
+      "boa": "2026-11-02",
       "listing": "2026-11-04",
       "anchor": null,
       "rating": null,
-      "sub": null,
+      "sub": {
+        "total": 25.8
+      },
       "updated_on": "2026-10-22T11:10",
       "exchange": "BSE SME",
       "registrar": null,
@@ -2005,6 +2007,10 @@
       "bse_ipo_no": "8063",
       "official": true,
       "price_low": 76,
+      "tracker_rating": 2,
+      "sub_basis": "Tracker C",
+      "sub_asof": null,
+      "lot_basis": "tracker",
       "gmp_sources": [
         {
           "source": "Tracker B",
@@ -3962,9 +3968,9 @@
       "id": "foodlink",
       "name": "Foodlink F&B Holdings (India)",
       "lot": 78,
-      "size_cr": 360.76,
+      "size_cr": null,
       "boa": null,
-      "listing": "2026-12-03",
+      "listing": null,
       "anchor": null,
       "rating": null,
       "symbol": "FOODLINK",
@@ -3988,9 +3994,9 @@
         "Equirus Capital Limited (formerly known as Equirus Capital Private Limited) and JM Financial Limited"
       ],
       "reservation": {
-        "qib": 75.0,
-        "nii": 15.0,
-        "retail": 10.0
+        "qib": 53.59,
+        "nii": 27.84,
+        "retail": 18.56
       },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_FOODLINK.zip",
       "retail_max": 200000,
@@ -4147,56 +4153,6 @@
       "shares_offered": 10474048.0,
       "updated_on": "2026-11-30T19:01+05:30",
       "bse_ipo_no": "8097",
-      "reservation_detail": {
-        "anchor": {
-          "pct": 45.0,
-          "shares": 8499483
-        },
-        "bnii": {
-          "pct": 10.0,
-          "shares": 1888774
-        },
-        "nii": {
-          "pct": 15.0,
-          "shares": 2833161
-        },
-        "qib": {
-          "pct": 75.0,
-          "shares": 14165804
-        },
-        "qib_ex_anchor": {
-          "pct": 30.0,
-          "shares": 5666321
-        },
-        "retail": {
-          "pct": 10.0,
-          "shares": 1888774
-        },
-        "snii": {
-          "pct": 5.0,
-          "shares": 944387
-        }
-      },
-      "anchor_shares": 8499483,
-      "uses": [
-        {
-          "cr": 21.4,
-          "use": "Capital Expense"
-        },
-        {
-          "cr": 41.5,
-          "use": "Capital Expense"
-        },
-        {
-          "cr": 50.81,
-          "use": "Investment"
-        },
-        {
-          "cr": 21.0,
-          "use": "Debt"
-        }
-      ],
-      "sector": "Luxury Food Services / Hospitality",
       "gmp_sources": [
         {
           "source": "Tracker D",
@@ -4263,40 +4219,40 @@
       "status": "closed",
       "news": [
         {
+          "date": "2026-12-01",
+          "source": "Economic Times",
           "title": "Foodlink F&B Holdings IPO subscribed over 3 times; here's how to check allotment status online",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-subscribed-over-3-times-heres-how-to-check-allotment-status-online/articleshow/136311426.cms",
-          "source": "Economic Times",
-          "date": "2026-12-01"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-subscribed-over-3-times-heres-how-to-check-allotment-status-online/articleshow/136311426.cms"
         },
         {
+          "date": "2026-11-30",
+          "source": "Economic Times",
           "title": "Foodlink F&B Holdings IPO Day 3: Issue booked 3 times on last day of bidding. Check allotment date and other key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-day-3-issue-booked-2-86-times-on-last-day-of-bidding-check-allotment-date-and-other-key-details/articleshow/136297175.cms",
-          "source": "Economic Times",
-          "date": "2026-11-30"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-day-3-issue-booked-2-86-times-on-last-day-of-bidding-check-allotment-date-and-other-key-details/articleshow/136297175.cms"
         },
         {
-          "title": "Foodlink F&B Holdings IPO sees strong demand on closing day",
-          "url": "https://www.thehindubusinessline.com/markets/foodlink-fb-holdings-ipo-sees-strong-demand-on-closing-day/article71760598.ece",
+          "date": "2026-11-30",
           "source": "BusinessLine",
-          "date": "2026-11-30"
+          "title": "Foodlink F&B Holdings IPO sees strong demand on closing day",
+          "url": "https://www.thehindubusinessline.com/markets/foodlink-fb-holdings-ipo-sees-strong-demand-on-closing-day/article71760598.ece"
         },
         {
+          "date": "2026-11-26",
+          "source": "Economic Times",
           "title": "Foodlink F&B Holdings IPO Day 1: Issue fully subscribed on strong retail push",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-day-1-issue-subscribed-29-retail-portion-fully-booked/articleshow/136184706.cms",
-          "source": "Economic Times",
-          "date": "2026-11-26"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-day-1-issue-subscribed-29-retail-portion-fully-booked/articleshow/136184706.cms"
         },
         {
+          "date": "2026-11-26",
+          "source": "Economic Times",
           "title": "Foodlink F&B Holdings IPO opens for subscription. Should you apply or skip?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-opens-today-check-price-band-lot-size-how-to-apply-and-whether-you-should-subscribe/articleshow/136176395.cms",
-          "source": "Economic Times",
-          "date": "2026-11-26"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-opens-today-check-price-band-lot-size-how-to-apply-and-whether-you-should-subscribe/articleshow/136176395.cms"
         },
         {
-          "title": "Foodlink F&B Holdings announces price band for Rs 361-crore IPO. Check key dates & other details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-announces-price-band-for-rs-361-crore-ipo-check-key-dates-other-details/articleshow/136091391.cms",
+          "date": "2026-11-23",
           "source": "Economic Times",
-          "date": "2026-11-23"
+          "title": "Foodlink F&B Holdings announces price band for Rs 361-crore IPO. Check key dates & other details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-announces-price-band-for-rs-361-crore-ipo-check-key-dates-other-details/articleshow/136091391.cms"
         }
       ],
       "unconfirmed": false
@@ -4317,12 +4273,12 @@
       "price": 99,
       "segment": "SME",
       "sub": {
-        "retail": 1.48,
-        "nii": 0.6,
-        "total": 1.04
+        "retail": 1.73,
+        "nii": 0.69,
+        "total": 1.21
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-01T10:42",
+      "sub_asof": "2026-12-01T11:00",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Horizon Management Private Limited"
@@ -4340,7 +4296,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 3600000.0,
-      "updated_on": "2026-12-01T10:45+05:30",
+      "updated_on": "2026-12-01T11:00+05:30",
       "reservation": {
         "nii": 50.04,
         "retail": 49.96
@@ -4352,38 +4308,38 @@
       },
       "reservation_detail": {
         "nii": {
-          "pct": 50.04,
-          "shares": 1711200
+          "shares": 1711200,
+          "pct": 50.04
         },
         "retail": {
-          "pct": 49.96,
-          "shares": 1708800
+          "shares": 1708800,
+          "pct": 49.96
         }
       },
       "uses": [
         {
-          "cr": 2.0,
-          "use": "Asset"
+          "use": "Asset",
+          "cr": 2.0
         },
         {
-          "cr": 0.6,
-          "use": "Asset"
+          "use": "Asset",
+          "cr": 0.6
         },
         {
-          "cr": 3.97,
-          "use": "Factory"
+          "use": "Factory",
+          "cr": 3.97
         },
         {
-          "cr": 13.0,
-          "use": "Working Capital"
+          "use": "Working Capital",
+          "cr": 13.0
         },
         {
-          "cr": 4.34,
-          "use": "Other"
+          "use": "Other",
+          "cr": 4.34
         },
         {
-          "cr": 4.0,
-          "use": "Expenditure"
+          "use": "Expenditure",
+          "cr": 4.0
         }
       ],
       "lot_basis": "tracker",
@@ -4449,10 +4405,10 @@
       },
       "news": [
         {
-          "title": "Airpro Technology IPO receives 80% bids on Day 1; check issue details, objectives and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/airpro-technology-ipo-opens-today-check-issue-details-objectives-and-key-dates/articleshow/136207302.cms",
+          "date": "2026-11-27",
           "source": "Economic Times",
-          "date": "2026-11-27"
+          "title": "Airpro Technology IPO receives 80% bids on Day 1; check issue details, objectives and key dates",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/airpro-technology-ipo-opens-today-check-issue-details-objectives-and-key-dates/articleshow/136207302.cms"
         }
       ],
       "unconfirmed": false
@@ -4473,12 +4429,13 @@
       "price": 180,
       "segment": "SME",
       "sub": {
-        "retail": 0.08,
-        "nii": 0.01,
-        "total": 0.05
+        "retail": 0.38,
+        "nii": 0.29,
+        "qib": 10.91,
+        "total": 3.33
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-01T10:44",
+      "sub_asof": "2026-12-01T11:00",
       "registrar": "Mufg Intime India Private Limited",
       "lead_managers": [
         "D and A Financial Service Private Limited"
@@ -4503,7 +4460,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 2160000.0,
-      "updated_on": "2026-12-01T10:45+05:30",
+      "updated_on": "2026-12-01T11:00+05:30",
       "reservation": {
         "qib": 49.35,
         "nii": 15.16,
@@ -4516,27 +4473,27 @@
       },
       "tracker_rating": 3,
       "reservation_detail": {
-        "nii": {
-          "pct": 15.16,
-          "shares": 432000
-        },
         "qib": {
-          "pct": 49.35,
-          "shares": 1406400
+          "shares": 1406400,
+          "pct": 49.35
+        },
+        "nii": {
+          "shares": 432000,
+          "pct": 15.16
         },
         "retail": {
-          "pct": 35.49,
-          "shares": 1011200
+          "shares": 1011200,
+          "pct": 35.49
         }
       },
       "uses": [
         {
-          "cr": 29.3,
-          "use": "Working Capital"
+          "use": "Working Capital",
+          "cr": 29.3
         },
         {
-          "cr": 7.0,
-          "use": "Debt"
+          "use": "Debt",
+          "cr": 7.0
         }
       ],
       "lot_basis": "tracker",
@@ -4638,7 +4595,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 27000000.0,
-      "updated_on": "2026-12-01T10:45+05:30",
+      "updated_on": "2026-12-01T11:00+05:30",
       "bse_ipo_no": "8102",
       "gmp_sources": [],
       "gmp_history": [],
@@ -4676,15 +4633,15 @@
       "price": 172,
       "segment": "SME",
       "sub": {
-        "qib": 3.5,
-        "nii": 0.95,
-        "bnii": 0.83,
-        "snii": 1.19,
-        "retail": 1.16,
-        "total": 1.78
+        "qib": 17.5,
+        "nii": 1.67,
+        "bnii": 1.46,
+        "snii": 2.1,
+        "retail": 1.96,
+        "total": 6.34
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-01T10:42",
+      "sub_asof": "2026-12-01T10:57",
       "registrar": "Bigshare Services Private Limited",
       "lead_managers": [
         "Sarthi Capital Advisors Private Limited"
@@ -4724,12 +4681,21 @@
           "snii": 1.19,
           "retail": 1.16,
           "total": 1.78
+        },
+        {
+          "at": "2026-12-01T11:00+05:30",
+          "qib": 17.5,
+          "nii": 1.67,
+          "bnii": 1.46,
+          "snii": 2.1,
+          "retail": 1.96,
+          "total": 6.34
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 5093891.0,
-      "updated_on": "2026-12-01T10:45+05:30",
+      "updated_on": "2026-12-01T11:00+05:30",
       "bse_ipo_no": "8100",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_25052026235319_Matangi_Draft_Red_Herring_Prospectus.pdf",
       "reservation": {
@@ -4745,16 +4711,16 @@
       "tracker_rating": 3,
       "uses": [
         {
-          "cr": 45.0,
-          "use": "Debt"
+          "use": "Debt",
+          "cr": 45.0
         },
         {
-          "cr": 19.06,
-          "use": "Facility"
+          "use": "Facility",
+          "cr": 19.06
         },
         {
-          "cr": 8.44,
-          "use": "Facility"
+          "use": "Facility",
+          "cr": 8.44
         }
       ],
       "gmp_sources": [
@@ -4837,16 +4803,16 @@
       "status": "open",
       "news": [
         {
-          "title": "Matangi Rubber IPO opens for subscription. Check price band, lot size and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/matangi-rubber-ipo-opens-today-from-price-band-and-lot-size-to-key-dates-heres-all-you-need-to-know/articleshow/136311488.cms",
+          "date": "2026-12-01",
           "source": "Economic Times",
-          "date": "2026-12-01"
+          "title": "Matangi Rubber IPO opens for subscription. Check price band, lot size and key dates",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/matangi-rubber-ipo-opens-today-from-price-band-and-lot-size-to-key-dates-heres-all-you-need-to-know/articleshow/136311488.cms"
         },
         {
-          "title": "Matangi Rubber’s Rs 125.16 cr IPO opens Dec 1: Check price band, lot size and other key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/matangi-rubbers-rs-125-16-cr-ipo-opens-dec-1-check-price-band-lot-size-and-other-key-details/articleshow/136101832.cms",
+          "date": "2026-11-23",
           "source": "Economic Times",
-          "date": "2026-11-23"
+          "title": "Matangi Rubber’s Rs 125.16 cr IPO opens Dec 1: Check price band, lot size and other key details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/matangi-rubbers-rs-125-16-cr-ipo-opens-dec-1-check-price-band-lot-size-and-other-key-details/articleshow/136101832.cms"
         }
       ],
       "unconfirmed": false
@@ -4878,58 +4844,58 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 76203006.0,
-      "updated_on": "2026-12-01T10:45+05:30",
+      "updated_on": "2026-12-01T11:00+05:30",
       "bse_ipo_no": "8105",
       "tracker_rating": 1,
       "uses": [
         {
-          "cr": 198.2,
-          "use": "New Facility"
+          "use": "New Facility",
+          "cr": 198.2
         },
         {
-          "cr": 100.0,
-          "use": "Debt Payment"
+          "use": "Debt Payment",
+          "cr": 100.0
         },
         {
-          "cr": 27.5,
-          "use": "Debt Payment"
+          "use": "Debt Payment",
+          "cr": 27.5
         }
       ],
       "sector": "Personal Care",
       "fin": {
         "years": [
           {
-            "assets": 780.15,
-            "debt": 260.08,
-            "ebitda": 153.59,
+            "y": "FY24",
             "income": 766.61,
-            "net_worth": 319.36,
             "pat": 93.97,
-            "roce": 21.9,
+            "ebitda": 153.59,
+            "net_worth": 319.36,
+            "debt": 260.08,
+            "assets": 780.15,
             "roe": 34.5,
-            "y": "FY24"
+            "roce": 21.9
           },
           {
-            "assets": 1002.31,
-            "debt": 354.82,
-            "ebitda": 162.72,
+            "y": "FY25",
             "income": 959.67,
-            "net_worth": 399.92,
             "pat": 80.67,
-            "roce": 17.65,
+            "ebitda": 162.72,
+            "net_worth": 399.92,
+            "debt": 354.82,
+            "assets": 1002.31,
             "roe": 20.17,
-            "y": "FY25"
+            "roce": 17.65
           },
           {
-            "assets": 1368.2,
-            "debt": 443.06,
-            "ebitda": 192.77,
+            "y": "FY26",
             "income": 1212.44,
-            "net_worth": 553.22,
             "pat": 95.59,
-            "roce": 14.48,
+            "ebitda": 192.77,
+            "net_worth": 553.22,
+            "debt": 443.06,
+            "assets": 1368.2,
             "roe": 20.06,
-            "y": "FY26"
+            "roce": 14.48
           }
         ],
         "ratios": {}
@@ -4984,10 +4950,10 @@
       "status": "upcoming",
       "news": [
         {
-          "title": "Encube Ethicals, Swara Baby Products among 7 IPOs to raise Rs 5,122 crore this week. Check details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms",
+          "date": "2026-11-30",
           "source": "Economic Times",
-          "date": "2026-11-30"
+          "title": "Encube Ethicals, Swara Baby Products among 7 IPOs to raise Rs 5,122 crore this week. Check details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms"
         }
       ],
       "unconfirmed": false
@@ -5235,10 +5201,10 @@
       },
       "news": [
         {
-          "title": "Airpro Technology IPO receives 80% bids on Day 1; check issue details, objectives and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/airpro-technology-ipo-opens-today-check-issue-details-objectives-and-key-dates/articleshow/136207302.cms",
+          "date": "2026-11-27",
           "source": "Economic Times",
-          "date": "2026-11-27"
+          "title": "Airpro Technology IPO receives 80% bids on Day 1; check issue details, objectives and key dates",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/airpro-technology-ipo-opens-today-check-issue-details-objectives-and-key-dates/articleshow/136207302.cms"
         }
       ],
       "unconfirmed": true
@@ -5258,8 +5224,8 @@
       "tracker_rating": 4,
       "uses": [
         {
-          "cr": 2830.79,
-          "use": "OFS"
+          "use": "OFS",
+          "cr": 2830.79
         }
       ],
       "sector": "Pharmaceutical formulations",
@@ -5308,22 +5274,22 @@
       "status": "upcoming",
       "news": [
         {
+          "date": "2026-11-30",
+          "source": "Economic Times",
           "title": "Encube Ethicals to open Rs 2,830-crore IPO on December 3. Check price band and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-to-open-rs-2830-crore-ipo-on-december-3-check-price-band-and-key-dates/articleshow/136292235.cms",
-          "source": "Economic Times",
-          "date": "2026-11-30"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-to-open-rs-2830-crore-ipo-on-december-3-check-price-band-and-key-dates/articleshow/136292235.cms"
         },
         {
+          "date": "2026-11-30",
+          "source": "Economic Times",
           "title": "Encube Ethicals, Swara Baby Products among 7 IPOs to raise Rs 5,122 crore this week. Check details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms",
-          "source": "Economic Times",
-          "date": "2026-11-30"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-swara-baby-products-among-7-ipos-to-raise-rs-5122-crore-this-week-check-details/slideshow/136287718.cms"
         },
         {
-          "title": "Encube Ethicals’ ₹2,830 cr IPO to open on Dec 3",
-          "url": "https://www.thehindubusinessline.com/markets/encube-ethicals-2830-cr-ipo-to-open-on-dec-3/article71759697.ece",
+          "date": "2026-11-30",
           "source": "BusinessLine",
-          "date": "2026-11-30"
+          "title": "Encube Ethicals’ ₹2,830 cr IPO to open on Dec 3",
+          "url": "https://www.thehindubusinessline.com/markets/encube-ethicals-2830-cr-ipo-to-open-on-dec-3/article71759697.ece"
         }
       ],
       "unconfirmed": true
@@ -5457,40 +5423,40 @@
       "status": "closed",
       "news": [
         {
+          "date": "2026-12-01",
+          "source": "Economic Times",
           "title": "Foodlink F&B Holdings IPO subscribed over 3 times; here's how to check allotment status online",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-subscribed-over-3-times-heres-how-to-check-allotment-status-online/articleshow/136311426.cms",
-          "source": "Economic Times",
-          "date": "2026-12-01"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-subscribed-over-3-times-heres-how-to-check-allotment-status-online/articleshow/136311426.cms"
         },
         {
+          "date": "2026-11-30",
+          "source": "Economic Times",
           "title": "Foodlink F&B Holdings IPO Day 3: Issue booked 3 times on last day of bidding. Check allotment date and other key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-day-3-issue-booked-2-86-times-on-last-day-of-bidding-check-allotment-date-and-other-key-details/articleshow/136297175.cms",
-          "source": "Economic Times",
-          "date": "2026-11-30"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-day-3-issue-booked-2-86-times-on-last-day-of-bidding-check-allotment-date-and-other-key-details/articleshow/136297175.cms"
         },
         {
-          "title": "Foodlink F&B Holdings IPO sees strong demand on closing day",
-          "url": "https://www.thehindubusinessline.com/markets/foodlink-fb-holdings-ipo-sees-strong-demand-on-closing-day/article71760598.ece",
+          "date": "2026-11-30",
           "source": "BusinessLine",
-          "date": "2026-11-30"
+          "title": "Foodlink F&B Holdings IPO sees strong demand on closing day",
+          "url": "https://www.thehindubusinessline.com/markets/foodlink-fb-holdings-ipo-sees-strong-demand-on-closing-day/article71760598.ece"
         },
         {
+          "date": "2026-11-26",
+          "source": "Economic Times",
           "title": "Foodlink F&B Holdings IPO Day 1: Issue fully subscribed on strong retail push",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-day-1-issue-subscribed-29-retail-portion-fully-booked/articleshow/136184706.cms",
-          "source": "Economic Times",
-          "date": "2026-11-26"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-day-1-issue-subscribed-29-retail-portion-fully-booked/articleshow/136184706.cms"
         },
         {
+          "date": "2026-11-26",
+          "source": "Economic Times",
           "title": "Foodlink F&B Holdings IPO opens for subscription. Should you apply or skip?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-opens-today-check-price-band-lot-size-how-to-apply-and-whether-you-should-subscribe/articleshow/136176395.cms",
-          "source": "Economic Times",
-          "date": "2026-11-26"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-opens-today-check-price-band-lot-size-how-to-apply-and-whether-you-should-subscribe/articleshow/136176395.cms"
         },
         {
-          "title": "Foodlink F&B Holdings announces price band for Rs 361-crore IPO. Check key dates & other details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-announces-price-band-for-rs-361-crore-ipo-check-key-dates-other-details/articleshow/136091391.cms",
+          "date": "2026-11-23",
           "source": "Economic Times",
-          "date": "2026-11-23"
+          "title": "Foodlink F&B Holdings announces price band for Rs 361-crore IPO. Check key dates & other details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-announces-price-band-for-rs-361-crore-ipo-check-key-dates-other-details/articleshow/136091391.cms"
         }
       ],
       "unconfirmed": false
@@ -5507,56 +5473,56 @@
       "price": 473,
       "segment": "MAIN",
       "size_cr": 1112.6,
-      "tracker_rating": 3,
+      "tracker_rating": 2,
       "uses": [
         {
-          "cr": 509.85,
-          "use": "Debt"
+          "use": "Debt",
+          "cr": 509.85
         },
         {
-          "cr": 93.87,
-          "use": "Subsidiaries"
+          "use": "Subsidiaries",
+          "cr": 93.87
         },
         {
-          "cr": 415.98,
-          "use": "Subsidiaries"
+          "use": "Subsidiaries",
+          "cr": 415.98
         }
       ],
       "sector": "Medical Equipment & Supplies",
       "fin": {
         "years": [
           {
-            "assets": 2989.2,
-            "debt": 813.1,
-            "ebitda": 190.45,
+            "y": "FY24",
             "income": 1582.26,
-            "net_worth": 2681.02,
             "pat": -4.88,
-            "roce": 8.56,
+            "ebitda": 190.45,
+            "net_worth": 2681.02,
+            "debt": 813.1,
+            "assets": 2989.2,
             "roe": -0.31,
-            "y": "FY24"
+            "roce": 8.56
           },
           {
-            "assets": 3641.34,
-            "debt": 1729.46,
-            "ebitda": 309.4,
+            "y": "FY25",
             "income": 1959.58,
-            "net_worth": 2752.52,
             "pat": 70.68,
-            "roce": 14.54,
+            "ebitda": 309.4,
+            "net_worth": 2752.52,
+            "debt": 1729.46,
+            "assets": 3641.34,
             "roe": 5.35,
-            "y": "FY25"
+            "roce": 14.54
           },
           {
-            "assets": 4196.89,
-            "debt": 832.46,
-            "ebitda": 412.38,
+            "y": "FY26",
             "income": 2656.76,
-            "net_worth": 3789.75,
             "pat": 291.65,
-            "roce": 19.94,
+            "ebitda": 412.38,
+            "net_worth": 3789.75,
+            "debt": 832.46,
+            "assets": 4196.89,
             "roe": 12.63,
-            "y": "FY26"
+            "roce": 19.94
           }
         ],
         "ratios": {}
@@ -5606,28 +5572,28 @@
       "status": "upcoming",
       "news": [
         {
+          "date": "2026-11-30",
+          "source": "Economic Times",
           "title": "Integris Medtech Rs 1,113 cr IPO to open on Dec 4; check price band, objectives and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/integris-medtech-rs-1113-cr-ipo-to-open-on-dec-4-check-price-band-objectives-and-key-dates/articleshow/136283450.cms",
-          "source": "Economic Times",
-          "date": "2026-11-30"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/integris-medtech-rs-1113-cr-ipo-to-open-on-dec-4-check-price-band-objectives-and-key-dates/articleshow/136283450.cms"
         },
         {
-          "title": "Integris Medtech IPO to open on Dec 4; aims to raise up to ₹1,113 cr",
-          "url": "https://www.thehindubusinessline.com/markets/stock-markets/integris-medtech-ipo-to-open-on-dec-4-aims-to-raise-up-to-1113-cr/article71759733.ece",
+          "date": "2026-11-30",
           "source": "BusinessLine",
-          "date": "2026-11-30"
+          "title": "Integris Medtech IPO to open on Dec 4; aims to raise up to ₹1,113 cr",
+          "url": "https://www.thehindubusinessline.com/markets/stock-markets/integris-medtech-ipo-to-open-on-dec-4-aims-to-raise-up-to-1113-cr/article71759733.ece"
         },
         {
+          "date": "2026-11-22",
+          "source": "Economic Times",
           "title": "IPO watch: Foodlink F&B Holdings, Integris Medtech among three new issues to open for subscriptions this week; check details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-watch-foodlink-fb-holdings-integris-medtech-among-three-new-issues-to-open-for-subscriptions-this-week-check-details/articleshow/136070288.cms",
-          "source": "Economic Times",
-          "date": "2026-11-22"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-watch-foodlink-fb-holdings-integris-medtech-among-three-new-issues-to-open-for-subscriptions-this-week-check-details/articleshow/136070288.cms"
         },
         {
-          "title": "Integris Medtech to launch Rs 3,000-crore IPO next week",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/integris-medtech-to-launch-rs-3000-crore-ipo-next-week/articleshow/136009497.cms",
+          "date": "2026-11-20",
           "source": "Economic Times",
-          "date": "2026-11-20"
+          "title": "Integris Medtech to launch Rs 3,000-crore IPO next week",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/integris-medtech-to-launch-rs-3000-crore-ipo-next-week/articleshow/136009497.cms"
         }
       ],
       "unconfirmed": true
@@ -5647,45 +5613,45 @@
       "tracker_rating": 4,
       "uses": [
         {
-          "cr": 120.0,
-          "use": "Working Capital"
+          "use": "Working Capital",
+          "cr": 120.0
         }
       ],
       "sector": "Civil Construction",
       "fin": {
         "years": [
           {
-            "assets": 0,
-            "debt": 0,
-            "ebitda": 0,
+            "y": "FY23",
             "income": 0,
-            "net_worth": 0,
             "pat": 0,
-            "roce": 10.53,
+            "ebitda": 0,
+            "net_worth": 0,
+            "debt": 0,
+            "assets": 0,
             "roe": 10.53,
-            "y": "FY23"
+            "roce": 10.53
           },
           {
-            "assets": 240.81,
-            "debt": 0,
-            "ebitda": 31.89,
+            "y": "FY24",
             "income": 392.14,
-            "net_worth": 9.68,
             "pat": 14.83,
-            "roce": 20.05,
+            "ebitda": 31.89,
+            "net_worth": 9.68,
+            "debt": 0,
+            "assets": 240.81,
             "roe": 24.67,
-            "y": "FY24"
+            "roce": 20.05
           },
           {
-            "assets": 294,
-            "debt": 0,
-            "ebitda": 39,
+            "y": "FY25",
             "income": 477.29,
-            "net_worth": 17,
             "pat": 18,
-            "roce": 21.95,
+            "ebitda": 39,
+            "net_worth": 17,
+            "debt": 0,
+            "assets": 294,
             "roe": 24.86,
-            "y": "FY25"
+            "roce": 21.95
           }
         ],
         "ratios": {}
@@ -5776,10 +5742,58 @@
       "price": 114,
       "segment": "SME",
       "size_cr": 16.54,
-      "tracker_rating": 1,
+      "uses": [
+        {
+          "use": "Expansion",
+          "cr": 9.35
+        },
+        {
+          "use": "Operations",
+          "cr": 3.0
+        }
+      ],
+      "sector": "Other Industrial Products",
+      "fin": {
+        "years": [
+          {
+            "y": "FY24",
+            "income": 8.29,
+            "pat": 0.79,
+            "ebitda": 1.35,
+            "net_worth": 3.29,
+            "debt": 1.98,
+            "assets": 7.82,
+            "roe": 29.87,
+            "roce": 29
+          },
+          {
+            "y": "FY25",
+            "income": 11.62,
+            "pat": 1.29,
+            "ebitda": 2.4,
+            "net_worth": 4.02,
+            "debt": 1.47,
+            "assets": 8.21,
+            "roe": 35.34,
+            "roce": 42.49
+          },
+          {
+            "y": "FY26",
+            "income": 14.17,
+            "pat": 2.8,
+            "ebitda": 3.92,
+            "net_worth": 6.82,
+            "debt": 2.62,
+            "assets": 13.68,
+            "roe": 51.57,
+            "roce": 42.15
+          }
+        ],
+        "ratios": {}
+      },
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-01T10:45"
+        "at": "2026-12-01T11:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -5805,7 +5819,7 @@
       "sector": "Engineering / Metal Fabrication",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-01T10:45"
+        "at": "2026-12-01T11:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -5826,7 +5840,7 @@
       "price": 642,
       "segment": "MAIN",
       "size_cr": 550.0,
-      "tracker_rating": 3,
+      "tracker_rating": 1,
       "uses": [
         {
           "cr": 231.78,
@@ -5911,34 +5925,34 @@
       "status": "upcoming",
       "news": [
         {
+          "date": "2026-12-01",
+          "source": "Economic Times",
           "title": "TMC Transformers’ Rs 550-crore IPO price band announced. Check important dates, other details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-price-band-announced-check-important-dates-other-details/articleshow/136311586.cms",
-          "source": "Economic Times",
-          "date": "2026-12-01"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-price-band-announced-check-important-dates-other-details/articleshow/136311586.cms"
         },
         {
-          "title": "TMC Transformers IPO: Price band set at ₹611-642 per share; issue opens on December 4",
-          "url": "https://www.cnbctv18.com/market/tmc-transformers-ipo-price-band-set-subscription-opens-december-4-20044913.htm",
+          "date": "2026-12-01",
           "source": "cnbctv18.com",
-          "date": "2026-12-01"
+          "title": "TMC Transformers IPO: Price band set at ₹611-642 per share; issue opens on December 4",
+          "url": "https://www.cnbctv18.com/market/tmc-transformers-ipo-price-band-set-subscription-opens-december-4-20044913.htm"
         },
         {
-          "title": "TMC Transformers Gears Up For Market Debut, ₹550 Crore IPO Priced At ₹611-642 Per Share",
-          "url": "https://www.freepressjournal.in/business/tmc-transformers-gears-up-for-market-debut-550-crore-ipo-priced-at-611-642-per-share",
+          "date": "2026-12-01",
           "source": "freepressjournal.in",
-          "date": "2026-12-01"
+          "title": "TMC Transformers Gears Up For Market Debut, ₹550 Crore IPO Priced At ₹611-642 Per Share",
+          "url": "https://www.freepressjournal.in/business/tmc-transformers-gears-up-for-market-debut-550-crore-ipo-priced-at-611-642-per-share"
         },
         {
-          "title": "TMC Transformers' ₹550-cr IPO to open on Dec 4; price band fixed at ₹611-642",
-          "url": "https://www.thehindubusinessline.com/markets/stock-markets/tmc-transformers-550-cr-ipo-to-open-on-dec-4-price-band-fixed-at-611-642/article71763786.ece",
+          "date": "2026-12-01",
           "source": "BusinessLine",
-          "date": "2026-12-01"
+          "title": "TMC Transformers' ₹550-cr IPO to open on Dec 4; price band fixed at ₹611-642",
+          "url": "https://www.thehindubusinessline.com/markets/stock-markets/tmc-transformers-550-cr-ipo-to-open-on-dec-4-price-band-fixed-at-611-642/article71763786.ece"
         },
         {
-          "title": "TMC Transformers' Rs 550 crore IPO to open on December 4. Check all details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-to-open-on-december-4-check-all-details/articleshow/136299374.cms",
+          "date": "2026-11-30",
           "source": "Economic Times",
-          "date": "2026-11-30"
+          "title": "TMC Transformers' Rs 550 crore IPO to open on December 4. Check all details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-to-open-on-december-4-check-all-details/articleshow/136299374.cms"
         }
       ],
       "unconfirmed": true
@@ -5955,21 +5969,20 @@
       "price": 175,
       "segment": "MAIN",
       "size_cr": 662.65,
-      "tracker_rating": 1,
       "uses": [
         {
-          "cr": 135.0,
-          "use": "Working Capital"
+          "use": "Working Capital",
+          "cr": 135.0
         },
         {
-          "cr": 45.0,
-          "use": "Debt"
+          "use": "Debt",
+          "cr": 45.0
         }
       ],
       "sector": "Tour, Travel Related Services",
       "gmp_watch": {
-        "sources": 2,
-        "at": "2026-12-01T10:45"
+        "sources": 1,
+        "at": "2026-12-01T11:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -5978,10 +5991,10 @@
       "status": "upcoming",
       "news": [
         {
-          "title": "Travelstack Tech to float ₹663-cr IPO on Dec 4",
-          "url": "https://www.thehindubusinessline.com/markets/stock-markets/travelstack-tech-to-float-663-cr-ipo-on-dec-4/article71763838.ece",
+          "date": "2026-12-01",
           "source": "BusinessLine",
-          "date": "2026-12-01"
+          "title": "Travelstack Tech to float ₹663-cr IPO on Dec 4",
+          "url": "https://www.thehindubusinessline.com/markets/stock-markets/travelstack-tech-to-float-663-cr-ipo-on-dec-4/article71763838.ece"
         }
       ],
       "unconfirmed": true
@@ -6001,17 +6014,17 @@
       "size_cr": 25.78,
       "tracker_rating": 1,
       "reservation_detail": {
-        "nii": {
-          "pct": 15.88,
-          "shares": 432000
-        },
         "qib": {
-          "pct": 48.94,
-          "shares": 1331200
+          "shares": 1331200,
+          "pct": 48.94
+        },
+        "nii": {
+          "shares": 432000,
+          "pct": 15.88
         },
         "retail": {
-          "pct": 35.18,
-          "shares": 956800
+          "shares": 956800,
+          "pct": 35.18
         }
       },
       "reservation": {
@@ -6021,45 +6034,45 @@
       },
       "uses": [
         {
-          "cr": 19.3,
-          "use": "Capital Expense"
+          "use": "Capital Expense",
+          "cr": 19.3
         }
       ],
       "sector": "Edible Oil",
       "fin": {
         "years": [
           {
-            "assets": 15.02,
-            "debt": 8.47,
-            "ebitda": 1.3,
+            "y": "FY24",
             "income": 79.79,
-            "net_worth": 3.88,
             "pat": 0.73,
-            "roce": 9.71,
+            "ebitda": 1.3,
+            "net_worth": 3.88,
+            "debt": 8.47,
+            "assets": 15.02,
             "roe": 36.63,
-            "y": "FY24"
+            "roce": 9.71
           },
           {
-            "assets": 20.06,
-            "debt": 9.95,
-            "ebitda": 4.55,
+            "y": "FY25",
             "income": 237.3,
-            "net_worth": 6.96,
             "pat": 2.74,
-            "roce": 25.6,
+            "ebitda": 4.55,
+            "net_worth": 6.96,
+            "debt": 9.95,
+            "assets": 20.06,
             "roe": 50.49,
-            "y": "FY25"
+            "roce": 25.6
           },
           {
-            "assets": 28.56,
-            "debt": 10.79,
-            "ebitda": 7.74,
+            "y": "FY26",
             "income": 310.27,
-            "net_worth": 15.06,
             "pat": 5.06,
-            "roce": 28.04,
+            "ebitda": 7.74,
+            "net_worth": 15.06,
+            "debt": 10.79,
+            "assets": 28.56,
             "roe": 45.91,
-            "y": "FY26"
+            "roce": 28.04
           }
         ],
         "ratios": {}
