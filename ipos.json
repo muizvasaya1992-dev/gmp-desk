@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T06:45+05:30",
+  "generated_at": "2026-12-02T07:00+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-01T12:58+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-02T06:45+05:30",
+    "nse_ok_at": "2026-12-02T07:00+05:30",
     "bse_ok_at": "2026-12-01T13:04+05:30"
   },
   "ipos": [
@@ -3886,7 +3886,7 @@
         {
           "source": "Tracker C",
           "gmp": 1,
-          "at": "2026-12-01T23:37"
+          "at": "2026-12-02T06:37"
         },
         {
           "source": "Tracker D",
@@ -3938,8 +3938,8 @@
       "gmp_high": 25,
       "exchange": "SME",
       "gmp": 1,
-      "gmp_asof": "2026-12-02T06:11",
-      "gmp_source_latest": "Tracker B",
+      "gmp_asof": "2026-12-02T06:37",
+      "gmp_source_latest": "Tracker C",
       "gmp_pct": 0.7,
       "gmp_spread": {
         "min": 1,
@@ -4297,38 +4297,38 @@
       },
       "reservation_detail": {
         "nii": {
-          "pct": 50.04,
-          "shares": 1711200
+          "shares": 1711200,
+          "pct": 50.04
         },
         "retail": {
-          "pct": 49.96,
-          "shares": 1708800
+          "shares": 1708800,
+          "pct": 49.96
         }
       },
       "uses": [
         {
-          "cr": 2.0,
-          "use": "Asset"
+          "use": "Asset",
+          "cr": 2.0
         },
         {
-          "cr": 0.6,
-          "use": "Asset"
+          "use": "Asset",
+          "cr": 0.6
         },
         {
-          "cr": 3.97,
-          "use": "Factory"
+          "use": "Factory",
+          "cr": 3.97
         },
         {
-          "cr": 13.0,
-          "use": "Working Capital"
+          "use": "Working Capital",
+          "cr": 13.0
         },
         {
-          "cr": 4.34,
-          "use": "Other"
+          "use": "Other",
+          "cr": 4.34
         },
         {
-          "cr": 4.0,
-          "use": "Expenditure"
+          "use": "Expenditure",
+          "cr": 4.0
         }
       ],
       "lot_basis": "tracker",
@@ -4458,27 +4458,27 @@
       },
       "tracker_rating": 3,
       "reservation_detail": {
-        "nii": {
-          "pct": 15.16,
-          "shares": 432000
-        },
         "qib": {
-          "pct": 49.35,
-          "shares": 1406400
+          "shares": 1406400,
+          "pct": 49.35
+        },
+        "nii": {
+          "shares": 432000,
+          "pct": 15.16
         },
         "retail": {
-          "pct": 35.49,
-          "shares": 1011200
+          "shares": 1011200,
+          "pct": 35.49
         }
       },
       "uses": [
         {
-          "cr": 29.3,
-          "use": "Working Capital"
+          "use": "Working Capital",
+          "cr": 29.3
         },
         {
-          "cr": 7.0,
-          "use": "Debt"
+          "use": "Debt",
+          "cr": 7.0
         }
       ],
       "lot_basis": "tracker",
@@ -4486,7 +4486,7 @@
         {
           "source": "Tracker C",
           "gmp": 26,
-          "at": "2026-12-01T23:37"
+          "at": "2026-12-02T06:37"
         },
         {
           "source": "Tracker D",
@@ -4538,8 +4538,8 @@
       "gmp_high": 26,
       "exchange": "SME",
       "gmp": 26,
-      "gmp_asof": "2026-12-02T06:15",
-      "gmp_source_latest": "Tracker D",
+      "gmp_asof": "2026-12-02T06:37",
+      "gmp_source_latest": "Tracker C",
       "gmp_pct": 14.44,
       "gmp_spread": {
         "min": 26,
@@ -4849,16 +4849,16 @@
       "tracker_rating": 3,
       "uses": [
         {
-          "cr": 45.0,
-          "use": "Debt"
+          "use": "Debt",
+          "cr": 45.0
         },
         {
-          "cr": 19.06,
-          "use": "Facility"
+          "use": "Facility",
+          "cr": 19.06
         },
         {
-          "cr": 8.44,
-          "use": "Facility"
+          "use": "Facility",
+          "cr": 8.44
         }
       ],
       "gmp_sources": [
@@ -4870,7 +4870,7 @@
         {
           "source": "Tracker C",
           "gmp": 34,
-          "at": "2026-12-01T23:37"
+          "at": "2026-12-02T06:37"
         },
         {
           "source": "Tracker D",
@@ -4926,8 +4926,8 @@
       "gmp_high": 34,
       "exchange": "SME",
       "gmp": 34,
-      "gmp_asof": "2026-12-02T06:15",
-      "gmp_source_latest": "Tracker D",
+      "gmp_asof": "2026-12-02T06:37",
+      "gmp_source_latest": "Tracker C",
       "gmp_pct": 19.77,
       "gmp_spread": {
         "min": 20,
@@ -5025,52 +5025,52 @@
       "tracker_rating": 1,
       "uses": [
         {
-          "cr": 198.2,
-          "use": "New Facility"
+          "use": "New Facility",
+          "cr": 198.2
         },
         {
-          "cr": 100.0,
-          "use": "Debt Payment"
+          "use": "Debt Payment",
+          "cr": 100.0
         },
         {
-          "cr": 27.5,
-          "use": "Debt Payment"
+          "use": "Debt Payment",
+          "cr": 27.5
         }
       ],
       "fin": {
         "years": [
           {
-            "assets": 780.15,
-            "debt": 260.08,
-            "ebitda": 153.59,
+            "y": "FY24",
             "income": 766.61,
-            "net_worth": 319.36,
             "pat": 93.97,
-            "roce": 21.9,
+            "ebitda": 153.59,
+            "net_worth": 319.36,
+            "debt": 260.08,
+            "assets": 780.15,
             "roe": 34.5,
-            "y": "FY24"
+            "roce": 21.9
           },
           {
-            "assets": 1002.31,
-            "debt": 354.82,
-            "ebitda": 162.72,
+            "y": "FY25",
             "income": 959.67,
-            "net_worth": 399.92,
             "pat": 80.67,
-            "roce": 17.65,
+            "ebitda": 162.72,
+            "net_worth": 399.92,
+            "debt": 354.82,
+            "assets": 1002.31,
             "roe": 20.17,
-            "y": "FY25"
+            "roce": 17.65
           },
           {
-            "assets": 1368.2,
-            "debt": 443.06,
-            "ebitda": 192.77,
+            "y": "FY26",
             "income": 1212.44,
-            "net_worth": 553.22,
             "pat": 95.59,
-            "roce": 14.48,
+            "ebitda": 192.77,
+            "net_worth": 553.22,
+            "debt": 443.06,
+            "assets": 1368.2,
             "roe": 20.06,
-            "y": "FY26"
+            "roce": 14.48
           }
         ],
         "ratios": {}
@@ -5079,7 +5079,7 @@
         {
           "source": "Tracker C",
           "gmp": 1,
-          "at": "2026-12-01T23:37"
+          "at": "2026-12-02T06:37"
         },
         {
           "source": "Tracker D",
@@ -5123,8 +5123,8 @@
       "gmp_high": 3.25,
       "exchange": "SME",
       "gmp": 1,
-      "gmp_asof": "2026-12-02T06:25",
-      "gmp_source_latest": "Tracker B",
+      "gmp_asof": "2026-12-02T06:37",
+      "gmp_source_latest": "Tracker C",
       "gmp_pct": 0.9,
       "gmp_spread": {
         "min": 1,
@@ -5188,16 +5188,16 @@
       "tracker_rating": 4,
       "uses": [
         {
-          "cr": 2830.79,
-          "use": "OFS"
+          "use": "OFS",
+          "cr": 2830.79
         }
       ],
       "sector": "Pharmaceuticals",
       "gmp_sources": [
         {
           "source": "Tracker C",
-          "gmp": 180,
-          "at": "2026-12-01T22:02"
+          "gmp": 181,
+          "at": "2026-12-02T06:37"
         },
         {
           "source": "Tracker D",
@@ -5208,35 +5208,35 @@
       "gmp_history": [
         {
           "date": "2026-11-30",
-          "gmp": 167
+          "gmp": 160
         },
         {
           "date": "2026-12-01",
-          "gmp": 176
+          "gmp": 180
         },
         {
           "date": "2026-12-02",
-          "gmp": 176
+          "gmp": 181
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker C",
       "gmp_low": 160,
       "gmp_high": 186,
       "exchange": "SME",
-      "gmp": 176,
-      "gmp_asof": "2026-12-02T06:15",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 26.79,
+      "gmp": 181,
+      "gmp_asof": "2026-12-02T06:37",
+      "gmp_source_latest": "Tracker C",
+      "gmp_pct": 27.55,
       "gmp_spread": {
         "min": 176,
-        "max": 180,
-        "diff": 4,
+        "max": 181,
+        "diff": 5,
         "n": 2,
-        "diff_pct_of_price": 0.61
+        "diff_pct_of_price": 0.76
       },
       "gmp_trend": {
         "dir": "rising",
-        "change": 9,
+        "change": 21,
         "days": 3,
         "since": "2026-11-30"
       },
@@ -5288,56 +5288,56 @@
       "tracker_rating": 1,
       "uses": [
         {
-          "cr": 108.0,
-          "use": "Working Capital"
+          "use": "Working Capital",
+          "cr": 108.0
         },
         {
-          "cr": 36.0,
-          "use": "Debt"
+          "use": "Debt",
+          "cr": 36.0
         }
       ],
       "sector": "Tour, Travel Related Services",
       "fin": {
         "years": [
           {
-            "assets": 199.09,
-            "debt": 81.09,
-            "ebitda": -109.87,
+            "y": "FY24",
             "income": 559.08,
-            "net_worth": -572.81,
             "pat": -114.07,
-            "roce": null,
+            "ebitda": -109.87,
+            "net_worth": -572.81,
+            "debt": 81.09,
+            "assets": 199.09,
             "roe": null,
-            "y": "FY24"
+            "roce": null
           },
           {
-            "assets": 220.79,
-            "debt": 78.14,
-            "ebitda": 3.35,
+            "y": "FY25",
             "income": 725.22,
-            "net_worth": 130.74,
             "pat": -6.27,
-            "roce": null,
+            "ebitda": 3.35,
+            "net_worth": 130.74,
+            "debt": 78.14,
+            "assets": 220.79,
             "roe": null,
-            "y": "FY25"
+            "roce": null
           },
           {
-            "assets": 345.71,
-            "debt": 116.06,
-            "ebitda": 17.64,
+            "y": "FY26",
             "income": 975.07,
-            "net_worth": 193.45,
             "pat": 43.16,
-            "roce": 2.75,
+            "ebitda": 17.64,
+            "net_worth": 193.45,
+            "debt": 116.06,
+            "assets": 345.71,
             "roe": 1.52,
-            "y": "FY26"
+            "roce": 2.75
           }
         ],
         "ratios": {}
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-02T06:45"
+        "at": "2026-12-02T07:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -5550,17 +5550,17 @@
       "updated_on": "2026-12-01T12:58+05:30",
       "tracker_rating": 1,
       "reservation_detail": {
-        "nii": {
-          "pct": 15.88,
-          "shares": 432000
-        },
         "qib": {
-          "pct": 48.94,
-          "shares": 1331200
+          "shares": 1331200,
+          "pct": 48.94
+        },
+        "nii": {
+          "shares": 432000,
+          "pct": 15.88
         },
         "retail": {
-          "pct": 35.18,
-          "shares": 956800
+          "shares": 956800,
+          "pct": 35.18
         }
       },
       "reservation": {
@@ -5570,45 +5570,45 @@
       },
       "uses": [
         {
-          "cr": 19.3,
-          "use": "Capital Expense"
+          "use": "Capital Expense",
+          "cr": 19.3
         }
       ],
       "sector": "Edible Oil",
       "fin": {
         "years": [
           {
-            "assets": 15.02,
-            "debt": 8.47,
-            "ebitda": 1.3,
+            "y": "FY24",
             "income": 79.79,
-            "net_worth": 3.88,
             "pat": 0.73,
-            "roce": 9.71,
+            "ebitda": 1.3,
+            "net_worth": 3.88,
+            "debt": 8.47,
+            "assets": 15.02,
             "roe": 36.63,
-            "y": "FY24"
+            "roce": 9.71
           },
           {
-            "assets": 20.06,
-            "debt": 9.95,
-            "ebitda": 4.55,
+            "y": "FY25",
             "income": 237.3,
-            "net_worth": 6.96,
             "pat": 2.74,
-            "roce": 25.6,
+            "ebitda": 4.55,
+            "net_worth": 6.96,
+            "debt": 9.95,
+            "assets": 20.06,
             "roe": 50.49,
-            "y": "FY25"
+            "roce": 25.6
           },
           {
-            "assets": 28.56,
-            "debt": 10.79,
-            "ebitda": 7.74,
+            "y": "FY26",
             "income": 310.27,
-            "net_worth": 15.06,
             "pat": 5.06,
-            "roce": 28.04,
+            "ebitda": 7.74,
+            "net_worth": 15.06,
+            "debt": 10.79,
+            "assets": 28.56,
             "roe": 45.91,
-            "y": "FY26"
+            "roce": 28.04
           }
         ],
         "ratios": {}
@@ -5618,7 +5618,7 @@
         {
           "source": "Tracker C",
           "gmp": 3,
-          "at": "2026-12-01T23:37"
+          "at": "2026-12-02T06:37"
         },
         {
           "source": "Tracker D",
@@ -5640,12 +5640,12 @@
           "gmp": 3
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker C",
       "gmp_low": 3,
       "gmp_high": 3,
       "gmp": 3,
-      "gmp_asof": "2026-12-02T06:01",
-      "gmp_source_latest": "Tracker D",
+      "gmp_asof": "2026-12-02T06:37",
+      "gmp_source_latest": "Tracker C",
       "gmp_pct": 3.33,
       "gmp_spread": {
         "min": 3,
@@ -5782,7 +5782,7 @@
         {
           "source": "Tracker C",
           "gmp": 1.25,
-          "at": "2026-12-01T23:37"
+          "at": "2026-12-02T06:37"
         },
         {
           "source": "Tracker D",
@@ -5853,8 +5853,8 @@
       "gmp_low": 1,
       "gmp_high": 27,
       "gmp": 1.25,
-      "gmp_asof": "2026-12-02T06:11",
-      "gmp_source_latest": "Tracker B",
+      "gmp_asof": "2026-12-02T06:37",
+      "gmp_source_latest": "Tracker C",
       "gmp_pct": 0.65,
       "gmp_spread": {
         "min": 1.25,
@@ -5925,53 +5925,53 @@
       "tracker_rating": 1,
       "uses": [
         {
-          "cr": 509.85,
-          "use": "Debt"
+          "use": "Debt",
+          "cr": 509.85
         },
         {
-          "cr": 93.87,
-          "use": "Subsidiaries"
+          "use": "Subsidiaries",
+          "cr": 93.87
         },
         {
-          "cr": 415.98,
-          "use": "Subsidiaries"
+          "use": "Subsidiaries",
+          "cr": 415.98
         }
       ],
       "sector": "Medical Equipment & Supplies",
       "fin": {
         "years": [
           {
-            "assets": 2989.2,
-            "debt": 813.1,
-            "ebitda": 190.45,
+            "y": "FY24",
             "income": 1582.26,
-            "net_worth": 2681.02,
             "pat": -4.88,
-            "roce": 8.56,
+            "ebitda": 190.45,
+            "net_worth": 2681.02,
+            "debt": 813.1,
+            "assets": 2989.2,
             "roe": -0.31,
-            "y": "FY24"
+            "roce": 8.56
           },
           {
-            "assets": 3641.34,
-            "debt": 1729.46,
-            "ebitda": 309.4,
+            "y": "FY25",
             "income": 1959.58,
-            "net_worth": 2752.52,
             "pat": 70.68,
-            "roce": 14.54,
+            "ebitda": 309.4,
+            "net_worth": 2752.52,
+            "debt": 1729.46,
+            "assets": 3641.34,
             "roe": 5.35,
-            "y": "FY25"
+            "roce": 14.54
           },
           {
-            "assets": 4196.89,
-            "debt": 832.46,
-            "ebitda": 412.38,
+            "y": "FY26",
             "income": 2656.76,
-            "net_worth": 3789.75,
             "pat": 291.65,
-            "roce": 19.94,
+            "ebitda": 412.38,
+            "net_worth": 3789.75,
+            "debt": 832.46,
+            "assets": 4196.89,
             "roe": 12.63,
-            "y": "FY26"
+            "roce": 19.94
           }
         ],
         "ratios": {}
@@ -5980,7 +5980,7 @@
         {
           "source": "Tracker C",
           "gmp": 22,
-          "at": "2026-12-01T23:37"
+          "at": "2026-12-02T06:37"
         },
         {
           "source": "Tracker D",
@@ -5991,24 +5991,24 @@
       "gmp_history": [
         {
           "date": "2026-11-30",
-          "gmp": 78
+          "gmp": 103
         },
         {
           "date": "2026-12-01",
-          "gmp": 24
+          "gmp": 22
         },
         {
           "date": "2026-12-02",
-          "gmp": 24
+          "gmp": 22
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker C",
       "gmp_low": 21,
       "gmp_high": 103,
-      "gmp": 24,
-      "gmp_asof": "2026-12-02T06:15",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 5.07,
+      "gmp": 22,
+      "gmp_asof": "2026-12-02T06:37",
+      "gmp_source_latest": "Tracker C",
+      "gmp_pct": 4.65,
       "gmp_spread": {
         "min": 22,
         "max": 24,
@@ -6018,7 +6018,7 @@
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -54,
+        "change": -81,
         "days": 3,
         "since": "2026-11-30"
       },
@@ -6076,44 +6076,44 @@
       "tracker_rating": 4,
       "uses": [
         {
-          "cr": 120.0,
-          "use": "Working Capital"
+          "use": "Working Capital",
+          "cr": 120.0
         }
       ],
       "fin": {
         "years": [
           {
-            "assets": 0,
-            "debt": 0,
-            "ebitda": 0,
+            "y": "FY23",
             "income": 0,
-            "net_worth": 0,
             "pat": 0,
-            "roce": 10.53,
+            "ebitda": 0,
+            "net_worth": 0,
+            "debt": 0,
+            "assets": 0,
             "roe": 10.53,
-            "y": "FY23"
+            "roce": 10.53
           },
           {
-            "assets": 240.81,
-            "debt": 0,
-            "ebitda": 31.89,
+            "y": "FY24",
             "income": 392.14,
-            "net_worth": 9.68,
             "pat": 14.83,
-            "roce": 20.05,
+            "ebitda": 31.89,
+            "net_worth": 9.68,
+            "debt": 0,
+            "assets": 240.81,
             "roe": 24.67,
-            "y": "FY24"
+            "roce": 20.05
           },
           {
-            "assets": 294,
-            "debt": 0,
-            "ebitda": 39,
+            "y": "FY25",
             "income": 477.29,
-            "net_worth": 17,
             "pat": 18,
-            "roce": 21.95,
+            "ebitda": 39,
+            "net_worth": 17,
+            "debt": 0,
+            "assets": 294,
             "roe": 24.86,
-            "y": "FY25"
+            "roce": 21.95
           }
         ],
         "ratios": {}
@@ -6122,7 +6122,7 @@
         {
           "source": "Tracker C",
           "gmp": 15,
-          "at": "2026-12-01T23:37"
+          "at": "2026-12-02T06:37"
         },
         {
           "source": "Tracker D",
@@ -6172,10 +6172,10 @@
       "history_source": "Tracker B",
       "gmp_low": 15,
       "gmp_high": 24,
-      "gmp": 16,
-      "gmp_asof": "2026-12-02T06:26",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 24.62,
+      "gmp": 15,
+      "gmp_asof": "2026-12-02T06:37",
+      "gmp_source_latest": "Tracker C",
+      "gmp_pct": 23.08,
       "gmp_spread": {
         "min": 15,
         "max": 16,
@@ -6216,56 +6216,56 @@
       "tracker_rating": 1,
       "uses": [
         {
-          "cr": 9.35,
-          "use": "Expansion"
+          "use": "Expansion",
+          "cr": 9.35
         },
         {
-          "cr": 3.0,
-          "use": "Operations"
+          "use": "Operations",
+          "cr": 3.0
         }
       ],
       "sector": "Other Industrial Products",
       "fin": {
         "years": [
           {
-            "assets": 7.82,
-            "debt": 1.98,
-            "ebitda": 1.35,
+            "y": "FY24",
             "income": 8.29,
-            "net_worth": 3.29,
             "pat": 0.79,
-            "roce": 29,
+            "ebitda": 1.35,
+            "net_worth": 3.29,
+            "debt": 1.98,
+            "assets": 7.82,
             "roe": 29.87,
-            "y": "FY24"
+            "roce": 29
           },
           {
-            "assets": 8.21,
-            "debt": 1.47,
-            "ebitda": 2.4,
+            "y": "FY25",
             "income": 11.62,
-            "net_worth": 4.02,
             "pat": 1.29,
-            "roce": 42.49,
+            "ebitda": 2.4,
+            "net_worth": 4.02,
+            "debt": 1.47,
+            "assets": 8.21,
             "roe": 35.34,
-            "y": "FY25"
+            "roce": 42.49
           },
           {
-            "assets": 13.68,
-            "debt": 2.62,
-            "ebitda": 3.92,
+            "y": "FY26",
             "income": 14.17,
-            "net_worth": 6.82,
             "pat": 2.8,
-            "roce": 42.15,
+            "ebitda": 3.92,
+            "net_worth": 6.82,
+            "debt": 2.62,
+            "assets": 13.68,
             "roe": 51.57,
-            "y": "FY26"
+            "roce": 42.15
           }
         ],
         "ratios": {}
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-02T06:45"
+        "at": "2026-12-02T07:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -6295,7 +6295,7 @@
       "sector": "Engineering / Metal Fabrication",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-02T06:45"
+        "at": "2026-12-02T07:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -6323,49 +6323,49 @@
       "tracker_rating": 1,
       "uses": [
         {
-          "cr": 243.4,
-          "use": "Capital Expense"
+          "use": "Capital Expense",
+          "cr": 243.4
         },
         {
-          "cr": 165.95,
-          "use": "Working Capital"
+          "use": "Working Capital",
+          "cr": 165.95
         }
       ],
       "sector": "Heavy Electrical Equipment",
       "fin": {
         "years": [
           {
-            "assets": 94.52,
-            "debt": 22.86,
-            "ebitda": 22.39,
+            "y": "FY24",
             "income": 248,
-            "net_worth": 55.42,
             "pat": 15.1,
-            "roce": null,
+            "ebitda": 22.39,
+            "net_worth": 55.42,
+            "debt": 22.86,
+            "assets": 94.52,
             "roe": 27.25,
-            "y": "FY24"
+            "roce": null
           },
           {
-            "assets": 172.12,
-            "debt": 20.7,
-            "ebitda": 66.69,
+            "y": "FY25",
             "income": 273.16,
-            "net_worth": 102.04,
             "pat": 46.65,
-            "roce": null,
+            "ebitda": 66.69,
+            "net_worth": 102.04,
+            "debt": 20.7,
+            "assets": 172.12,
             "roe": 45.72,
-            "y": "FY25"
+            "roce": null
           },
           {
-            "assets": 395.2,
-            "debt": 117.42,
-            "ebitda": 133.05,
+            "y": "FY26",
             "income": 419.65,
-            "net_worth": 205.33,
             "pat": 95.71,
-            "roce": 79.31,
+            "ebitda": 133.05,
+            "net_worth": 205.33,
+            "debt": 117.42,
+            "assets": 395.2,
             "roe": 75.21,
-            "y": "FY26"
+            "roce": 79.31
           }
         ],
         "ratios": {}
@@ -6374,7 +6374,7 @@
         {
           "source": "Tracker C",
           "gmp": 25,
-          "at": "2026-12-01T23:37"
+          "at": "2026-12-02T06:37"
         },
         {
           "source": "Tracker D",
@@ -6385,20 +6385,20 @@
       "gmp_history": [
         {
           "date": "2026-12-01",
-          "gmp": 56
+          "gmp": 25
         },
         {
           "date": "2026-12-02",
-          "gmp": 56
+          "gmp": 25
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker C",
       "gmp_low": 25,
       "gmp_high": 98,
-      "gmp": 56,
-      "gmp_asof": "2026-12-02T06:15",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 8.72,
+      "gmp": 25,
+      "gmp_asof": "2026-12-02T06:37",
+      "gmp_source_latest": "Tracker C",
+      "gmp_pct": 3.89,
       "gmp_spread": {
         "min": 25,
         "max": 56,
