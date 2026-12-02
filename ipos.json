@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T12:15+05:30",
+  "generated_at": "2026-12-02T12:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-01T12:58+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-02T12:15+05:30",
+    "nse_ok_at": "2026-12-02T12:31+05:30",
     "bse_ok_at": "2026-12-01T13:04+05:30"
   },
   "ipos": [
@@ -3895,7 +3895,7 @@
         {
           "source": "Tracker B",
           "gmp": 1,
-          "at": "2026-12-02T09:26"
+          "at": "2026-12-02T12:31"
         }
       ],
       "gmp_history": [
@@ -3937,8 +3937,8 @@
       "gmp_high": 25,
       "exchange": "SME",
       "gmp": 1,
-      "gmp_asof": "2026-12-02T09:37",
-      "gmp_source_latest": "Tracker C",
+      "gmp_asof": "2026-12-02T12:31",
+      "gmp_source_latest": "Tracker B",
       "gmp_pct": 0.7,
       "gmp_spread": {
         "min": 1,
@@ -4387,7 +4387,7 @@
         "total": 6.29
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-02T12:13",
+      "sub_asof": "2026-12-02T12:31",
       "registrar": "Mufg Intime India Private Limited",
       "lead_managers": [
         "D and A Financial Service Private Limited"
@@ -4408,7 +4408,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 2160000.0,
-      "updated_on": "2026-12-02T12:15+05:30",
+      "updated_on": "2026-12-02T12:31+05:30",
       "reservation": {
         "qib": 49.35,
         "nii": 15.16,
@@ -4458,8 +4458,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 26,
-          "at": "2026-12-02T12:11"
+          "gmp": 25,
+          "at": "2026-12-02T12:30"
         }
       ],
       "gmp_history": [
@@ -4500,16 +4500,16 @@
       "gmp_low": 20,
       "gmp_high": 26,
       "exchange": "SME",
-      "gmp": 26,
-      "gmp_asof": "2026-12-02T12:11",
+      "gmp": 25,
+      "gmp_asof": "2026-12-02T12:30",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 14.44,
+      "gmp_pct": 13.89,
       "gmp_spread": {
-        "min": 26,
+        "min": 25,
         "max": 26,
-        "diff": 0,
+        "diff": 1,
         "n": 3,
-        "diff_pct_of_price": 0.0
+        "diff_pct_of_price": 0.56
       },
       "gmp_trend": {
         "dir": "rising",
@@ -4551,14 +4551,14 @@
       "segment": "SME",
       "sub": {
         "qib": 0.74,
-        "nii": 3.62,
-        "bnii": 2.9,
-        "snii": 5.07,
-        "retail": 4.23,
-        "total": 3.1
+        "nii": 3.97,
+        "bnii": 3.15,
+        "snii": 5.6,
+        "retail": 4.58,
+        "total": 3.35
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-02T12:12",
+      "sub_asof": "2026-12-02T12:27",
       "registrar": "Bigshare Services Private Limited",
       "lead_managers": [
         "Holani Consultants Private Limited"
@@ -4652,12 +4652,21 @@
           "snii": 5.07,
           "retail": 4.23,
           "total": 3.1
+        },
+        {
+          "at": "2026-12-02T12:31+05:30",
+          "qib": 0.74,
+          "nii": 3.97,
+          "bnii": 3.15,
+          "snii": 5.6,
+          "retail": 4.58,
+          "total": 3.35
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 18909900.0,
-      "updated_on": "2026-12-02T12:15+05:30",
+      "updated_on": "2026-12-02T12:31+05:30",
       "bse_ipo_no": "8102",
       "gmp_sources": [],
       "gmp_history": [],
@@ -4696,14 +4705,14 @@
       "segment": "SME",
       "sub": {
         "qib": 10.52,
-        "nii": 26.56,
-        "bnii": 23.95,
-        "snii": 31.79,
-        "retail": 17.8,
-        "total": 17.6
+        "nii": 27.77,
+        "bnii": 25.12,
+        "snii": 33.06,
+        "retail": 18.51,
+        "total": 18.21
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-02T12:12",
+      "sub_asof": "2026-12-02T12:27",
       "registrar": "Bigshare Services Private Limited",
       "lead_managers": [
         "Sarthi Capital Advisors Private Limited"
@@ -4969,12 +4978,21 @@
           "snii": 31.79,
           "retail": 17.8,
           "total": 17.6
+        },
+        {
+          "at": "2026-12-02T12:31+05:30",
+          "qib": 10.52,
+          "nii": 27.77,
+          "bnii": 25.12,
+          "snii": 33.06,
+          "retail": 18.51,
+          "total": 18.21
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 5093891.0,
-      "updated_on": "2026-12-02T12:15+05:30",
+      "updated_on": "2026-12-02T12:31+05:30",
       "bse_ipo_no": "8100",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_25052026235319_Matangi_Draft_Red_Herring_Prospectus.pdf",
       "sector": "Tyres / Rubber Products / Auto Ancillary",
@@ -5015,8 +5033,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 34.5,
-          "at": "2026-12-02T11:41"
+          "gmp": 34,
+          "at": "2026-12-02T12:30"
         }
       ],
       "gmp_history": [
@@ -5054,17 +5072,17 @@
         },
         {
           "date": "2026-12-02",
-          "gmp": 34.5
+          "gmp": 34
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 20,
       "gmp_high": 35,
       "exchange": "SME",
-      "gmp": 34.5,
-      "gmp_asof": "2026-12-02T11:41",
+      "gmp": 34,
+      "gmp_asof": "2026-12-02T12:30",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 20.06,
+      "gmp_pct": 19.77,
       "gmp_spread": {
         "min": 20,
         "max": 35,
@@ -5074,7 +5092,7 @@
       },
       "gmp_trend": {
         "dir": "rising",
-        "change": 4.75,
+        "change": 4.25,
         "days": 3,
         "since": "2026-11-30"
       },
@@ -5132,7 +5150,7 @@
         "total": 0.03
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-02T12:12",
+      "sub_asof": "2026-12-02T12:27",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "JM Financial Limited and Avendus Capital Private Limited"
@@ -5240,7 +5258,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 53381578.0,
-      "updated_on": "2026-12-02T12:15+05:30",
+      "updated_on": "2026-12-02T12:31+05:30",
       "bse_ipo_no": "8105",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_02072026083806_DRHP.pdf",
       "reservation": {
@@ -5320,8 +5338,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 2,
-          "at": "2026-12-02T11:40"
+          "gmp": 1.75,
+          "at": "2026-12-02T12:30"
         }
       ],
       "gmp_history": [
@@ -5347,17 +5365,17 @@
         },
         {
           "date": "2026-12-02",
-          "gmp": 2
+          "gmp": 1.75
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 1,
       "gmp_high": 3.25,
       "exchange": "SME",
-      "gmp": 2,
-      "gmp_asof": "2026-12-02T12:15",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 1.8,
+      "gmp": 1.75,
+      "gmp_asof": "2026-12-02T12:30",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 1.58,
       "gmp_spread": {
         "min": 1.75,
         "max": 2,
@@ -5367,7 +5385,7 @@
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": 0,
+        "change": -0.25,
         "days": 3,
         "since": "2026-11-30"
       },
@@ -5433,7 +5451,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 45293341.0,
-      "updated_on": "2026-12-02T12:15+05:30",
+      "updated_on": "2026-12-02T12:31+05:30",
       "bse_ipo_no": "8113",
       "tracker_rating": 4,
       "uses": [
@@ -5540,7 +5558,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 38485428.0,
-      "updated_on": "2026-12-02T12:15+05:30",
+      "updated_on": "2026-12-02T12:31+05:30",
       "tracker_rating": 1,
       "uses": [
         {
@@ -5593,7 +5611,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-02T12:15"
+        "at": "2026-12-02T12:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -5607,6 +5625,150 @@
           "source": "BusinessLine",
           "title": "Travelstack Tech to float ₹663-cr IPO on Dec 4",
           "url": "https://www.thehindubusinessline.com/markets/stock-markets/travelstack-tech-to-float-663-cr-ipo-on-dec-4/article71763838.ece"
+        }
+      ],
+      "unconfirmed": false
+    },
+    {
+      "id": "tmcindia",
+      "name": "TMC Transformers (India)",
+      "lot": 23,
+      "size_cr": 550.0,
+      "boa": "2026-12-09",
+      "listing": "2026-12-11",
+      "anchor": null,
+      "rating": null,
+      "symbol": "TMCINDIA",
+      "official": true,
+      "open": "2026-12-04",
+      "close": "2026-12-08",
+      "price": 642,
+      "segment": "SME",
+      "registrar": "MUFG Intime India Private Limited",
+      "lead_managers": [
+        "Anand Rathi Advisors Limited and Intensive Fiscal Services Private Limited"
+      ],
+      "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_TMCINDIA.zip",
+      "retail_max": 200000,
+      "cutoff_time": "5:00 PM",
+      "price_low": 611,
+      "sub_history": null,
+      "series": "Equity",
+      "nse_status": "Forthcoming",
+      "shares_offered": 9005266.0,
+      "updated_on": "2026-12-02T12:31+05:30",
+      "tracker_rating": 1,
+      "uses": [
+        {
+          "cr": 243.4,
+          "use": "Capital Expense"
+        },
+        {
+          "cr": 165.95,
+          "use": "Working Capital"
+        }
+      ],
+      "sector": "Heavy Electrical Equipment",
+      "fin": {
+        "years": [
+          {
+            "assets": 94.52,
+            "debt": 22.86,
+            "ebitda": 22.39,
+            "income": 248,
+            "net_worth": 55.42,
+            "pat": 15.1,
+            "roce": null,
+            "roe": 27.25,
+            "y": "FY24"
+          },
+          {
+            "assets": 172.12,
+            "debt": 20.7,
+            "ebitda": 66.69,
+            "income": 273.16,
+            "net_worth": 102.04,
+            "pat": 46.65,
+            "roce": null,
+            "roe": 45.72,
+            "y": "FY25"
+          },
+          {
+            "assets": 395.2,
+            "debt": 117.42,
+            "ebitda": 133.05,
+            "income": 419.65,
+            "net_worth": 205.33,
+            "pat": 95.71,
+            "roce": 79.31,
+            "roe": 75.21,
+            "y": "FY26"
+          }
+        ],
+        "ratios": {}
+      },
+      "gmp_sources": [
+        {
+          "source": "Tracker C",
+          "gmp": 26,
+          "at": "2026-12-02T10:02"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 30,
+          "at": "2026-12-02T12:31"
+        }
+      ],
+      "gmp_history": [
+        {
+          "date": "2026-12-01",
+          "gmp": 56
+        },
+        {
+          "date": "2026-12-02",
+          "gmp": 30
+        }
+      ],
+      "history_source": "Tracker D",
+      "gmp_low": 25,
+      "gmp_high": 98,
+      "exchange": "SME",
+      "gmp": 30,
+      "gmp_asof": "2026-12-02T12:31",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 4.67,
+      "gmp_spread": {
+        "min": 26,
+        "max": 30,
+        "diff": 4,
+        "n": 2,
+        "diff_pct_of_price": 0.62
+      },
+      "gmp_trend": {
+        "dir": "falling",
+        "change": -26,
+        "days": 2,
+        "since": "2026-12-01"
+      },
+      "status": "upcoming",
+      "news": [
+        {
+          "date": "2026-12-01",
+          "source": "Economic Times",
+          "title": "TMC Transformers’ Rs 550-crore IPO price band announced. Check important dates, other details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-price-band-announced-check-important-dates-other-details/articleshow/136311586.cms"
+        },
+        {
+          "date": "2026-12-01",
+          "source": "BusinessLine",
+          "title": "TMC Transformers' ₹550-cr IPO to open on Dec 4; price band fixed at ₹611-642",
+          "url": "https://www.thehindubusinessline.com/markets/stock-markets/tmc-transformers-550-cr-ipo-to-open-on-dec-4-price-band-fixed-at-611-642/article71763786.ece"
+        },
+        {
+          "date": "2026-11-30",
+          "source": "Economic Times",
+          "title": "TMC Transformers' Rs 550 crore IPO to open on December 4. Check all details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-to-open-on-december-4-check-all-details/articleshow/136299374.cms"
         }
       ],
       "unconfirmed": false
@@ -6248,7 +6410,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-02T12:15"
+        "at": "2026-12-02T12:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -6480,15 +6642,15 @@
         "ratios": {}
       },
       "sub": {
-        "retail": 4.13,
-        "nii": 3.49,
-        "bnii": 2.76,
-        "snii": 4.94,
+        "retail": 4.58,
+        "nii": 3.97,
+        "bnii": 3.15,
+        "snii": 5.6,
         "qib": 0.75,
-        "total": 3.02
+        "total": 3.35
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-02T12:12",
+      "sub_asof": "2026-12-02T12:30",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -6502,61 +6664,61 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 15,
-          "at": "2026-12-02T12:11"
+          "gmp": 18,
+          "at": "2026-12-02T12:30"
         }
       ],
       "gmp_history": [
-        {
-          "date": "2026-11-23",
-          "gmp": 23
-        },
-        {
-          "date": "2026-11-24",
-          "gmp": 23
-        },
         {
           "date": "2026-11-25",
           "gmp": 21
         },
         {
           "date": "2026-11-26",
-          "gmp": 21
+          "gmp": 24
         },
         {
           "date": "2026-11-27",
-          "gmp": 23
+          "gmp": 20
+        },
+        {
+          "date": "2026-11-28",
+          "gmp": 19
+        },
+        {
+          "date": "2026-11-29",
+          "gmp": 19
         },
         {
           "date": "2026-11-30",
-          "gmp": 17
+          "gmp": 17.5
         },
         {
           "date": "2026-12-01",
-          "gmp": 15
+          "gmp": 16
         },
         {
           "date": "2026-12-02",
-          "gmp": 15
+          "gmp": 18
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker B",
       "gmp_low": 15,
       "gmp_high": 24,
-      "gmp": 15,
-      "gmp_asof": "2026-12-02T12:15",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 23.08,
+      "gmp": 18,
+      "gmp_asof": "2026-12-02T12:30",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 27.69,
       "gmp_spread": {
         "min": 15,
-        "max": 15,
-        "diff": 0,
+        "max": 18,
+        "diff": 3,
         "n": 3,
-        "diff_pct_of_price": 0.0
+        "diff_pct_of_price": 4.62
       },
       "gmp_trend": {
-        "dir": "falling",
-        "change": -2,
+        "dir": "steady",
+        "change": 0.5,
         "days": 3,
         "since": "2026-11-30"
       },
@@ -6636,7 +6798,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-02T12:15"
+        "at": "2026-12-02T12:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -6666,7 +6828,7 @@
       "sector": "Engineering / Metal Fabrication",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-02T12:15"
+        "at": "2026-12-02T12:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -6677,133 +6839,6 @@
         "why": "we could not confirm it on the page (the site does not allow us to open that page)",
         "checked": "2026-12-01T12:58+05:30"
       },
-      "unconfirmed": true
-    },
-    {
-      "boa": "2026-12-09",
-      "close": "2026-12-08",
-      "from_peers": true,
-      "id": "tmc-transformers-india",
-      "listing": "2026-12-11",
-      "lot": 23,
-      "name": "Tmc Transformers (India)",
-      "open": "2026-12-04",
-      "price": 642,
-      "segment": "MAIN",
-      "size_cr": 550.0,
-      "tracker_rating": 1,
-      "uses": [
-        {
-          "cr": 243.4,
-          "use": "Capital Expense"
-        },
-        {
-          "cr": 165.95,
-          "use": "Working Capital"
-        }
-      ],
-      "sector": "Heavy Electrical Equipment",
-      "fin": {
-        "years": [
-          {
-            "assets": 94.52,
-            "debt": 22.86,
-            "ebitda": 22.39,
-            "income": 248,
-            "net_worth": 55.42,
-            "pat": 15.1,
-            "roce": null,
-            "roe": 27.25,
-            "y": "FY24"
-          },
-          {
-            "assets": 172.12,
-            "debt": 20.7,
-            "ebitda": 66.69,
-            "income": 273.16,
-            "net_worth": 102.04,
-            "pat": 46.65,
-            "roce": null,
-            "roe": 45.72,
-            "y": "FY25"
-          },
-          {
-            "assets": 395.2,
-            "debt": 117.42,
-            "ebitda": 133.05,
-            "income": 419.65,
-            "net_worth": 205.33,
-            "pat": 95.71,
-            "roce": 79.31,
-            "roe": 75.21,
-            "y": "FY26"
-          }
-        ],
-        "ratios": {}
-      },
-      "gmp_sources": [
-        {
-          "source": "Tracker C",
-          "gmp": 26,
-          "at": "2026-12-02T10:02"
-        },
-        {
-          "source": "Tracker D",
-          "gmp": 30,
-          "at": "2026-12-02T11:31"
-        }
-      ],
-      "gmp_history": [
-        {
-          "date": "2026-12-01",
-          "gmp": 56
-        },
-        {
-          "date": "2026-12-02",
-          "gmp": 30
-        }
-      ],
-      "history_source": "Tracker D",
-      "gmp_low": 25,
-      "gmp_high": 98,
-      "gmp": 30,
-      "gmp_asof": "2026-12-02T11:31",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 4.67,
-      "gmp_spread": {
-        "min": 26,
-        "max": 30,
-        "diff": 4,
-        "n": 2,
-        "diff_pct_of_price": 0.62
-      },
-      "gmp_trend": {
-        "dir": "falling",
-        "change": -26,
-        "days": 2,
-        "since": "2026-12-01"
-      },
-      "status": "upcoming",
-      "news": [
-        {
-          "date": "2026-12-01",
-          "source": "Economic Times",
-          "title": "TMC Transformers’ Rs 550-crore IPO price band announced. Check important dates, other details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-price-band-announced-check-important-dates-other-details/articleshow/136311586.cms"
-        },
-        {
-          "date": "2026-12-01",
-          "source": "BusinessLine",
-          "title": "TMC Transformers' ₹550-cr IPO to open on Dec 4; price band fixed at ₹611-642",
-          "url": "https://www.thehindubusinessline.com/markets/stock-markets/tmc-transformers-550-cr-ipo-to-open-on-dec-4-price-band-fixed-at-611-642/article71763786.ece"
-        },
-        {
-          "date": "2026-11-30",
-          "source": "Economic Times",
-          "title": "TMC Transformers' Rs 550 crore IPO to open on December 4. Check all details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-to-open-on-december-4-check-all-details/articleshow/136299374.cms"
-        }
-      ],
       "unconfirmed": true
     },
     {
