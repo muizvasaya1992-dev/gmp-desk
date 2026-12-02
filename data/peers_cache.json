@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-02T13:01+05:30",
+  "fetched_at": "2026-12-02T13:02+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -16,17 +16,17 @@
     "price_low": 163.0,
     "size_cr": 125.16,
     "gmp": 34.0,
-    "gmp_at": "2026-12-02T12:55",
-    "sub_total": 19.55,
-    "sub_retail": 19.77,
-    "sub_at": "2026-12-02T12:58",
+    "gmp_at": "2026-12-02T13:00",
+    "sub_total": 19.62,
+    "sub_retail": 19.85,
+    "sub_at": "2026-12-02T13:00",
     "sub_cats": {
-     "retail": 19.77,
-     "nii": 31.09,
-     "bnii": 28.63,
-     "snii": 36.03,
+     "retail": 19.85,
+     "nii": 31.24,
+     "bnii": 28.78,
+     "snii": 36.17,
      "qib": 10.52,
-     "total": 19.55
+     "total": 19.62
     },
     "gmp_days": [
      [
@@ -95,10 +95,10 @@
     "price_low": 105.0,
     "size_cr": 800.0,
     "gmp": 1.75,
-    "gmp_at": "2026-12-02T12:56",
+    "gmp_at": "2026-12-02T13:00",
     "sub_total": 0.04,
     "sub_retail": 0.06,
-    "sub_at": "2026-12-02T12:58",
+    "sub_at": "2026-12-02T13:01",
     "sub_cats": {
      "retail": 0.06,
      "nii": 0.01,
@@ -164,10 +164,10 @@
     "price_low": 60.0,
     "size_cr": 175.5,
     "gmp": 16.5,
-    "gmp_at": "2026-12-02T12:55",
+    "gmp_at": "2026-12-02T13:00",
     "sub_total": 3.83,
     "sub_retail": 5.22,
-    "sub_at": "2026-12-02T12:58",
+    "sub_at": "2026-12-02T13:00",
     "sub_cats": {
      "retail": 5.22,
      "nii": 4.69,
@@ -239,7 +239,7 @@
     "price_low": 181.0,
     "size_cr": 360.76,
     "gmp": 1.0,
-    "gmp_at": "2026-12-02T12:56",
+    "gmp_at": "2026-12-02T13:01",
     "sub_total": 3.08,
     "sub_retail": 7.1,
     "sub_at": "2026-11-30T19:05",
@@ -334,10 +334,10 @@
     "price_low": 175.0,
     "size_cr": 54.0,
     "gmp": 25.0,
-    "gmp_at": "2026-12-02T12:56",
+    "gmp_at": "2026-12-02T13:00",
     "sub_total": 6.29,
     "sub_retail": 4.71,
-    "sub_at": "2026-12-02T13:00",
+    "sub_at": "2026-12-02T13:01",
     "sub_cats": {
      "retail": 4.71,
      "nii": 2.97,
@@ -387,7 +387,7 @@
     "price_low": 99.0,
     "size_cr": 35.64,
     "gmp": 0.0,
-    "gmp_at": "2026-12-02T12:55",
+    "gmp_at": "2026-12-02T13:00",
     "sub_total": 1.8,
     "sub_retail": 2.42,
     "sub_at": "2026-12-01T19:05",
@@ -450,7 +450,7 @@
     "price_low": 130.0,
     "size_cr": 93.66,
     "gmp": 1.0,
-    "gmp_at": "2026-12-02T12:56",
+    "gmp_at": "2026-12-02T13:01",
     "sub_total": 1.68,
     "sub_retail": 2.33,
     "sub_at": "2026-11-27T19:05",
@@ -524,7 +524,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-02T13:01+05:30",
+  "fetched_at": "2026-12-02T13:02+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1079,7 +1079,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-02T13:01+05:30",
+  "fetched_at": "2026-12-02T13:02+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -2070,47 +2070,47 @@
     "detail": {
      "uses": [
       {
-       "cr": 31.79,
-       "use": "Expansion"
+       "use": "Expansion",
+       "cr": 32.92
       },
       {
-       "cr": 40.0,
-       "use": "Re-payment of borrowings"
+       "use": "Re-payment of borrowings",
+       "cr": 40.0
       }
      ],
      "years": [
       {
-       "assets": 165.65,
-       "debt": 11.27,
-       "ebitda": 12,
+       "y": "FY23",
        "income": 547.41,
-       "net_worth": 54.19,
        "pat": 6.09,
-       "roce": 17.71,
+       "ebitda": 12,
+       "net_worth": 54.19,
+       "debt": 11.27,
+       "assets": 165.65,
        "roe": 11.24,
-       "y": "FY23"
+       "roce": 17.71
       },
       {
-       "assets": 181.27,
-       "debt": 25.5,
-       "ebitda": 15.34,
+       "y": "FY24",
        "income": 515.46,
-       "net_worth": 64.32,
        "pat": 9.31,
-       "roce": 18,
+       "ebitda": 15.34,
+       "net_worth": 64.32,
+       "debt": 25.5,
+       "assets": 181.27,
        "roe": 14.46,
-       "y": "FY24"
+       "roce": 18
       },
       {
-       "assets": 251.36,
-       "debt": 26.73,
-       "ebitda": 28.38,
+       "y": "FY25",
        "income": 614.11,
-       "net_worth": 87.01,
        "pat": 20.38,
-       "roce": 27.01,
+       "ebitda": 28.38,
+       "net_worth": 87.01,
+       "debt": 26.73,
+       "assets": 251.36,
        "roe": 23.41,
-       "y": "FY25"
+       "roce": 27.01
       }
      ]
     }
