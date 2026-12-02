@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:15+05:30",
+  "generated_at": "2026-12-02T22:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-02T13:01+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-02T22:15+05:30",
+    "nse_ok_at": "2026-12-02T22:31+05:30",
     "bse_ok_at": "2026-12-02T13:04+05:30"
   },
   "ipos": [
@@ -2420,9 +2420,9 @@
     {
       "id": "maxengs",
       "name": "Maxwell Engineering Solutions",
-      "lot": 800,
-      "size_cr": 57.64,
-      "boa": "2026-11-04",
+      "lot": null,
+      "size_cr": null,
+      "boa": null,
       "listing": "2026-11-06",
       "anchor": null,
       "rating": null,
@@ -2432,10 +2432,14 @@
       "close": "2026-11-03",
       "segment": "SME",
       "sub": {
-        "total": 536.8
+        "qib": 0.0,
+        "nii": 0.0,
+        "bnii": 0.0,
+        "snii": 0.0,
+        "total": 0.0
       },
-      "sub_basis": "Tracker C",
-      "sub_asof": null,
+      "sub_basis": "NSE+BSE",
+      "sub_asof": "2026-11-03T19:00",
       "registrar": "KFin Technologies Limited",
       "lead_managers": [
         "JDA CAPITAL SERVICES LIMITED (Formerly Known as Beeline Broking Limited)"
@@ -2461,9 +2465,6 @@
       "nse_status": "Closed",
       "shares_offered": null,
       "updated_on": "2026-11-03T23:31+05:30",
-      "price": 158,
-      "tracker_rating": 5,
-      "lot_basis": "tracker",
       "gmp_sources": [
         {
           "source": "Public trackers",
@@ -2535,19 +2536,13 @@
       "gmp": 105,
       "gmp_asof": "2026-11-06T23:55",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 66.46,
+      "gmp_pct": null,
       "gmp_spread": {
         "min": 85,
         "max": 105,
         "diff": 20,
         "n": 4,
-        "diff_pct_of_price": 12.66
-      },
-      "gmp_trend": {
-        "dir": "rising",
-        "change": 25,
-        "days": 3,
-        "since": "2026-11-04"
+        "diff_pct_of_price": null
       },
       "status": "listed",
       "unconfirmed": false
@@ -4387,7 +4382,7 @@
         "total": 8.33
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-02T22:12",
+      "sub_asof": "2026-12-02T22:31",
       "registrar": "Mufg Intime India Private Limited",
       "lead_managers": [
         "D and A Financial Service Private Limited"
@@ -4471,7 +4466,7 @@
         {
           "source": "Tracker C",
           "gmp": 21,
-          "at": "2026-12-02T17:02"
+          "at": "2026-12-02T21:37"
         },
         {
           "source": "Tracker D",
@@ -5087,7 +5082,7 @@
         {
           "source": "Tracker C",
           "gmp": 35,
-          "at": "2026-12-02T17:37"
+          "at": "2026-12-02T21:37"
         },
         {
           "source": "Tracker D",
@@ -5484,7 +5479,7 @@
         {
           "source": "Tracker C",
           "gmp": 0.65,
-          "at": "2026-12-02T17:37"
+          "at": "2026-12-02T21:37"
         },
         {
           "source": "Tracker D",
@@ -5625,8 +5620,8 @@
       "gmp_sources": [
         {
           "source": "Tracker C",
-          "gmp": 174,
-          "at": "2026-12-02T17:37"
+          "gmp": 186,
+          "at": "2026-12-02T21:37"
         },
         {
           "source": "Tracker D",
@@ -5637,35 +5632,35 @@
       "gmp_history": [
         {
           "date": "2026-11-30",
-          "gmp": 167
+          "gmp": 160
         },
         {
           "date": "2026-12-01",
-          "gmp": 166
+          "gmp": 165
         },
         {
           "date": "2026-12-02",
-          "gmp": 170
+          "gmp": 186
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker C",
       "gmp_low": 160,
       "gmp_high": 187,
       "exchange": "SME",
-      "gmp": 170,
-      "gmp_asof": "2026-12-02T21:01",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 25.88,
+      "gmp": 186,
+      "gmp_asof": "2026-12-02T21:37",
+      "gmp_source_latest": "Tracker C",
+      "gmp_pct": 28.31,
       "gmp_spread": {
         "min": 170,
-        "max": 174,
-        "diff": 4,
+        "max": 186,
+        "diff": 16,
         "n": 2,
-        "diff_pct_of_price": 0.61
+        "diff_pct_of_price": 2.44
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": 3,
+        "dir": "rising",
+        "change": 26,
         "days": 3,
         "since": "2026-11-30"
       },
@@ -5781,7 +5776,7 @@
         {
           "source": "Tracker C",
           "gmp": 40,
-          "at": "2026-12-02T17:37"
+          "at": "2026-12-02T21:37"
         },
         {
           "source": "Tracker D",
@@ -5792,21 +5787,21 @@
       "gmp_history": [
         {
           "date": "2026-12-01",
-          "gmp": 80
+          "gmp": 98
         },
         {
           "date": "2026-12-02",
-          "gmp": 27
+          "gmp": 40
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker C",
       "gmp_low": 26,
       "gmp_high": 98,
       "exchange": "SME",
-      "gmp": 27,
-      "gmp_asof": "2026-12-02T21:01",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 4.21,
+      "gmp": 40,
+      "gmp_asof": "2026-12-02T21:37",
+      "gmp_source_latest": "Tracker C",
+      "gmp_pct": 6.23,
       "gmp_spread": {
         "min": 27,
         "max": 40,
@@ -5816,7 +5811,7 @@
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -53,
+        "change": -58,
         "days": 2,
         "since": "2026-12-01"
       },
@@ -5916,15 +5911,27 @@
         ],
         "ratios": {}
       },
-      "gmp_watch": {
-        "sources": 2,
-        "at": "2026-12-02T22:15"
-      },
-      "gmp_sources": [],
-      "gmp_history": [],
+      "gmp_sources": [
+        {
+          "source": "Tracker C",
+          "gmp": 2,
+          "at": "2026-12-02T21:37"
+        }
+      ],
+      "gmp_history": [
+        {
+          "date": "2026-12-02",
+          "gmp": 2
+        }
+      ],
+      "history_source": "Tracker C",
+      "gmp_low": 2,
+      "gmp_high": 2,
       "exchange": "SME",
-      "gmp": null,
-      "gmp_pct": null,
+      "gmp": 2,
+      "gmp_asof": "2026-12-02T21:37",
+      "gmp_source_latest": "Tracker C",
+      "gmp_pct": 1.14,
       "status": "upcoming",
       "news": [
         {
@@ -6021,8 +6028,8 @@
       "gmp_sources": [
         {
           "source": "Tracker C",
-          "gmp": 15,
-          "at": "2026-12-02T17:37"
+          "gmp": 20,
+          "at": "2026-12-02T21:37"
         },
         {
           "source": "Tracker D",
@@ -6033,35 +6040,35 @@
       "gmp_history": [
         {
           "date": "2026-11-30",
-          "gmp": 78
+          "gmp": 103
         },
         {
           "date": "2026-12-01",
-          "gmp": 27
+          "gmp": 49
         },
         {
           "date": "2026-12-02",
-          "gmp": 15
+          "gmp": 20
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker C",
       "gmp_low": 15,
       "gmp_high": 103,
       "exchange": "SME",
-      "gmp": 15,
-      "gmp_asof": "2026-12-02T21:01",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 3.17,
+      "gmp": 20,
+      "gmp_asof": "2026-12-02T21:37",
+      "gmp_source_latest": "Tracker C",
+      "gmp_pct": 4.23,
       "gmp_spread": {
         "min": 15,
-        "max": 15,
-        "diff": 0,
+        "max": 20,
+        "diff": 5,
         "n": 2,
-        "diff_pct_of_price": 0.0
+        "diff_pct_of_price": 1.06
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -63,
+        "change": -83,
         "days": 3,
         "since": "2026-11-30"
       },
@@ -6289,7 +6296,7 @@
         {
           "source": "Tracker C",
           "gmp": 3,
-          "at": "2026-12-02T17:02"
+          "at": "2026-12-02T21:37"
         },
         {
           "source": "Tracker D",
@@ -6468,7 +6475,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-02T22:15"
+        "at": "2026-12-02T22:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -6520,7 +6527,7 @@
         {
           "source": "Tracker C",
           "gmp": 1,
-          "at": "2026-12-02T17:02"
+          "at": "2026-12-02T21:37"
         },
         {
           "source": "Tracker D",
@@ -6530,7 +6537,7 @@
         {
           "source": "Tracker B",
           "gmp": 1,
-          "at": "2026-12-02T19:25"
+          "at": "2026-12-02T22:30"
         }
       ],
       "gmp_history": [
@@ -6591,7 +6598,7 @@
       "gmp_low": 1,
       "gmp_high": 27,
       "gmp": 1,
-      "gmp_asof": "2026-12-02T19:25",
+      "gmp_asof": "2026-12-02T22:30",
       "gmp_source_latest": "Tracker B",
       "gmp_pct": 0.52,
       "gmp_spread": {
@@ -6661,14 +6668,26 @@
       "segment": "MAIN",
       "size_cr": 281.2,
       "tracker_rating": 1,
-      "gmp_watch": {
-        "sources": 1,
-        "at": "2026-12-02T17:32"
-      },
-      "gmp_sources": [],
-      "gmp_history": [],
-      "gmp": null,
-      "gmp_pct": null,
+      "gmp_sources": [
+        {
+          "source": "Tracker C",
+          "gmp": 5,
+          "at": "2026-12-02T21:37"
+        }
+      ],
+      "gmp_history": [
+        {
+          "date": "2026-12-02",
+          "gmp": 5
+        }
+      ],
+      "history_source": "Tracker C",
+      "gmp_low": 5,
+      "gmp_high": 5,
+      "gmp": 5,
+      "gmp_asof": "2026-12-02T21:37",
+      "gmp_source_latest": "Tracker C",
+      "gmp_pct": 3.29,
       "status": "upcoming",
       "news": [
         {
@@ -6784,12 +6803,12 @@
         "total": 8.06
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-02T22:11",
+      "sub_asof": "2026-12-02T22:29",
       "gmp_sources": [
         {
           "source": "Tracker C",
           "gmp": 18,
-          "at": "2026-12-02T17:02"
+          "at": "2026-12-02T21:37"
         },
         {
           "source": "Tracker D",
@@ -6839,10 +6858,10 @@
       "history_source": "Tracker D",
       "gmp_low": 15,
       "gmp_high": 24,
-      "gmp": 17,
-      "gmp_asof": "2026-12-02T21:01",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 26.15,
+      "gmp": 18,
+      "gmp_asof": "2026-12-02T21:37",
+      "gmp_source_latest": "Tracker C",
+      "gmp_pct": 27.69,
       "gmp_spread": {
         "min": 17,
         "max": 18,
@@ -6932,7 +6951,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-02T22:15"
+        "at": "2026-12-02T22:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -6963,7 +6982,7 @@
         {
           "source": "Tracker C",
           "gmp": 3,
-          "at": "2026-12-02T17:02"
+          "at": "2026-12-02T21:37"
         }
       ],
       "gmp_history": [
@@ -6976,7 +6995,7 @@
       "gmp_low": 3,
       "gmp_high": 3,
       "gmp": 3,
-      "gmp_asof": "2026-12-02T17:02",
+      "gmp_asof": "2026-12-02T21:37",
       "gmp_source_latest": "Tracker C",
       "gmp_pct": 4.29,
       "status": "upcoming",
@@ -7002,56 +7021,56 @@
       "tracker_rating": 1,
       "uses": [
         {
-          "use": "Working Capital",
-          "cr": 40.29
+          "cr": 40.29,
+          "use": "Working Capital"
         },
         {
-          "use": "Working Capital",
-          "cr": 7.0
+          "cr": 7.0,
+          "use": "Working Capital"
         }
       ],
       "sector": "Electrical and Mechanical EPC Infrastructure",
       "fin": {
         "years": [
           {
-            "y": "FY24",
-            "income": 86.9,
-            "pat": 2.67,
-            "ebitda": 10.32,
-            "net_worth": 22.57,
-            "debt": 44.6,
             "assets": 86.59,
+            "debt": 44.6,
+            "ebitda": 10.32,
+            "income": 86.9,
+            "net_worth": 22.57,
+            "pat": 2.67,
+            "roce": 29.11,
             "roe": 11.85,
-            "roce": 29.11
+            "y": "FY24"
           },
           {
-            "y": "FY25",
-            "income": 92.37,
-            "pat": 8.07,
-            "ebitda": 16.43,
-            "net_worth": 30.64,
-            "debt": 48.5,
             "assets": 90.39,
+            "debt": 48.5,
+            "ebitda": 16.43,
+            "income": 92.37,
+            "net_worth": 30.64,
+            "pat": 8.07,
+            "roce": 44.52,
             "roe": 26.35,
-            "roce": 44.52
+            "y": "FY25"
           },
           {
-            "y": "FY26",
-            "income": 96.87,
-            "pat": 11.41,
-            "ebitda": 22,
-            "net_worth": 42.05,
-            "debt": 50.84,
             "assets": 132.33,
+            "debt": 50.84,
+            "ebitda": 22,
+            "income": 96.87,
+            "net_worth": 42.05,
+            "pat": 11.41,
+            "roce": 48.09,
             "roe": 27.13,
-            "roce": 48.09
+            "y": "FY26"
           }
         ],
         "ratios": {}
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-02T22:15"
+        "at": "2026-12-02T22:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
