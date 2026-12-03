@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-03T22:31+05:30",
+  "fetched_at": "2026-12-03T22:45+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -16,7 +16,7 @@
     "price_low": 60.0,
     "size_cr": 175.5,
     "gmp": 18.0,
-    "gmp_at": "2026-12-03T22:30",
+    "gmp_at": "2026-12-03T22:40",
     "sub_total": 30.26,
     "sub_retail": 31.13,
     "sub_at": "2026-12-03T16:33",
@@ -95,7 +95,7 @@
     "price_low": 105.0,
     "size_cr": 800.0,
     "gmp": 0.5,
-    "gmp_at": "2026-12-03T22:26",
+    "gmp_at": "2026-12-03T22:41",
     "sub_total": 0.21,
     "sub_retail": 0.16,
     "sub_at": "2026-12-03T16:31",
@@ -167,8 +167,8 @@
     "price": 657.0,
     "price_low": 625.0,
     "size_cr": 2830.0,
-    "gmp": 198.5,
-    "gmp_at": "2026-12-03T22:26",
+    "gmp": 198.0,
+    "gmp_at": "2026-12-03T22:41",
     "sub_total": 0.68,
     "sub_retail": 0.54,
     "sub_at": "2026-12-03T16:32",
@@ -196,7 +196,7 @@
      ],
      [
       "2026-12-03",
-      198.5
+      198.0
      ]
     ],
     "rhp_url": "https://live.jmfl.com/od/UploadedFiles/323562CB-ACB2-43D2-940A-F2C5AC410382.pdf",
@@ -229,7 +229,7 @@
     "price_low": 163.0,
     "size_cr": 125.16,
     "gmp": 35.0,
-    "gmp_at": "2026-12-03T22:26",
+    "gmp_at": "2026-12-03T22:41",
     "sub_total": 218.26,
     "sub_retail": 115.63,
     "sub_at": "2026-12-03T17:24",
@@ -312,7 +312,7 @@
     "price_low": 85.0,
     "size_cr": 25.78,
     "gmp": 3.0,
-    "gmp_at": "2026-12-03T22:26",
+    "gmp_at": "2026-12-03T22:41",
     "sub_total": 2.91,
     "sub_retail": 1.7,
     "sub_at": "2026-12-03T21:45",
@@ -357,7 +357,7 @@
     "price_low": 175.0,
     "size_cr": 54.0,
     "gmp": 14.0,
-    "gmp_at": "2026-12-03T22:26",
+    "gmp_at": "2026-12-03T22:41",
     "sub_total": 28.56,
     "sub_retail": 27.72,
     "sub_at": "2026-12-03T19:06",
@@ -414,7 +414,7 @@
     "price_low": 99.0,
     "size_cr": 35.64,
     "gmp": 0.0,
-    "gmp_at": "2026-12-03T22:31",
+    "gmp_at": "2026-12-03T22:41",
     "sub_total": 1.8,
     "sub_retail": 2.42,
     "sub_at": "2026-12-01T19:05",
@@ -470,7 +470,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-03T22:31+05:30",
+  "fetched_at": "2026-12-03T22:45+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1025,7 +1025,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-03T22:31+05:30",
+  "fetched_at": "2026-12-03T22:45+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -2060,47 +2060,47 @@
     "detail": {
      "uses": [
       {
-       "use": "Working Capital",
-       "cr": 40.29
+       "cr": 40.29,
+       "use": "Working Capital"
       },
       {
-       "use": "Working Capital",
-       "cr": 7.0
+       "cr": 7.0,
+       "use": "Working Capital"
       }
      ],
      "years": [
       {
-       "y": "FY24",
-       "income": 86.9,
-       "pat": 2.67,
-       "ebitda": 10.32,
-       "net_worth": 22.57,
-       "debt": 44.6,
        "assets": 86.59,
+       "debt": 44.6,
+       "ebitda": 10.32,
+       "income": 86.9,
+       "net_worth": 22.57,
+       "pat": 2.67,
+       "roce": 29.11,
        "roe": 11.85,
-       "roce": 29.11
+       "y": "FY24"
       },
       {
-       "y": "FY25",
-       "income": 92.37,
-       "pat": 8.07,
-       "ebitda": 16.43,
-       "net_worth": 30.64,
-       "debt": 48.5,
        "assets": 90.39,
+       "debt": 48.5,
+       "ebitda": 16.43,
+       "income": 92.37,
+       "net_worth": 30.64,
+       "pat": 8.07,
+       "roce": 44.52,
        "roe": 26.35,
-       "roce": 44.52
+       "y": "FY25"
       },
       {
-       "y": "FY26",
-       "income": 96.87,
-       "pat": 11.41,
-       "ebitda": 22,
-       "net_worth": 42.05,
-       "debt": 50.84,
        "assets": 132.33,
+       "debt": 50.84,
+       "ebitda": 22,
+       "income": 96.87,
+       "net_worth": 42.05,
+       "pat": 11.41,
+       "roce": 48.09,
        "roe": 27.13,
-       "roce": 48.09
+       "y": "FY26"
       }
      ]
     }
