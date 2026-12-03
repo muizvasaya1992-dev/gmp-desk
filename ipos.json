@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:15+05:30",
+  "generated_at": "2026-12-03T08:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-02T13:01+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-03T08:15+05:30",
+    "nse_ok_at": "2026-12-03T08:31+05:30",
     "bse_ok_at": "2026-12-02T13:04+05:30"
   },
   "ipos": [
@@ -2550,9 +2550,9 @@
     {
       "id": "hgsindialt",
       "name": "HGS (India)",
-      "lot": 1200,
-      "size_cr": 34.56,
-      "boa": "2026-11-04",
+      "lot": null,
+      "size_cr": null,
+      "boa": null,
       "listing": "2026-11-06",
       "anchor": null,
       "rating": null,
@@ -2562,10 +2562,14 @@
       "close": "2026-11-03",
       "segment": "SME",
       "sub": {
-        "total": 248.58
+        "qib": 0.0,
+        "nii": 0.0,
+        "bnii": 0.0,
+        "snii": 0.0,
+        "total": 0.0
       },
-      "sub_basis": "Tracker C",
-      "sub_asof": null,
+      "sub_basis": "NSE+BSE",
+      "sub_asof": "2026-11-03T19:00",
       "registrar": "Kfin Technologies Limited",
       "lead_managers": [
         "Hem Securities Limited"
@@ -2591,9 +2595,6 @@
       "nse_status": "Closed",
       "shares_offered": null,
       "updated_on": "2026-11-04T00:01+05:30",
-      "price": 120,
-      "tracker_rating": 4,
-      "lot_basis": "tracker",
       "gmp_sources": [
         {
           "source": "Public trackers",
@@ -2653,19 +2654,13 @@
       "gmp": 27,
       "gmp_asof": "2026-11-06T23:55",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 22.5,
+      "gmp_pct": null,
       "gmp_spread": {
         "min": 27,
         "max": 27,
         "diff": 0,
         "n": 4,
-        "diff_pct_of_price": 0.0
-      },
-      "gmp_trend": {
-        "dir": "rising",
-        "change": 2,
-        "days": 3,
-        "since": "2026-11-04"
+        "diff_pct_of_price": null
       },
       "status": "listed",
       "unconfirmed": false
@@ -4202,40 +4197,40 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-01",
-          "source": "Economic Times",
           "title": "Foodlink F&B Holdings IPO subscribed over 3 times; here's how to check allotment status online",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-subscribed-over-3-times-heres-how-to-check-allotment-status-online/articleshow/136311426.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-subscribed-over-3-times-heres-how-to-check-allotment-status-online/articleshow/136311426.cms",
+          "source": "Economic Times",
+          "date": "2026-12-01"
         },
         {
-          "date": "2026-11-30",
-          "source": "Economic Times",
           "title": "Foodlink F&B Holdings IPO Day 3: Issue booked 3 times on last day of bidding. Check allotment date and other key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-day-3-issue-booked-2-86-times-on-last-day-of-bidding-check-allotment-date-and-other-key-details/articleshow/136297175.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-day-3-issue-booked-2-86-times-on-last-day-of-bidding-check-allotment-date-and-other-key-details/articleshow/136297175.cms",
+          "source": "Economic Times",
+          "date": "2026-11-30"
         },
         {
-          "date": "2026-11-26",
-          "source": "Economic Times",
           "title": "Foodlink F&B Holdings IPO Day 1: Issue fully subscribed on strong retail push",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-day-1-issue-subscribed-29-retail-portion-fully-booked/articleshow/136184706.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-day-1-issue-subscribed-29-retail-portion-fully-booked/articleshow/136184706.cms",
+          "source": "Economic Times",
+          "date": "2026-11-26"
         },
         {
-          "date": "2026-11-26",
-          "source": "Economic Times",
           "title": "Foodlink F&B Holdings IPO opens for subscription. Should you apply or skip?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-opens-today-check-price-band-lot-size-how-to-apply-and-whether-you-should-subscribe/articleshow/136176395.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-opens-today-check-price-band-lot-size-how-to-apply-and-whether-you-should-subscribe/articleshow/136176395.cms",
+          "source": "Economic Times",
+          "date": "2026-11-26"
         },
         {
-          "date": "2026-11-23",
-          "source": "Economic Times",
           "title": "Foodlink F&B Holdings announces price band for Rs 361-crore IPO. Check key dates & other details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-announces-price-band-for-rs-361-crore-ipo-check-key-dates-other-details/articleshow/136091391.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-announces-price-band-for-rs-361-crore-ipo-check-key-dates-other-details/articleshow/136091391.cms",
+          "source": "Economic Times",
+          "date": "2026-11-23"
         },
         {
-          "date": "2026-11-22",
-          "source": "Economic Times",
           "title": "IPO watch: Foodlink F&B Holdings, Integris Medtech among three new issues to open for subscriptions this week; check details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-watch-foodlink-fb-holdings-integris-medtech-among-three-new-issues-to-open-for-subscriptions-this-week-check-details/articleshow/136070288.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-watch-foodlink-fb-holdings-integris-medtech-among-three-new-issues-to-open-for-subscriptions-this-week-check-details/articleshow/136070288.cms",
+          "source": "Economic Times",
+          "date": "2026-11-22"
         }
       ],
       "unconfirmed": false
@@ -4352,10 +4347,10 @@
       },
       "news": [
         {
-          "date": "2026-11-27",
-          "source": "Economic Times",
           "title": "Airpro Technology IPO receives 80% bids on Day 1; check issue details, objectives and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/airpro-technology-ipo-opens-today-check-issue-details-objectives-and-key-dates/articleshow/136207302.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/airpro-technology-ipo-opens-today-check-issue-details-objectives-and-key-dates/articleshow/136207302.cms",
+          "source": "Economic Times",
+          "date": "2026-11-27"
         }
       ],
       "unconfirmed": false
@@ -4382,7 +4377,7 @@
         "total": 8.33
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-03T08:03",
+      "sub_asof": "2026-12-03T08:18",
       "registrar": "Mufg Intime India Private Limited",
       "lead_managers": [
         "D and A Financial Service Private Limited"
@@ -4541,10 +4536,10 @@
       "status": "closing_today",
       "news": [
         {
-          "date": "2026-12-01",
-          "source": "Economic Times",
           "title": "A J Packaging IPO opens for subscription; check price band of the SME offer, objectives and other key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/a-j-packaging-ipo-opens-for-subscription-check-price-band-of-the-sme-offer-objectives-and-other-key-details/articleshow/136319837.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/a-j-packaging-ipo-opens-for-subscription-check-price-band-of-the-sme-offer-objectives-and-other-key-details/articleshow/136319837.cms",
+          "source": "Economic Times",
+          "date": "2026-12-01"
         }
       ],
       "unconfirmed": false
@@ -4777,10 +4772,10 @@
       },
       "news": [
         {
-          "date": "2026-12-02",
-          "source": "Economic Times",
           "title": "Monomark Engineering IPO receives 8 times subscription on opening day. Should you apply or skip?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/monomark-engineering-ipo-opens-today-check-the-price-band-and-other-key-details-should-you-subscribe/articleshow/136358004.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/monomark-engineering-ipo-opens-today-check-the-price-band-and-other-key-details-should-you-subscribe/articleshow/136358004.cms",
+          "source": "Economic Times",
+          "date": "2026-12-02"
         }
       ],
       "unconfirmed": false
@@ -5159,28 +5154,28 @@
       "status": "closing_today",
       "news": [
         {
-          "date": "2026-12-02",
-          "source": "Economic Times",
           "title": "Matangi Rubber IPO Day 2: Rs 125 crore issue subscribed 31 times. Check brokerage views",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/matangi-rubber-ipo-day-2-rs-125-crore-issue-subscribed-17-times-so-far-check-brokerage-views/articleshow/136364151.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/matangi-rubber-ipo-day-2-rs-125-crore-issue-subscribed-17-times-so-far-check-brokerage-views/articleshow/136364151.cms",
+          "source": "Economic Times",
+          "date": "2026-12-02"
         },
         {
-          "date": "2026-12-01",
-          "source": "Economic Times",
           "title": "Matangi Rubber IPO booked over 7 times within hours of opening; Should you subscribe?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/matangi-rubber-ipo-booked-over-7-times-within-hours-of-opening-should-you-subscribe/articleshow/136321764.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/matangi-rubber-ipo-booked-over-7-times-within-hours-of-opening-should-you-subscribe/articleshow/136321764.cms",
+          "source": "Economic Times",
+          "date": "2026-12-01"
         },
         {
-          "date": "2026-12-01",
-          "source": "Economic Times",
           "title": "Matangi Rubber IPO opens for subscription. Check price band, lot size and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/matangi-rubber-ipo-opens-today-from-price-band-and-lot-size-to-key-dates-heres-all-you-need-to-know/articleshow/136311488.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/matangi-rubber-ipo-opens-today-from-price-band-and-lot-size-to-key-dates-heres-all-you-need-to-know/articleshow/136311488.cms",
+          "source": "Economic Times",
+          "date": "2026-12-01"
         },
         {
-          "date": "2026-11-23",
-          "source": "Economic Times",
           "title": "Matangi Rubber’s Rs 125.16 cr IPO opens Dec 1: Check price band, lot size and other key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/matangi-rubbers-rs-125-16-cr-ipo-opens-dec-1-check-price-band-lot-size-and-other-key-details/articleshow/136101832.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/matangi-rubbers-rs-125-16-cr-ipo-opens-dec-1-check-price-band-lot-size-and-other-key-details/articleshow/136101832.cms",
+          "source": "Economic Times",
+          "date": "2026-11-23"
         }
       ],
       "unconfirmed": false
@@ -5548,40 +5543,40 @@
       "status": "open",
       "news": [
         {
-          "date": "2026-12-02",
-          "source": "Economic Times",
           "title": "Swara Baby Products' Rs 800 crore IPO receives 17% subscription on opening day. Should you apply or skip?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/swara-baby-products-ipo-opens-today-check-price-band-objectives-key-dates-and-whether-you-should-apply/articleshow/136355797.cms"
-        },
-        {
-          "date": "2026-12-02",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/swara-baby-products-ipo-opens-today-check-price-band-objectives-key-dates-and-whether-you-should-apply/articleshow/136355797.cms",
           "source": "Economic Times",
+          "date": "2026-12-02"
+        },
+        {
           "title": "Swara Baby Products IPO: Should investors wait for post-listing clarity?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/swara-needs-more-than-just-revenue-growth/articleshow/136355549.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/swara-needs-more-than-just-revenue-growth/articleshow/136355549.cms",
+          "source": "Economic Times",
+          "date": "2026-12-02"
         },
         {
-          "date": "2026-12-02",
-          "source": "cnbctv18.com",
           "title": "Swara Baby Products to invest ₹540 crore in capacity expansion as hygiene demand grows",
-          "url": "https://www.cnbctv18.com/market/swara-baby-products-to-deploy-500-crore-for-expansion-as-800-crore-ipo-opens-alpha-article-20046229.htm"
-        },
-        {
-          "date": "2026-12-02",
+          "url": "https://www.cnbctv18.com/market/swara-baby-products-to-deploy-500-crore-for-expansion-as-800-crore-ipo-opens-alpha-article-20046229.htm",
           "source": "cnbctv18.com",
+          "date": "2026-12-02"
+        },
+        {
           "title": "Swara Baby Products bets on adult, feminine hygiene to reduce dependence on baby diapers",
-          "url": "https://www.cnbctv18.com/videos/market/swara-baby-products-ipo-capacity-expansion-hygiene-market-growth-2030-20046479.htm"
+          "url": "https://www.cnbctv18.com/videos/market/swara-baby-products-ipo-capacity-expansion-hygiene-market-growth-2030-20046479.htm",
+          "source": "cnbctv18.com",
+          "date": "2026-12-02"
         },
         {
-          "date": "2026-12-02",
-          "source": "BusinessLine",
           "title": "Swara Baby Products IPO: Should investors subscribe? Here’s what brokerages recommend",
-          "url": "https://www.thehindubusinessline.com/markets/swara-baby-products-ipo-should-investors-subscribe-heres-what-brokerages-recommend/article71767700.ece"
+          "url": "https://www.thehindubusinessline.com/markets/swara-baby-products-ipo-should-investors-subscribe-heres-what-brokerages-recommend/article71767700.ece",
+          "source": "BusinessLine",
+          "date": "2026-12-02"
         },
         {
-          "date": "2026-12-02",
-          "source": "valueresearchonline.com",
           "title": "Swara Baby IPO: FirstCry's diaper maker faces a profit test",
-          "url": "https://www.valueresearchonline.com/stories/230403/swara-baby-products-ipo-review/"
+          "url": "https://www.valueresearchonline.com/stories/230403/swara-baby-products-ipo-review/",
+          "source": "valueresearchonline.com",
+          "date": "2026-12-02"
         }
       ],
       "unconfirmed": false
@@ -5703,40 +5698,40 @@
       "status": "open",
       "news": [
         {
-          "date": "2026-12-03",
+          "title": "Encube Ethicals IPO opens for subscription today; Should you apply? Check price band, objectives and brokerage views",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-ipo-opens-for-subscription-today-should-you-apply-check-price-band-objectives-and-brokerage-views/articleshow/136397365.cms",
           "source": "Economic Times",
+          "date": "2026-12-03"
+        },
+        {
           "title": "Can Encube Ethicals IPO deliver long-term growth for high-risk investors?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-encube-ethicals-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136396261.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-encube-ethicals-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136396261.cms",
+          "source": "Economic Times",
+          "date": "2026-12-03"
         },
         {
-          "date": "2026-12-03",
-          "source": "Mint",
+          "title": "Encube Ethicals IPO opens December 3: Should you subscribe to the ₹2,830 crore issue?",
+          "url": "https://www.cnbctv18.com/market/encube-ethicals-ipo-subscription-opens-december-3-should-you-bid-gmp-price-band-lot-size-20046768.htm",
+          "source": "cnbctv18.com",
+          "date": "2026-12-03"
+        },
+        {
           "title": "Soframycin maker Encube Ethicals hits the market: is its US generics boom worth the price?",
-          "url": "https://www.livemint.com/market/ipo/soframycin-maker-encube-ethicals-hits-the-market-is-its-us-generics-boom-worth-the-price-11796204421423.html"
-        },
-        {
-          "date": "2026-12-02",
-          "source": "Economic Times",
-          "title": "Encube Ethicals mops up Rs 847 crore from anchor investors; IPO opens on December 3",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-mops-up-rs-847-crore-from-anchor-investors-ipo-opens-on-december-3/articleshow/136386241.cms"
-        },
-        {
-          "date": "2026-12-02",
-          "source": "Economic Times",
-          "title": "Radhakishan Damani, Amansa Investments, Enam Holdings invest around Rs 170 crore in Encube Ethicals ahead of IPO",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/radhakishan-damani-amansa-investments-enam-holdings-invest-around-rs-170-crore-in-encube-ethicals-ahead-of-ipo/articleshow/136361049.cms"
-        },
-        {
-          "date": "2026-12-02",
+          "url": "https://www.livemint.com/market/ipo/soframycin-maker-encube-ethicals-hits-the-market-is-its-us-generics-boom-worth-the-price-11796204421423.html",
           "source": "Mint",
-          "title": "Encube Ethicals IPO: Ace investors RK Damani, Amansa, Enam, Tarun Jain invests ₹170 cr in pre-IPO round | Details here",
-          "url": "https://www.livemint.com/market/ipo/encube-ethicals-ipo-ace-investors-rk-damani-amansa-enam-tarun-jain-invests-170-cr-in-pre-ipo-round-details-here-11796199096104.html"
+          "date": "2026-12-03"
         },
         {
-          "date": "2026-11-30",
+          "title": "Encube Ethicals mops up Rs 847 crore from anchor investors; IPO opens on December 3",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-mops-up-rs-847-crore-from-anchor-investors-ipo-opens-on-december-3/articleshow/136386241.cms",
           "source": "Economic Times",
-          "title": "Encube Ethicals to open Rs 2,830-crore IPO on December 3. Check price band and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/encube-ethicals-to-open-rs-2830-crore-ipo-on-december-3-check-price-band-and-key-dates/articleshow/136292235.cms"
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Radhakishan Damani, Amansa Investments, Enam Holdings invest around Rs 170 crore in Encube Ethicals ahead of IPO",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/radhakishan-damani-amansa-investments-enam-holdings-invest-around-rs-170-crore-in-encube-ethicals-ahead-of-ipo/articleshow/136361049.cms",
+          "source": "Economic Times",
+          "date": "2026-12-02"
         }
       ],
       "unconfirmed": false
@@ -5870,22 +5865,22 @@
       "status": "upcoming",
       "news": [
         {
-          "date": "2026-12-02",
-          "source": "Mint",
           "title": "Upcoming IPO: TMC Transformers’ ₹550 cr public issue; opening date, price band, other key financials for investors",
-          "url": "https://www.livemint.com/market/ipo/upcoming-ipo-tmc-transformers-rs-550-cr-public-issue-opening-date-price-band-other-key-financials-for-investors-11796230085649.html"
+          "url": "https://www.livemint.com/market/ipo/upcoming-ipo-tmc-transformers-rs-550-cr-public-issue-opening-date-price-band-other-key-financials-for-investors-11796230085649.html",
+          "source": "Mint",
+          "date": "2026-12-02"
         },
         {
-          "date": "2026-12-01",
-          "source": "Economic Times",
           "title": "TMC Transformers’ Rs 550-crore IPO price band announced. Check important dates, other details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-price-band-announced-check-important-dates-other-details/articleshow/136311586.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-price-band-announced-check-important-dates-other-details/articleshow/136311586.cms",
+          "source": "Economic Times",
+          "date": "2026-12-01"
         },
         {
-          "date": "2026-11-30",
-          "source": "Economic Times",
           "title": "TMC Transformers' Rs 550 crore IPO to open on December 4. Check all details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-to-open-on-december-4-check-all-details/articleshow/136299374.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-to-open-on-december-4-check-all-details/articleshow/136299374.cms",
+          "source": "Economic Times",
+          "date": "2026-11-30"
         }
       ],
       "unconfirmed": false
@@ -6147,16 +6142,16 @@
       "status": "upcoming",
       "news": [
         {
-          "date": "2026-11-30",
-          "source": "Economic Times",
           "title": "Integris Medtech Rs 1,113 cr IPO to open on Dec 4; check price band, objectives and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/integris-medtech-rs-1113-cr-ipo-to-open-on-dec-4-check-price-band-objectives-and-key-dates/articleshow/136283450.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/integris-medtech-rs-1113-cr-ipo-to-open-on-dec-4-check-price-band-objectives-and-key-dates/articleshow/136283450.cms",
+          "source": "Economic Times",
+          "date": "2026-11-30"
         },
         {
-          "date": "2026-11-22",
-          "source": "Economic Times",
           "title": "IPO watch: Foodlink F&B Holdings, Integris Medtech among three new issues to open for subscriptions this week; check details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-watch-foodlink-fb-holdings-integris-medtech-among-three-new-issues-to-open-for-subscriptions-this-week-check-details/articleshow/136070288.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-watch-foodlink-fb-holdings-integris-medtech-among-three-new-issues-to-open-for-subscriptions-this-week-check-details/articleshow/136070288.cms",
+          "source": "Economic Times",
+          "date": "2026-11-22"
         }
       ],
       "unconfirmed": false
@@ -6200,9 +6195,9 @@
     {
       "id": "johnsoncab-electricals",
       "name": "Johnsoncab Electricals",
-      "lot": null,
-      "size_cr": null,
-      "boa": null,
+      "lot": 600,
+      "size_cr": 56.02,
+      "boa": "2026-11-04",
       "listing": "2026-11-06",
       "anchor": null,
       "rating": null,
@@ -6215,6 +6210,13 @@
       "segment": "SME",
       "exchange": "BSE SME",
       "updated_on": "2026-11-03T10:56+05:30",
+      "tracker_rating": 1,
+      "sub": {
+        "total": 23.82
+      },
+      "sub_basis": "Tracker C",
+      "sub_asof": null,
+      "lot_basis": "tracker",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -6485,10 +6487,10 @@
       },
       "news": [
         {
-          "date": "2026-11-27",
-          "source": "Economic Times",
           "title": "Airpro Technology IPO receives 80% bids on Day 1; check issue details, objectives and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/airpro-technology-ipo-opens-today-check-issue-details-objectives-and-key-dates/articleshow/136207302.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/airpro-technology-ipo-opens-today-check-issue-details-objectives-and-key-dates/articleshow/136207302.cms",
+          "source": "Economic Times",
+          "date": "2026-11-27"
         }
       ],
       "unconfirmed": false
@@ -6551,7 +6553,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-03T08:15"
+        "at": "2026-12-03T08:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -6743,10 +6745,10 @@
       "status": "upcoming",
       "news": [
         {
-          "date": "2026-12-02",
-          "source": "cnbctv18.com",
           "title": "Gujarat Victory Forgings IPO: Price band set at ₹142-152 per share, issue to open on December 7",
-          "url": "https://www.cnbctv18.com/market/gujarat-victory-forgings-ipo-price-band-set-subscription-to-open-on-december-7-20046204.htm"
+          "url": "https://www.cnbctv18.com/market/gujarat-victory-forgings-ipo-price-band-set-subscription-to-open-on-december-7-20046204.htm",
+          "source": "cnbctv18.com",
+          "date": "2026-12-02"
         }
       ],
       "unconfirmed": true
@@ -6855,7 +6857,7 @@
         "total": 8.06
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-03T08:12",
+      "sub_asof": "2026-12-03T08:30",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -6934,10 +6936,10 @@
       "status": "open",
       "news": [
         {
-          "date": "2026-12-02",
-          "source": "Economic Times",
           "title": "Monomark Engineering IPO receives 8 times subscription on opening day. Should you apply or skip?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/monomark-engineering-ipo-opens-today-check-the-price-band-and-other-key-details-should-you-subscribe/articleshow/136358004.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/monomark-engineering-ipo-opens-today-check-the-price-band-and-other-key-details-should-you-subscribe/articleshow/136358004.cms",
+          "source": "Economic Times",
+          "date": "2026-12-02"
         }
       ],
       "unconfirmed": true
@@ -7007,7 +7009,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-03T08:15"
+        "at": "2026-12-03T08:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -7136,7 +7138,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-03T08:15"
+        "at": "2026-12-03T08:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
