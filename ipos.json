@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:15+05:30",
+  "generated_at": "2026-12-03T10:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-02T13:01+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-03T10:15+05:30",
+    "nse_ok_at": "2026-12-03T10:31+05:30",
     "bse_ok_at": "2026-12-02T13:04+05:30"
   },
   "ipos": [
@@ -2550,9 +2550,9 @@
     {
       "id": "hgsindialt",
       "name": "HGS (India)",
-      "lot": 1200,
-      "size_cr": 34.56,
-      "boa": "2026-11-04",
+      "lot": null,
+      "size_cr": null,
+      "boa": null,
       "listing": "2026-11-06",
       "anchor": null,
       "rating": null,
@@ -2562,10 +2562,14 @@
       "close": "2026-11-03",
       "segment": "SME",
       "sub": {
-        "total": 248.58
+        "qib": 0.0,
+        "nii": 0.0,
+        "bnii": 0.0,
+        "snii": 0.0,
+        "total": 0.0
       },
-      "sub_basis": "Tracker C",
-      "sub_asof": null,
+      "sub_basis": "NSE+BSE",
+      "sub_asof": "2026-11-03T19:00",
       "registrar": "Kfin Technologies Limited",
       "lead_managers": [
         "Hem Securities Limited"
@@ -2591,9 +2595,6 @@
       "nse_status": "Closed",
       "shares_offered": null,
       "updated_on": "2026-11-04T00:01+05:30",
-      "price": 120,
-      "tracker_rating": 4,
-      "lot_basis": "tracker",
       "gmp_sources": [
         {
           "source": "Public trackers",
@@ -2653,19 +2654,13 @@
       "gmp": 27,
       "gmp_asof": "2026-11-06T23:55",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 22.5,
+      "gmp_pct": null,
       "gmp_spread": {
         "min": 27,
         "max": 27,
         "diff": 0,
         "n": 4,
-        "diff_pct_of_price": 0.0
-      },
-      "gmp_trend": {
-        "dir": "rising",
-        "change": 2,
-        "days": 3,
-        "since": "2026-11-04"
+        "diff_pct_of_price": null
       },
       "status": "listed",
       "unconfirmed": false
@@ -4363,13 +4358,13 @@
       "price": 180,
       "segment": "SME",
       "sub": {
-        "retail": 7.73,
-        "nii": 5.93,
+        "retail": 7.5,
+        "nii": 5.91,
         "qib": 11.65,
-        "total": 8.45
+        "total": 8.33
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-03T10:11",
+      "sub_asof": "2026-12-03T10:31",
       "registrar": "Mufg Intime India Private Limited",
       "lead_managers": [
         "D and A Financial Service Private Limited"
@@ -4390,7 +4385,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 2160000.0,
-      "updated_on": "2026-12-03T10:15+05:30",
+      "updated_on": "2026-12-03T10:31+05:30",
       "reservation": {
         "qib": 46.88,
         "nii": 14.4,
@@ -4552,15 +4547,15 @@
       "price": 65,
       "segment": "SME",
       "sub": {
-        "qib": 0.78,
-        "nii": 19.56,
-        "bnii": 17.58,
-        "snii": 23.53,
-        "retail": 12.14,
-        "total": 10.49
+        "qib": 0.79,
+        "nii": 22.79,
+        "bnii": 20.83,
+        "snii": 26.7,
+        "retail": 13.51,
+        "total": 11.87
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-03T10:12",
+      "sub_asof": "2026-12-03T10:27",
       "registrar": "Bigshare Services Private Limited",
       "lead_managers": [
         "Holani Consultants Private Limited"
@@ -4754,12 +4749,21 @@
           "snii": 23.53,
           "retail": 12.14,
           "total": 10.49
+        },
+        {
+          "at": "2026-12-03T10:31+05:30",
+          "qib": 0.79,
+          "nii": 22.79,
+          "bnii": 20.83,
+          "snii": 26.7,
+          "retail": 13.51,
+          "total": 11.87
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 18909900.0,
-      "updated_on": "2026-12-03T10:15+05:30",
+      "updated_on": "2026-12-03T10:31+05:30",
       "bse_ipo_no": "8102",
       "gmp_sources": [],
       "gmp_history": [],
@@ -4797,15 +4801,15 @@
       "price": 172,
       "segment": "SME",
       "sub": {
-        "qib": 10.62,
-        "nii": 88.72,
-        "bnii": 90.6,
-        "snii": 84.97,
-        "retail": 35.42,
-        "total": 39.76
+        "qib": 10.63,
+        "nii": 109.67,
+        "bnii": 115.2,
+        "snii": 98.6,
+        "retail": 39.72,
+        "total": 46.4
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-03T10:12",
+      "sub_asof": "2026-12-03T10:27",
       "registrar": "Bigshare Services Private Limited",
       "lead_managers": [
         "Sarthi Capital Advisors Private Limited"
@@ -5017,12 +5021,21 @@
           "snii": 84.97,
           "retail": 35.42,
           "total": 39.76
+        },
+        {
+          "at": "2026-12-03T10:31+05:30",
+          "qib": 10.63,
+          "nii": 109.67,
+          "bnii": 115.2,
+          "snii": 98.6,
+          "retail": 39.72,
+          "total": 46.4
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 5093891.0,
-      "updated_on": "2026-12-03T10:15+05:30",
+      "updated_on": "2026-12-03T10:31+05:30",
       "bse_ipo_no": "8100",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_25052026235319_Matangi_Draft_Red_Herring_Prospectus.pdf",
       "sector": "Tyres / Rubber Products / Auto Ancillary",
@@ -5211,11 +5224,11 @@
         "bnii": 0.02,
         "snii": 0.06,
         "retail": 0.11,
-        "employee": 0.5,
+        "employee": 0.54,
         "total": 0.18
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-03T10:12",
+      "sub_asof": "2026-12-03T10:27",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "JM Financial Limited and Avendus Capital Private Limited"
@@ -5400,12 +5413,22 @@
           "retail": 0.11,
           "employee": 0.5,
           "total": 0.18
+        },
+        {
+          "at": "2026-12-03T10:31+05:30",
+          "qib": 0.42,
+          "nii": 0.03,
+          "bnii": 0.02,
+          "snii": 0.06,
+          "retail": 0.11,
+          "employee": 0.54,
+          "total": 0.18
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 53381578.0,
-      "updated_on": "2026-12-03T10:15+05:30",
+      "updated_on": "2026-12-03T10:31+05:30",
       "bse_ipo_no": "8105",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_02072026083806_DRHP.pdf",
       "sector": "Consumer Hygiene Products",
@@ -5618,15 +5641,15 @@
       "segment": "SME",
       "sub": {
         "qib": 0.0,
-        "nii": 0.08,
-        "bnii": 0.08,
-        "snii": 0.07,
-        "retail": 0.02,
-        "employee": 0.02,
-        "total": 0.03
+        "nii": 0.16,
+        "bnii": 0.15,
+        "snii": 0.16,
+        "retail": 0.06,
+        "employee": 0.09,
+        "total": 0.07
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-03T10:12",
+      "sub_asof": "2026-12-03T10:27",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "JM Financial Limited, Axis Capital Limited and Kotak Mahindra Capital Company Limited"
@@ -5649,12 +5672,22 @@
           "retail": 0.02,
           "employee": 0.02,
           "total": 0.03
+        },
+        {
+          "at": "2026-12-03T10:31+05:30",
+          "qib": 0.0,
+          "nii": 0.16,
+          "bnii": 0.15,
+          "snii": 0.16,
+          "retail": 0.06,
+          "employee": 0.09,
+          "total": 0.07
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 31747742.0,
-      "updated_on": "2026-12-03T10:15+05:30",
+      "updated_on": "2026-12-03T10:31+05:30",
       "bse_ipo_no": "8113",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_02082026155340_EncubeEthicalsLimitedDRHP.pdf",
       "reservation": {
@@ -5799,7 +5832,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 9005266.0,
-      "updated_on": "2026-12-03T10:15+05:30",
+      "updated_on": "2026-12-03T10:31+05:30",
       "bse_ipo_no": "8115",
       "tracker_rating": 2,
       "uses": [
@@ -5859,8 +5892,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 27,
-          "at": "2026-12-03T09:15"
+          "gmp": 40,
+          "at": "2026-12-03T10:31"
         }
       ],
       "gmp_history": [
@@ -5874,27 +5907,27 @@
         },
         {
           "date": "2026-12-03",
-          "gmp": 27
+          "gmp": 40
         }
       ],
       "history_source": "Tracker D",
       "gmp_low": 26,
       "gmp_high": 98,
       "exchange": "SME",
-      "gmp": 27,
-      "gmp_asof": "2026-12-03T09:15",
+      "gmp": 40,
+      "gmp_asof": "2026-12-03T10:31",
       "gmp_source_latest": "Tracker D",
-      "gmp_pct": 4.21,
+      "gmp_pct": 6.23,
       "gmp_spread": {
-        "min": 27,
+        "min": 40,
         "max": 40,
-        "diff": 13,
+        "diff": 0,
         "n": 2,
-        "diff_pct_of_price": 2.02
+        "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -53,
+        "change": -40,
         "days": 3,
         "since": "2026-12-01"
       },
@@ -5948,7 +5981,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 38485428.0,
-      "updated_on": "2026-12-03T10:15+05:30",
+      "updated_on": "2026-12-03T10:31+05:30",
       "bse_ipo_no": "8116",
       "tracker_rating": 1,
       "uses": [
@@ -6005,6 +6038,11 @@
           "source": "Tracker C",
           "gmp": 2,
           "at": "2026-12-03T07:02"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 2,
+          "at": "2026-12-03T10:31"
         }
       ],
       "gmp_history": [
@@ -6022,9 +6060,16 @@
       "gmp_high": 2,
       "exchange": "SME",
       "gmp": 2,
-      "gmp_asof": "2026-12-03T07:02",
-      "gmp_source_latest": "Tracker C",
+      "gmp_asof": "2026-12-03T10:31",
+      "gmp_source_latest": "Tracker D",
       "gmp_pct": 1.14,
+      "gmp_spread": {
+        "min": 2,
+        "max": 2,
+        "diff": 0,
+        "n": 2,
+        "diff_pct_of_price": 0.0
+      },
       "gmp_trend": {
         "dir": "steady",
         "change": 0,
@@ -6069,7 +6114,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 24170599.0,
-      "updated_on": "2026-12-03T10:15+05:30",
+      "updated_on": "2026-12-03T10:31+05:30",
       "tracker_rating": 1,
       "uses": [
         {
@@ -6132,8 +6177,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 15,
-          "at": "2026-12-03T09:15"
+          "gmp": 20,
+          "at": "2026-12-03T10:31"
         }
       ],
       "gmp_history": [
@@ -6151,27 +6196,27 @@
         },
         {
           "date": "2026-12-03",
-          "gmp": 15
+          "gmp": 20
         }
       ],
       "history_source": "Tracker D",
       "gmp_low": 15,
       "gmp_high": 103,
       "exchange": "SME",
-      "gmp": 15,
-      "gmp_asof": "2026-12-03T09:15",
+      "gmp": 20,
+      "gmp_asof": "2026-12-03T10:31",
       "gmp_source_latest": "Tracker D",
-      "gmp_pct": 3.17,
+      "gmp_pct": 4.23,
       "gmp_spread": {
-        "min": 15,
+        "min": 20,
         "max": 20,
-        "diff": 5,
+        "diff": 0,
         "n": 2,
-        "diff_pct_of_price": 1.06
+        "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -12,
+        "change": -7,
         "days": 3,
         "since": "2026-12-01"
       },
@@ -6231,9 +6276,9 @@
     {
       "id": "johnsoncab-electricals",
       "name": "Johnsoncab Electricals",
-      "lot": null,
-      "size_cr": null,
-      "boa": null,
+      "lot": 600,
+      "size_cr": 56.02,
+      "boa": "2026-11-04",
       "listing": "2026-11-06",
       "anchor": null,
       "rating": null,
@@ -6246,6 +6291,13 @@
       "segment": "SME",
       "exchange": "BSE SME",
       "updated_on": "2026-11-03T10:56+05:30",
+      "tracker_rating": 1,
+      "sub": {
+        "total": 23.82
+      },
+      "sub_basis": "Tracker C",
+      "sub_asof": null,
+      "lot_basis": "tracker",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -6553,7 +6605,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-02T23:31"
+        "at": "2026-12-03T07:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -6849,15 +6901,15 @@
         "ratios": {}
       },
       "sub": {
-        "retail": 11.95,
-        "nii": 19.28,
-        "bnii": 17.36,
-        "snii": 23.11,
-        "qib": 0.78,
-        "total": 10.34
+        "retail": 13.51,
+        "nii": 22.79,
+        "bnii": 20.83,
+        "snii": 26.7,
+        "qib": 0.79,
+        "total": 11.87
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-03T10:13",
+      "sub_asof": "2026-12-03T10:29",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -7009,7 +7061,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-03T10:15"
+        "at": "2026-12-03T10:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -7089,56 +7141,56 @@
       "tracker_rating": 1,
       "uses": [
         {
-          "use": "Working Capital",
-          "cr": 40.29
+          "cr": 40.29,
+          "use": "Working Capital"
         },
         {
-          "use": "Working Capital",
-          "cr": 7.0
+          "cr": 7.0,
+          "use": "Working Capital"
         }
       ],
       "sector": "Electrical and Mechanical EPC Infrastructure",
       "fin": {
         "years": [
           {
-            "y": "FY24",
-            "income": 86.9,
-            "pat": 2.67,
-            "ebitda": 10.32,
-            "net_worth": 22.57,
-            "debt": 44.6,
             "assets": 86.59,
+            "debt": 44.6,
+            "ebitda": 10.32,
+            "income": 86.9,
+            "net_worth": 22.57,
+            "pat": 2.67,
+            "roce": 29.11,
             "roe": 11.85,
-            "roce": 29.11
+            "y": "FY24"
           },
           {
-            "y": "FY25",
-            "income": 92.37,
-            "pat": 8.07,
-            "ebitda": 16.43,
-            "net_worth": 30.64,
-            "debt": 48.5,
             "assets": 90.39,
+            "debt": 48.5,
+            "ebitda": 16.43,
+            "income": 92.37,
+            "net_worth": 30.64,
+            "pat": 8.07,
+            "roce": 44.52,
             "roe": 26.35,
-            "roce": 44.52
+            "y": "FY25"
           },
           {
-            "y": "FY26",
-            "income": 96.87,
-            "pat": 11.41,
-            "ebitda": 22,
-            "net_worth": 42.05,
-            "debt": 50.84,
             "assets": 132.33,
+            "debt": 50.84,
+            "ebitda": 22,
+            "income": 96.87,
+            "net_worth": 42.05,
+            "pat": 11.41,
+            "roce": 48.09,
             "roe": 27.13,
-            "roce": 48.09
+            "y": "FY26"
           }
         ],
         "ratios": {}
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-03T10:15"
+        "at": "2026-12-03T10:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
