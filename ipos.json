@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:15+05:30",
+  "generated_at": "2026-12-04T10:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -2782,9 +2782,9 @@
       "id": "crystalcp",
       "name": "Crystal Crop Protection",
       "lot": 55,
-      "size_cr": null,
-      "boa": null,
-      "listing": null,
+      "size_cr": 455.72,
+      "boa": "2026-11-23",
+      "listing": "2026-11-26",
       "anchor": null,
       "rating": null,
       "symbol": "CRYSTALCP",
@@ -3115,6 +3115,7 @@
       "shares_offered": 12170076.0,
       "updated_on": "2026-11-20T22:31+05:30",
       "bse_ipo_no": "8089",
+      "tracker_rating": 2,
       "gmp_sources": [
         {
           "source": "Public trackers",
@@ -3208,15 +3209,7 @@
         "days": 3,
         "since": "2026-11-24"
       },
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-11-18",
-          "source": "valueresearchonline.com",
-          "title": "Crystal Crop Protection IPO: margins up, returns waiting",
-          "url": "https://www.valueresearchonline.com/stories/230242/crystal-crop-protection-ipo-review/"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -6681,11 +6674,12 @@
         "ratios": {}
       },
       "sub": {
-        "retail": 0.03,
-        "total": 0.01
+        "retail": 0.1,
+        "nii": 0.02,
+        "total": 0.02
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-04T10:11",
+      "sub_asof": "2026-12-04T10:27",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -7333,7 +7327,7 @@
       },
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-04T10:15"
+        "at": "2026-12-04T10:31"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -7580,7 +7574,7 @@
         "total": 2.93
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-04T10:11",
+      "sub_asof": "2026-12-04T10:26",
       "lot_basis": "tracker",
       "gmp_sources": [
         {
@@ -7660,7 +7654,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-04T08:29"
+        "at": "2026-12-04T07:34"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -8072,7 +8066,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-04T08:35"
+        "at": "2026-12-04T05:55"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -8428,7 +8422,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-04T08:31"
+        "at": "2026-12-04T07:34"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -8453,7 +8447,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-04T08:28"
+        "at": "2026-12-04T07:34"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -8490,56 +8484,56 @@
       "tracker_rating": 1,
       "uses": [
         {
-          "cr": 40.29,
-          "use": "Working Capital"
+          "use": "Working Capital",
+          "cr": 40.29
         },
         {
-          "cr": 7.0,
-          "use": "Working Capital"
+          "use": "Working Capital",
+          "cr": 7.0
         }
       ],
       "sector": "Electrical and Mechanical EPC Infrastructure",
       "fin": {
         "years": [
           {
-            "assets": 86.59,
-            "debt": 44.6,
-            "ebitda": 10.32,
+            "y": "FY24",
             "income": 86.9,
-            "net_worth": 22.57,
             "pat": 2.67,
-            "roce": 29.11,
+            "ebitda": 10.32,
+            "net_worth": 22.57,
+            "debt": 44.6,
+            "assets": 86.59,
             "roe": 11.85,
-            "y": "FY24"
+            "roce": 29.11
           },
           {
-            "assets": 90.39,
-            "debt": 48.5,
-            "ebitda": 16.43,
+            "y": "FY25",
             "income": 92.37,
-            "net_worth": 30.64,
             "pat": 8.07,
-            "roce": 44.52,
+            "ebitda": 16.43,
+            "net_worth": 30.64,
+            "debt": 48.5,
+            "assets": 90.39,
             "roe": 26.35,
-            "y": "FY25"
+            "roce": 44.52
           },
           {
-            "assets": 132.33,
-            "debt": 50.84,
-            "ebitda": 22,
+            "y": "FY26",
             "income": 96.87,
-            "net_worth": 42.05,
             "pat": 11.41,
-            "roce": 48.09,
+            "ebitda": 22,
+            "net_worth": 42.05,
+            "debt": 50.84,
+            "assets": 132.33,
             "roe": 27.13,
-            "y": "FY26"
+            "roce": 48.09
           }
         ],
         "ratios": {}
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-04T10:15"
+        "at": "2026-12-04T10:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
