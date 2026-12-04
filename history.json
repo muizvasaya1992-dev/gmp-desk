@@ -1,7 +1,7 @@
 {
  "year": 2026,
  "bse_as_of": "2026-12-04T10:42+05:30",
- "nse_as_of": "2026-12-04T10:42+05:30",
+ "nse_as_of": "2026-12-05T00:01+05:30",
  "rows": [
   {
    "name": "Aditya Creative Ornaments",
@@ -285,7 +285,7 @@
    "exchange": "SME",
    "live": true,
    "id": "swara",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-02",
    "close": "2026-12-04",
    "price": 111,
@@ -313,12 +313,11 @@
    "exchange": "NSE · BSE",
    "live": true,
    "id": "monomark-engineering",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-02",
    "close": "2026-12-04",
    "price": 65,
-   "price_low": null,
-   "unconfirmed": true
+   "price_low": null
   },
   {
    "name": "A J Packaging",
@@ -370,7 +369,7 @@
    "exchange": "SME",
    "live": true,
    "id": "monomark",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-02",
    "close": "2026-12-04",
    "price": 65,
@@ -1450,19 +1449,6 @@
    "status": "listed"
   },
   {
-   "name": "Bench Mark Infotech Services",
-   "segment": "SME",
-   "symbol": "BMISL",
-   "open": "2026-09-25",
-   "close": "2026-09-29",
-   "listing": "2026-10-05",
-   "price": 110,
-   "price_low": 104,
-   "exchange": "NSE Emerge",
-   "id": "bench-mark-infotech-services",
-   "status": "listed"
-  },
-  {
    "name": "Himalayan Solar",
    "segment": "SME",
    "symbol": "HIMALAYAN",
@@ -1473,6 +1459,19 @@
    "price_low": 98,
    "exchange": "NSE Emerge",
    "id": "himalayan-solar",
+   "status": "listed"
+  },
+  {
+   "name": "Bench Mark Infotech Services",
+   "segment": "SME",
+   "symbol": "BMISL",
+   "open": "2026-09-25",
+   "close": "2026-09-29",
+   "listing": "2026-10-05",
+   "price": 110,
+   "price_low": 104,
+   "exchange": "NSE Emerge",
+   "id": "bench-mark-infotech-services",
    "status": "listed"
   },
   {
@@ -1975,19 +1974,6 @@
    "status": "listed"
   },
   {
-   "name": "SpectraA Technology Solutions",
-   "segment": "SME",
-   "symbol": "SPECTRAA",
-   "open": "2026-09-17",
-   "close": "2026-09-21",
-   "listing": "2026-09-24",
-   "price": 118,
-   "price_low": 112,
-   "exchange": "NSE Emerge",
-   "id": "spectraa-technology-solutions",
-   "status": "listed"
-  },
-  {
    "name": "Kheria Autocomp",
    "segment": "SME",
    "symbol": "KHERIAAUTO",
@@ -1998,6 +1984,19 @@
    "price_low": 96,
    "exchange": "NSE Emerge",
    "id": "kheria-autocomp",
+   "status": "listed"
+  },
+  {
+   "name": "SpectraA Technology Solutions",
+   "segment": "SME",
+   "symbol": "SPECTRAA",
+   "open": "2026-09-17",
+   "close": "2026-09-21",
+   "listing": "2026-09-24",
+   "price": 118,
+   "price_low": 112,
+   "exchange": "NSE Emerge",
+   "id": "spectraa-technology-solutions",
    "status": "listed"
   },
   {
@@ -4082,19 +4081,6 @@
    "status": "listed"
   },
   {
-   "name": "Teja Engineering Industries",
-   "segment": "SME",
-   "symbol": "TEJA",
-   "open": "2026-06-30",
-   "close": "2026-07-02",
-   "listing": "2026-07-07",
-   "price": 220,
-   "price_low": 220,
-   "exchange": "NSE Emerge",
-   "id": "teja-engineering-industries",
-   "status": "listed"
-  },
-  {
    "name": "Vinit Mobile",
    "segment": "SME",
    "symbol": "VMOBILE",
@@ -4105,6 +4091,19 @@
    "price_low": 150,
    "exchange": "NSE Emerge",
    "id": "vinit-mobile",
+   "status": "listed"
+  },
+  {
+   "name": "Teja Engineering Industries",
+   "segment": "SME",
+   "symbol": "TEJA",
+   "open": "2026-06-30",
+   "close": "2026-07-02",
+   "listing": "2026-07-07",
+   "price": 220,
+   "price_low": 220,
+   "exchange": "NSE Emerge",
+   "id": "teja-engineering-industries",
    "status": "listed"
   },
   {
@@ -4773,19 +4772,6 @@
    "status": "listed"
   },
   {
-   "name": "Q-Line Biotech",
-   "segment": "SME",
-   "symbol": "QLINE",
-   "open": "2026-05-21",
-   "close": "2026-05-25",
-   "listing": "2026-05-29",
-   "price": 343,
-   "price_low": 326,
-   "exchange": "NSE Emerge",
-   "id": "q-line-biotech",
-   "status": "listed"
-  },
-  {
    "name": "Bio Medica Laboratories",
    "segment": "SME",
    "symbol": "BMLL",
@@ -4796,6 +4782,19 @@
    "price_low": 132,
    "exchange": "NSE Emerge",
    "id": "bio-medica-laboratories",
+   "status": "listed"
+  },
+  {
+   "name": "Q-Line Biotech",
+   "segment": "SME",
+   "symbol": "QLINE",
+   "open": "2026-05-21",
+   "close": "2026-05-25",
+   "listing": "2026-05-29",
+   "price": 343,
+   "price_low": 326,
+   "exchange": "NSE Emerge",
+   "id": "q-line-biotech",
    "status": "listed"
   },
   {
@@ -6151,5 +6150,5 @@
    "status": "listed"
   }
  ],
- "generated_at": "2026-12-04T18:01+05:30"
+ "generated_at": "2026-12-05T00:01+05:30"
 }
