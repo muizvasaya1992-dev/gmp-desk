@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-04T05:15+05:30",
+  "fetched_at": "2026-12-04T05:31+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -470,7 +470,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-04T05:15+05:30",
+  "fetched_at": "2026-12-04T05:31+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1025,7 +1025,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-04T05:15+05:30",
+  "fetched_at": "2026-12-04T05:31+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -2130,40 +2130,40 @@
     "detail": {
      "uses": [
       {
-       "cr": 7.6,
-       "use": "Capital Expenditure"
+       "use": "Capital Expenditure",
+       "cr": 7.6
       },
       {
-       "cr": 15.0,
-       "use": "Working Capital"
+       "use": "Working Capital",
+       "cr": 15.0
       },
       {
-       "cr": 2.4,
-       "use": "Repayment/Prepayment"
+       "use": "Repayment/Prepayment",
+       "cr": 2.4
       }
      ],
      "years": [
       {
-       "assets": 21.21,
-       "debt": 9.75,
-       "ebitda": 2.69,
+       "y": "FY24",
        "income": 28.28,
-       "net_worth": 2.98,
        "pat": 1.09,
-       "roce": 20.6,
+       "ebitda": 2.69,
+       "net_worth": 2.98,
+       "debt": 9.75,
+       "assets": 21.21,
        "roe": 36.56,
-       "y": "FY24"
+       "roce": 20.6
       },
       {
-       "assets": 31.38,
-       "debt": 10.16,
-       "ebitda": 6.25,
+       "y": "FY25",
        "income": 33,
-       "net_worth": 6.28,
        "pat": 3.3,
-       "roce": 36.6,
+       "ebitda": 6.25,
+       "net_worth": 6.28,
+       "debt": 10.16,
+       "assets": 31.38,
        "roe": 52.59,
-       "y": "FY25"
+       "roce": 36.6
       }
      ]
     }
