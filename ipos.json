@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:01+05:30",
+  "generated_at": "2026-12-04T13:15+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -5540,8 +5540,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 213,
-          "at": "2026-12-04T12:25"
+          "gmp": 214.5,
+          "at": "2026-12-04T13:10"
         }
       ],
       "gmp_history": [
@@ -5563,17 +5563,17 @@
         },
         {
           "date": "2026-12-04",
-          "gmp": 213
+          "gmp": 214.5
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 160,
       "gmp_high": 223,
       "exchange": "SME",
-      "gmp": 213,
-      "gmp_asof": "2026-12-04T12:25",
+      "gmp": 214.5,
+      "gmp_asof": "2026-12-04T13:10",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 32.42,
+      "gmp_pct": 32.65,
       "gmp_spread": {
         "min": 210,
         "max": 223,
@@ -5583,7 +5583,7 @@
       },
       "gmp_trend": {
         "dir": "rising",
-        "change": 36.5,
+        "change": 38.0,
         "days": 3,
         "since": "2026-12-02"
       },
@@ -5867,7 +5867,7 @@
         "total": 0.01
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-04T12:56",
+      "sub_asof": "2026-12-04T13:11",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Motilal Oswal Investment Advisors Limited, IIFL Capital Services Limited and Nuvama Wealth Management Limited"
@@ -6215,8 +6215,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 22,
-          "at": "2026-12-04T12:25"
+          "gmp": 18.5,
+          "at": "2026-12-04T13:10"
         }
       ],
       "gmp_history": [
@@ -6238,17 +6238,17 @@
         },
         {
           "date": "2026-12-04",
-          "gmp": 22
+          "gmp": 18.5
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 15,
       "gmp_high": 103,
       "exchange": "SME",
-      "gmp": 22,
-      "gmp_asof": "2026-12-04T12:25",
+      "gmp": 18.5,
+      "gmp_asof": "2026-12-04T13:10",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 4.65,
+      "gmp_pct": 3.91,
       "gmp_spread": {
         "min": 15,
         "max": 25,
@@ -6258,7 +6258,7 @@
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": 4.5,
+        "change": 1.0,
         "days": 3,
         "since": "2026-12-02"
       },
@@ -6530,7 +6530,7 @@
       },
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-04T13:01"
+        "at": "2026-12-04T13:15"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -6777,7 +6777,7 @@
         "total": 3.06
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-04T12:55",
+      "sub_asof": "2026-12-04T13:10",
       "lot_basis": "tracker",
       "gmp_sources": [
         {
@@ -7667,6 +7667,31 @@
     {
       "boa": "2026-12-14",
       "close": "2026-12-11",
+      "exchange": "BSE SME",
+      "from_peers": true,
+      "id": "sobo-films-holdings",
+      "listing": "2026-12-16",
+      "lot": 1600,
+      "name": "Sobo Films Holdings",
+      "open": "2026-12-09",
+      "price": 81,
+      "segment": "SME",
+      "size_cr": 27.8,
+      "tracker_rating": 1,
+      "gmp_watch": {
+        "sources": 1,
+        "at": "2026-12-04T11:58"
+      },
+      "gmp_sources": [],
+      "gmp_history": [],
+      "gmp": null,
+      "gmp_pct": null,
+      "status": "upcoming",
+      "unconfirmed": true
+    },
+    {
+      "boa": "2026-12-14",
+      "close": "2026-12-11",
       "from_peers": true,
       "id": "veritas-finance",
       "listing": "2026-12-16",
@@ -7761,39 +7786,8 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-04T13:01"
+        "at": "2026-12-04T13:15"
       },
-      "gmp_sources": [],
-      "gmp_history": [],
-      "gmp": null,
-      "gmp_pct": null,
-      "status": "upcoming",
-      "unconfirmed": true
-    },
-    {
-      "id": "sobo-films-holdings",
-      "name": "Sobo Films Holdings",
-      "segment": "SME",
-      "price": 81,
-      "price_low": null,
-      "lot": 1600,
-      "size_cr": 27.8,
-      "open": "2026-12-09",
-      "close": "2026-12-11",
-      "boa": "2026-12-14",
-      "listing": "2026-12-16",
-      "anchor": null,
-      "rating": null,
-      "sub": null,
-      "updated_on": "2026-12-04T13:01+05:30",
-      "from_peers": true,
-      "exchange": "BSE SME",
-      "tracker_rating": 1,
-      "gmp_watch": {
-        "sources": 1,
-        "at": "2026-12-04T11:58"
-      },
-      "lot_basis": "tracker",
       "gmp_sources": [],
       "gmp_history": [],
       "gmp": null,
