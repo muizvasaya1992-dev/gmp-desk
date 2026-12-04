@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:01+05:30",
+  "generated_at": "2026-12-04T16:15+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -5546,40 +5546,40 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 225,
-          "at": "2026-12-04T15:25"
+          "gmp": 225.25,
+          "at": "2026-12-04T16:10"
         }
       ],
       "gmp_history": [
         {
           "date": "2026-11-30",
-          "gmp": 167
-        },
-        {
-          "date": "2026-12-01",
           "gmp": 166
         },
         {
+          "date": "2026-12-01",
+          "gmp": 172.5
+        },
+        {
           "date": "2026-12-02",
-          "gmp": 185
+          "gmp": 176.5
         },
         {
           "date": "2026-12-03",
-          "gmp": 190
+          "gmp": 196.5
         },
         {
           "date": "2026-12-04",
-          "gmp": 225
+          "gmp": 225.25
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker B",
       "gmp_low": 160,
       "gmp_high": 228.5,
       "exchange": "SME",
-      "gmp": 228.5,
-      "gmp_asof": "2026-12-04T15:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 34.78,
+      "gmp": 225.25,
+      "gmp_asof": "2026-12-04T16:10",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 34.28,
       "gmp_spread": {
         "min": 225,
         "max": 228.5,
@@ -5589,7 +5589,7 @@
       },
       "gmp_trend": {
         "dir": "rising",
-        "change": 40,
+        "change": 48.75,
         "days": 3,
         "since": "2026-12-02"
       },
@@ -5869,11 +5869,12 @@
       "price": 175,
       "segment": "SME",
       "sub": {
-        "retail": 0.04,
-        "total": 0.01
+        "retail": 0.08,
+        "qib": 0.24,
+        "total": 0.15
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-04T15:55",
+      "sub_asof": "2026-12-04T16:10",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Motilal Oswal Investment Advisors Limited, IIFL Capital Services Limited and Nuvama Wealth Management Limited"
@@ -5992,8 +5993,8 @@
       "gmp_sources": [
         {
           "source": "Tracker B",
-          "gmp": 2,
-          "at": "2026-12-04T14:00"
+          "gmp": 2.5,
+          "at": "2026-12-04T16:10"
         },
         {
           "source": "Tracker C",
@@ -6017,7 +6018,7 @@
         },
         {
           "date": "2026-12-04",
-          "gmp": 2
+          "gmp": 2.5
         }
       ],
       "history_source": "Tracker B",
@@ -6025,8 +6026,8 @@
       "gmp_high": 2.5,
       "exchange": "SME",
       "gmp": 2.5,
-      "gmp_asof": "2026-12-04T15:37",
-      "gmp_source_latest": "Tracker C",
+      "gmp_asof": "2026-12-04T16:10",
+      "gmp_source_latest": "Tracker B",
       "gmp_pct": 1.43,
       "gmp_spread": {
         "min": 2,
@@ -6037,7 +6038,7 @@
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": 0,
+        "change": 0.5,
         "days": 3,
         "since": "2026-12-02"
       },
@@ -6222,39 +6223,39 @@
         {
           "source": "Tracker B",
           "gmp": 18.5,
-          "at": "2026-12-04T13:10"
+          "at": "2026-12-04T16:10"
         }
       ],
       "gmp_history": [
         {
           "date": "2026-11-30",
-          "gmp": 78
+          "gmp": 47
         },
         {
           "date": "2026-12-01",
-          "gmp": 27
+          "gmp": 22
         },
         {
           "date": "2026-12-02",
-          "gmp": 20
+          "gmp": 17.5
         },
         {
           "date": "2026-12-03",
-          "gmp": 21
+          "gmp": 25
         },
         {
           "date": "2026-12-04",
-          "gmp": 15
+          "gmp": 18.5
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker B",
       "gmp_low": 15,
       "gmp_high": 103,
       "exchange": "SME",
-      "gmp": 16,
-      "gmp_asof": "2026-12-04T15:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 3.38,
+      "gmp": 18.5,
+      "gmp_asof": "2026-12-04T16:10",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 3.91,
       "gmp_spread": {
         "min": 15,
         "max": 18.5,
@@ -6263,8 +6264,8 @@
         "diff_pct_of_price": 0.74
       },
       "gmp_trend": {
-        "dir": "falling",
-        "change": -5,
+        "dir": "steady",
+        "change": 1.0,
         "days": 3,
         "since": "2026-12-02"
       },
@@ -6536,7 +6537,7 @@
       },
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-04T16:01"
+        "at": "2026-12-04T16:15"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -6783,7 +6784,7 @@
         "total": 3.33
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-04T15:55",
+      "sub_asof": "2026-12-04T16:10",
       "lot_basis": "tracker",
       "gmp_sources": [
         {
@@ -7514,7 +7515,7 @@
         "total": 107.54
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-04T15:59",
+      "sub_asof": "2026-12-04T16:14",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -7794,7 +7795,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-04T16:01"
+        "at": "2026-12-04T16:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
