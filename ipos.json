@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:01+05:30",
+  "generated_at": "2026-12-04T22:15+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-04T22:01+05:30",
+    "nse_ok_at": "2026-12-04T22:15+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -5339,8 +5339,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 0.3,
-          "at": "2026-12-04T13:45"
+          "gmp": 0.2,
+          "at": "2026-12-04T22:10"
         }
       ],
       "gmp_history": [
@@ -5374,27 +5374,27 @@
         },
         {
           "date": "2026-12-04",
-          "gmp": 0.3
+          "gmp": 0.2
         }
       ],
       "history_source": "Tracker B",
-      "gmp_low": 0.3,
+      "gmp_low": 0.2,
       "gmp_high": 3.25,
       "exchange": "SME",
-      "gmp": 0.5,
-      "gmp_asof": "2026-12-04T14:01",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 0.45,
+      "gmp": 0.2,
+      "gmp_asof": "2026-12-04T22:10",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 0.18,
       "gmp_spread": {
-        "min": 0.3,
+        "min": 0.2,
         "max": 0.5,
-        "diff": 0.2,
+        "diff": 0.3,
         "n": 3,
-        "diff_pct_of_price": 0.18
+        "diff_pct_of_price": 0.27
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -1.45,
+        "change": -1.55,
         "days": 3,
         "since": "2026-12-02"
       },
@@ -5839,35 +5839,35 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 29,
-          "at": "2026-12-04T19:55"
+          "gmp": 30,
+          "at": "2026-12-04T22:10"
         }
       ],
       "gmp_history": [
         {
           "date": "2026-12-01",
-          "gmp": 80
+          "gmp": 45.5
         },
         {
           "date": "2026-12-02",
-          "gmp": 30
+          "gmp": 40
         },
         {
           "date": "2026-12-03",
-          "gmp": 43
+          "gmp": 39.5
         },
         {
           "date": "2026-12-04",
-          "gmp": 28
+          "gmp": 30
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker B",
       "gmp_low": 26,
       "gmp_high": 98,
       "exchange": "SME",
       "gmp": 30,
-      "gmp_asof": "2026-12-04T21:02",
-      "gmp_source_latest": "Tracker C",
+      "gmp_asof": "2026-12-04T22:10",
+      "gmp_source_latest": "Tracker B",
       "gmp_pct": 4.67,
       "gmp_spread": {
         "min": 28,
@@ -5877,8 +5877,8 @@
         "diff_pct_of_price": 0.31
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": -2,
+        "dir": "falling",
+        "change": -10,
         "days": 3,
         "since": "2026-12-02"
       },
@@ -6076,7 +6076,7 @@
         {
           "source": "Tracker B",
           "gmp": 2.5,
-          "at": "2026-12-04T19:10"
+          "at": "2026-12-04T22:10"
         },
         {
           "source": "Tracker C",
@@ -6107,10 +6107,10 @@
       "gmp_low": 2,
       "gmp_high": 3,
       "exchange": "SME",
-      "gmp": 3,
-      "gmp_asof": "2026-12-04T20:31",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 1.71,
+      "gmp": 2.5,
+      "gmp_asof": "2026-12-04T22:10",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 1.43,
       "gmp_spread": {
         "min": 2.5,
         "max": 3,
@@ -6632,7 +6632,7 @@
       },
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-04T22:01"
+        "at": "2026-12-04T22:15"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -6729,7 +6729,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-04T22:01"
+        "at": "2026-12-04T22:15"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -7071,7 +7071,7 @@
         "total": 3.6
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-04T21:21",
+      "sub_asof": "2026-12-04T22:03",
       "lot_basis": "tracker",
       "gmp_sources": [
         {
