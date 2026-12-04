@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T10:31+05:30",
+  "generated_at": "2026-12-04T10:45+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -6679,7 +6679,7 @@
         "total": 0.02
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-04T10:27",
+      "sub_asof": "2026-12-04T10:42",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -7327,7 +7327,7 @@
       },
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-04T10:31"
+        "at": "2026-12-04T10:45"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -7574,7 +7574,7 @@
         "total": 2.93
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-04T10:26",
+      "sub_asof": "2026-12-04T10:43",
       "lot_basis": "tracker",
       "gmp_sources": [
         {
@@ -8484,56 +8484,56 @@
       "tracker_rating": 1,
       "uses": [
         {
-          "use": "Working Capital",
-          "cr": 40.29
+          "cr": 40.29,
+          "use": "Working Capital"
         },
         {
-          "use": "Working Capital",
-          "cr": 7.0
+          "cr": 7.0,
+          "use": "Working Capital"
         }
       ],
       "sector": "Electrical and Mechanical EPC Infrastructure",
       "fin": {
         "years": [
           {
-            "y": "FY24",
-            "income": 86.9,
-            "pat": 2.67,
-            "ebitda": 10.32,
-            "net_worth": 22.57,
-            "debt": 44.6,
             "assets": 86.59,
+            "debt": 44.6,
+            "ebitda": 10.32,
+            "income": 86.9,
+            "net_worth": 22.57,
+            "pat": 2.67,
+            "roce": 29.11,
             "roe": 11.85,
-            "roce": 29.11
+            "y": "FY24"
           },
           {
-            "y": "FY25",
-            "income": 92.37,
-            "pat": 8.07,
-            "ebitda": 16.43,
-            "net_worth": 30.64,
-            "debt": 48.5,
             "assets": 90.39,
+            "debt": 48.5,
+            "ebitda": 16.43,
+            "income": 92.37,
+            "net_worth": 30.64,
+            "pat": 8.07,
+            "roce": 44.52,
             "roe": 26.35,
-            "roce": 44.52
+            "y": "FY25"
           },
           {
-            "y": "FY26",
-            "income": 96.87,
-            "pat": 11.41,
-            "ebitda": 22,
-            "net_worth": 42.05,
-            "debt": 50.84,
             "assets": 132.33,
+            "debt": 50.84,
+            "ebitda": 22,
+            "income": 96.87,
+            "net_worth": 42.05,
+            "pat": 11.41,
+            "roce": 48.09,
             "roe": 27.13,
-            "roce": 48.09
+            "y": "FY26"
           }
         ],
         "ratios": {}
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-04T10:31"
+        "at": "2026-12-04T10:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
