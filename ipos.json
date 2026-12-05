@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T11:45+05:30",
+  "generated_at": "2026-12-05T12:01+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-05T11:45+05:30",
+    "nse_ok_at": "2026-12-05T12:01+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -5259,8 +5259,8 @@
       "gmp_sources": [
         {
           "source": "Tracker C",
-          "gmp": 0.2,
-          "at": "2026-12-05T09:02"
+          "gmp": 1.1,
+          "at": "2026-12-05T11:02"
         },
         {
           "source": "Tracker D",
@@ -5320,11 +5320,11 @@
       "gmp_source_latest": "Tracker B",
       "gmp_pct": 0.99,
       "gmp_spread": {
-        "min": 0.2,
+        "min": 0.5,
         "max": 1.1,
-        "diff": 0.9000000000000001,
+        "diff": 0.6000000000000001,
         "n": 3,
-        "diff_pct_of_price": 0.81
+        "diff_pct_of_price": 0.54
       },
       "gmp_trend": {
         "dir": "steady",
@@ -6586,7 +6586,7 @@
       },
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-05T11:45"
+        "at": "2026-12-05T12:01"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -7279,7 +7279,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-05T09:54"
+        "at": "2026-12-05T10:59"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -7754,7 +7754,7 @@
         {
           "source": "Tracker B",
           "gmp": 20,
-          "at": "2026-12-05T09:00"
+          "at": "2026-12-05T12:00"
         }
       ],
       "gmp_history": [
@@ -7807,8 +7807,8 @@
       "gmp_low": 15,
       "gmp_high": 24,
       "gmp": 20,
-      "gmp_asof": "2026-12-05T09:02",
-      "gmp_source_latest": "Tracker C",
+      "gmp_asof": "2026-12-05T12:00",
+      "gmp_source_latest": "Tracker B",
       "gmp_pct": 30.77,
       "gmp_spread": {
         "min": 20,
@@ -7867,7 +7867,7 @@
       "sector": "Agricultural Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-05T11:45"
+        "at": "2026-12-05T12:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -7897,7 +7897,7 @@
       "sub_asof": null,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-05T09:59"
+        "at": "2026-12-05T10:57"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -7934,7 +7934,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-05T10:02"
+        "at": "2026-12-05T10:56"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -7958,7 +7958,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-05T10:02"
+        "at": "2026-12-05T10:59"
       },
       "gmp_sources": [],
       "gmp_history": [],
