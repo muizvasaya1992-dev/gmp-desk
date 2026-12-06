@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T23:45+05:30",
+  "generated_at": "2026-12-07T00:01+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-06T23:45+05:30",
+    "nse_ok_at": "2026-12-07T00:01+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -3942,9 +3942,9 @@
       "id": "foodlink",
       "name": "Foodlink F&B Holdings (India)",
       "lot": 78,
-      "size_cr": null,
-      "boa": null,
-      "listing": null,
+      "size_cr": 360.76,
+      "boa": "2026-12-01",
+      "listing": "2026-12-03",
       "anchor": null,
       "rating": null,
       "symbol": "FOODLINK",
@@ -4127,37 +4127,53 @@
       "shares_offered": 10474048.0,
       "updated_on": "2026-11-30T19:01+05:30",
       "bse_ipo_no": "8097",
+      "tracker_rating": 1,
       "gmp_sources": [
+        {
+          "source": "Public trackers",
+          "gmp": 12,
+          "at": "2026-11-23T14:15"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": 1.5,
+          "at": "2026-12-03T09:37"
+        },
         {
           "source": "Tracker D",
           "gmp": 1.75,
           "at": "2026-11-30T15:11"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 1,
+          "at": "2026-12-02T13:01"
         }
       ],
       "gmp_history": [
-        {
-          "date": "2026-11-18",
-          "gmp": 15
-        },
-        {
-          "date": "2026-11-19",
-          "gmp": 12
-        },
         {
           "date": "2026-11-20",
           "gmp": 12
         },
         {
-          "date": "2026-11-23",
+          "date": "2026-11-21",
           "gmp": 12
         },
         {
+          "date": "2026-11-22",
+          "gmp": 12
+        },
+        {
+          "date": "2026-11-23",
+          "gmp": 15
+        },
+        {
           "date": "2026-11-24",
-          "gmp": 16
+          "gmp": 20
         },
         {
           "date": "2026-11-25",
-          "gmp": 27
+          "gmp": 18
         },
         {
           "date": "2026-11-26",
@@ -4168,39 +4184,48 @@
           "gmp": 7
         },
         {
-          "date": "2026-11-30",
-          "gmp": 1.75
-        }
-      ],
-      "history_source": "Tracker D",
-      "gmp_low": 1.75,
-      "gmp_high": 27,
-      "exchange": "SME",
-      "gmp": 1.75,
-      "gmp_asof": "2026-11-30T15:11",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 0.92,
-      "gmp_trend": {
-        "dir": "falling",
-        "change": -14.75,
-        "days": 3,
-        "since": "2026-11-26"
-      },
-      "status": "closed",
-      "news": [
+          "date": "2026-11-28",
+          "gmp": 3.5
+        },
         {
-          "date": "2026-12-01",
-          "source": "Economic Times",
-          "title": "Foodlink F&B Holdings IPO subscribed over 3 times; here's how to check allotment status online",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-subscribed-over-3-times-heres-how-to-check-allotment-status-online/articleshow/136311426.cms"
+          "date": "2026-11-29",
+          "gmp": 3.5
         },
         {
           "date": "2026-11-30",
-          "source": "Economic Times",
-          "title": "Foodlink F&B Holdings IPO Day 3: Issue booked 3 times on last day of bidding. Check allotment date and other key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/foodlink-fb-holdings-ipo-day-3-issue-booked-2-86-times-on-last-day-of-bidding-check-allotment-date-and-other-key-details/articleshow/136297175.cms"
+          "gmp": 1.75
+        },
+        {
+          "date": "2026-12-01",
+          "gmp": 1.25
+        },
+        {
+          "date": "2026-12-02",
+          "gmp": 1
         }
       ],
+      "history_source": "Tracker B",
+      "gmp_low": 1,
+      "gmp_high": 27,
+      "exchange": "SME",
+      "gmp": 1.5,
+      "gmp_asof": "2026-12-03T09:37",
+      "gmp_source_latest": "Tracker C",
+      "gmp_pct": 0.79,
+      "gmp_spread": {
+        "min": 1,
+        "max": 12,
+        "diff": 11,
+        "n": 4,
+        "diff_pct_of_price": 5.76
+      },
+      "gmp_trend": {
+        "dir": "steady",
+        "change": -0.75,
+        "days": 3,
+        "since": "2026-11-30"
+      },
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -5458,7 +5483,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 31747742.0,
-      "updated_on": "2026-12-06T00:01+05:30",
+      "updated_on": "2026-12-07T00:01+05:30",
       "bse_ipo_no": "8113",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_02082026155340_EncubeEthicalsLimitedDRHP.pdf",
       "sector": "Pharmaceutical Formulations",
@@ -5517,7 +5542,7 @@
         {
           "source": "Tracker D",
           "gmp": 225,
-          "at": "2026-12-06T21:15"
+          "at": "2026-12-07T00:01"
         },
         {
           "source": "Tracker B",
@@ -5528,41 +5553,45 @@
       "gmp_history": [
         {
           "date": "2026-11-30",
-          "gmp": 166
+          "gmp": 167
         },
         {
           "date": "2026-12-01",
-          "gmp": 172.5
+          "gmp": 166
         },
         {
           "date": "2026-12-02",
-          "gmp": 176.5
+          "gmp": 185
         },
         {
           "date": "2026-12-03",
-          "gmp": 196.5
+          "gmp": 190
         },
         {
           "date": "2026-12-04",
-          "gmp": 226
+          "gmp": 225
         },
         {
           "date": "2026-12-05",
-          "gmp": 226
+          "gmp": 225
         },
         {
           "date": "2026-12-06",
-          "gmp": 223.5
+          "gmp": 225
+        },
+        {
+          "date": "2026-12-07",
+          "gmp": 225
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 160,
       "gmp_high": 230,
       "exchange": "SME",
-      "gmp": 220,
-      "gmp_asof": "2026-12-06T22:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 33.49,
+      "gmp": 225,
+      "gmp_asof": "2026-12-07T00:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 34.25,
       "gmp_spread": {
         "min": 220,
         "max": 225,
@@ -5572,11 +5601,11 @@
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": -2.5,
+        "change": 0,
         "days": 3,
-        "since": "2026-12-04"
+        "since": "2026-12-05"
       },
-      "status": "open",
+      "status": "closing_today",
       "news": [
         {
           "date": "2026-12-04",
@@ -5692,7 +5721,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 4969258.0,
-      "updated_on": "2026-12-06T00:01+05:30",
+      "updated_on": "2026-12-07T00:01+05:30",
       "bse_ipo_no": "8115",
       "drhp_url": "https://www.bseindia.com/corporates/download/356318/IPO%20Prior/DRHP_20260630230617.zip",
       "sector": "Electrical Equipment",
@@ -5793,7 +5822,7 @@
         {
           "source": "Tracker D",
           "gmp": 27,
-          "at": "2026-12-06T21:15"
+          "at": "2026-12-07T00:01"
         },
         {
           "source": "Tracker B",
@@ -5804,37 +5833,41 @@
       "gmp_history": [
         {
           "date": "2026-12-01",
-          "gmp": 45.5
+          "gmp": 80
         },
         {
           "date": "2026-12-02",
-          "gmp": 40
-        },
-        {
-          "date": "2026-12-03",
-          "gmp": 39.5
-        },
-        {
-          "date": "2026-12-04",
           "gmp": 30
         },
         {
+          "date": "2026-12-03",
+          "gmp": 43
+        },
+        {
+          "date": "2026-12-04",
+          "gmp": 28
+        },
+        {
           "date": "2026-12-05",
-          "gmp": 32
+          "gmp": 27
         },
         {
           "date": "2026-12-06",
-          "gmp": 32
+          "gmp": 27
+        },
+        {
+          "date": "2026-12-07",
+          "gmp": 27
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 26,
       "gmp_high": 98,
       "exchange": "SME",
-      "gmp": 32,
-      "gmp_asof": "2026-12-06T21:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 4.98,
+      "gmp": 27,
+      "gmp_asof": "2026-12-07T00:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 4.21,
       "gmp_spread": {
         "min": 27,
         "max": 32,
@@ -5844,9 +5877,9 @@
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": 2,
+        "change": 0,
         "days": 3,
-        "since": "2026-12-04"
+        "since": "2026-12-05"
       },
       "status": "open",
       "news": [
@@ -5950,7 +5983,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 20826194.0,
-      "updated_on": "2026-12-06T00:01+05:30",
+      "updated_on": "2026-12-07T00:01+05:30",
       "bse_ipo_no": "8116",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_18122025070701_TravelstackTechLimitedDRHP.pdf",
       "sector": "Travel Technology",
@@ -6052,39 +6085,39 @@
         {
           "source": "Tracker D",
           "gmp": 2,
-          "at": "2026-12-06T21:15"
+          "at": "2026-12-07T00:01"
         }
       ],
       "gmp_history": [
-        {
-          "date": "2026-12-02",
-          "gmp": 2
-        },
         {
           "date": "2026-12-03",
           "gmp": 2
         },
         {
           "date": "2026-12-04",
-          "gmp": 2.5
+          "gmp": 3
         },
         {
           "date": "2026-12-05",
-          "gmp": 2.5
+          "gmp": 2
         },
         {
           "date": "2026-12-06",
-          "gmp": 2.5
+          "gmp": 2
+        },
+        {
+          "date": "2026-12-07",
+          "gmp": 2
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 2,
       "gmp_high": 3,
       "exchange": "SME",
-      "gmp": 2.5,
-      "gmp_asof": "2026-12-06T21:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 1.43,
+      "gmp": 2,
+      "gmp_asof": "2026-12-07T00:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 1.14,
       "gmp_spread": {
         "min": 2,
         "max": 2.5,
@@ -6094,9 +6127,9 @@
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": 0.0,
+        "change": 0,
         "days": 3,
-        "since": "2026-12-04"
+        "since": "2026-12-05"
       },
       "status": "open",
       "news": [
@@ -6182,7 +6215,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 13044572.0,
-      "updated_on": "2026-12-06T00:01+05:30",
+      "updated_on": "2026-12-07T00:01+05:30",
       "bse_ipo_no": "8118",
       "drhp_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/integris-medtech-limited_97425.html",
       "sector": "Medical Devices and Laboratory Solutions",
@@ -6283,7 +6316,7 @@
         {
           "source": "Tracker D",
           "gmp": 15,
-          "at": "2026-12-06T21:15"
+          "at": "2026-12-07T00:01"
         },
         {
           "source": "Tracker B",
@@ -6294,19 +6327,19 @@
       "gmp_history": [
         {
           "date": "2026-11-30",
-          "gmp": 47
+          "gmp": 78
         },
         {
           "date": "2026-12-01",
-          "gmp": 22
+          "gmp": 27
         },
         {
           "date": "2026-12-02",
-          "gmp": 17.5
+          "gmp": 20
         },
         {
           "date": "2026-12-03",
-          "gmp": 25
+          "gmp": 21
         },
         {
           "date": "2026-12-04",
@@ -6314,21 +6347,25 @@
         },
         {
           "date": "2026-12-05",
-          "gmp": 14
+          "gmp": 15
         },
         {
           "date": "2026-12-06",
-          "gmp": 14
+          "gmp": 15
+        },
+        {
+          "date": "2026-12-07",
+          "gmp": 15
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 13,
       "gmp_high": 103,
       "exchange": "SME",
-      "gmp": 14,
-      "gmp_asof": "2026-12-06T21:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 2.96,
+      "gmp": 15,
+      "gmp_asof": "2026-12-07T00:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 3.17,
       "gmp_spread": {
         "min": 14,
         "max": 15,
@@ -6338,9 +6375,9 @@
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": -1,
+        "change": 0,
         "days": 3,
-        "since": "2026-12-04"
+        "since": "2026-12-05"
       },
       "status": "open",
       "news": [
@@ -6398,6 +6435,11 @@
       "close": "2026-12-09",
       "price": 152,
       "segment": "SME",
+      "sub": {
+        "total": 0.0
+      },
+      "sub_basis": "NSE+BSE",
+      "sub_asof": null,
       "registrar": "KFin Technologies Limited",
       "lead_managers": [
         "Monarch Networth Capital Limited and Nirbhay Capital Services Private Limited"
@@ -6406,18 +6448,23 @@
       "retail_max": 200000,
       "cutoff_time": "5:00 PM",
       "price_low": 142,
-      "sub_history": null,
-      "series": "Equity",
-      "nse_status": "Forthcoming",
+      "sub_history": [
+        {
+          "at": "2026-12-07T00:01+05:30",
+          "total": 0.0
+        }
+      ],
+      "series": "EQ",
+      "nse_status": "Active",
       "shares_offered": 12950000.0,
-      "updated_on": "2026-12-06T00:01+05:30",
+      "updated_on": "2026-12-07T00:01+05:30",
       "bse_ipo_no": "8117",
       "gmp_sources": [],
       "gmp_history": [],
       "exchange": "SME",
       "gmp": null,
       "gmp_pct": null,
-      "status": "upcoming",
+      "status": "open",
       "unconfirmed": false
     },
     {
@@ -6435,6 +6482,11 @@
       "close": "2026-12-09",
       "price": 70,
       "segment": "SME",
+      "sub": {
+        "total": 0.0
+      },
+      "sub_basis": "NSE+BSE",
+      "sub_asof": null,
       "registrar": "Mufg Intime India Private Limited",
       "lead_managers": [
         "Gretex Corporate Services Limited"
@@ -6442,11 +6494,16 @@
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_SFABTECH.zip",
       "cutoff_time": "5:00 PM",
       "price_low": 66,
-      "sub_history": null,
+      "sub_history": [
+        {
+          "at": "2026-12-07T00:01+05:30",
+          "total": 0.0
+        }
+      ],
       "series": "SME",
-      "nse_status": "Forthcoming",
+      "nse_status": "Active",
       "shares_offered": 4134000.0,
-      "updated_on": "2026-12-06T00:01+05:30",
+      "updated_on": "2026-12-07T00:01+05:30",
       "tracker_rating": 1,
       "sector": "Engineering / Metal Fabrication",
       "fin": {
@@ -6497,7 +6554,7 @@
         {
           "source": "Tracker D",
           "gmp": 2,
-          "at": "2026-12-06T21:15"
+          "at": "2026-12-07T00:01"
         }
       ],
       "gmp_history": [
@@ -6520,6 +6577,10 @@
         {
           "date": "2026-12-06",
           "gmp": 2
+        },
+        {
+          "date": "2026-12-07",
+          "gmp": 2
         }
       ],
       "history_source": "Tracker D",
@@ -6527,8 +6588,8 @@
       "gmp_high": 3,
       "exchange": "SME",
       "gmp": 2,
-      "gmp_asof": "2026-12-06T21:37",
-      "gmp_source_latest": "Tracker C",
+      "gmp_asof": "2026-12-07T00:01",
+      "gmp_source_latest": "Tracker D",
       "gmp_pct": 2.86,
       "gmp_spread": {
         "min": 2,
@@ -6541,9 +6602,9 @@
         "dir": "steady",
         "change": 0,
         "days": 3,
-        "since": "2026-12-04"
+        "since": "2026-12-05"
       },
-      "status": "upcoming",
+      "status": "open",
       "unconfirmed": false
     },
     {
@@ -6585,7 +6646,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 1450800.0,
-      "updated_on": "2026-12-06T00:01+05:30",
+      "updated_on": "2026-12-07T00:01+05:30",
       "reservation_detail": {
         "bnii": {
           "pct": 47.31,
@@ -6660,7 +6721,7 @@
       },
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-06T23:45"
+        "at": "2026-12-07T00:01"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -6694,17 +6755,27 @@
       "close": "2026-12-09",
       "price": 81,
       "segment": "SME",
+      "sub": {
+        "total": 0.0
+      },
+      "sub_basis": "NSE+BSE",
+      "sub_asof": null,
       "registrar": "Integrated Registry Management Services Private Limited",
       "lead_managers": [
         "Finshore Management Services Limited"
       ],
       "cutoff_time": "5:00 PM",
       "price_low": 81,
-      "sub_history": null,
+      "sub_history": [
+        {
+          "at": "2026-12-07T00:01+05:30",
+          "total": 0.0
+        }
+      ],
       "series": "SME",
-      "nse_status": "Forthcoming",
+      "nse_status": "Active",
       "shares_offered": 6510400.0,
-      "updated_on": "2026-12-06T00:01+05:30",
+      "updated_on": "2026-12-07T00:01+05:30",
       "tracker_rating": 2,
       "uses": [
         {
@@ -6765,31 +6836,31 @@
         {
           "source": "Tracker D",
           "gmp": 4,
-          "at": "2026-12-06T21:15"
+          "at": "2026-12-07T00:01"
         }
       ],
       "gmp_history": [
-        {
-          "date": "2026-12-04",
-          "gmp": 4
-        },
         {
           "date": "2026-12-05",
           "gmp": 4
         },
         {
           "date": "2026-12-06",
-          "gmp": 8
+          "gmp": 4
+        },
+        {
+          "date": "2026-12-07",
+          "gmp": 4
         }
       ],
-      "history_source": "Tracker C",
+      "history_source": "Tracker D",
       "gmp_low": 4,
       "gmp_high": 8,
       "exchange": "SME",
-      "gmp": 8,
-      "gmp_asof": "2026-12-06T21:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 9.88,
+      "gmp": 4,
+      "gmp_asof": "2026-12-07T00:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 4.94,
       "gmp_spread": {
         "min": 4,
         "max": 8,
@@ -6798,12 +6869,12 @@
         "diff_pct_of_price": 4.94
       },
       "gmp_trend": {
-        "dir": "rising",
-        "change": 4,
+        "dir": "steady",
+        "change": 0,
         "days": 3,
-        "since": "2026-12-04"
+        "since": "2026-12-05"
       },
-      "status": "upcoming",
+      "status": "open",
       "unconfirmed": false
     },
     {
@@ -6833,7 +6904,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 6396000.0,
-      "updated_on": "2026-12-06T00:01+05:30",
+      "updated_on": "2026-12-07T00:01+05:30",
       "gmp_sources": [],
       "gmp_history": [],
       "exchange": "SME",
@@ -6869,7 +6940,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 46208526.0,
-      "updated_on": "2026-12-06T00:01+05:30",
+      "updated_on": "2026-12-07T00:01+05:30",
       "tracker_rating": 1,
       "uses": [
         {
@@ -6891,31 +6962,35 @@
         {
           "source": "Tracker D",
           "gmp": 10,
-          "at": "2026-12-06T21:15"
+          "at": "2026-12-07T00:01"
         }
       ],
       "gmp_history": [
         {
           "date": "2026-12-04",
-          "gmp": 10
+          "gmp": 15
         },
         {
           "date": "2026-12-05",
-          "gmp": 4
+          "gmp": 10
         },
         {
           "date": "2026-12-06",
-          "gmp": 4
+          "gmp": 10
+        },
+        {
+          "date": "2026-12-07",
+          "gmp": 10
         }
       ],
-      "history_source": "Tracker C",
+      "history_source": "Tracker D",
       "gmp_low": 4,
       "gmp_high": 20,
       "exchange": "SME",
-      "gmp": 4,
-      "gmp_asof": "2026-12-06T21:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 1.8,
+      "gmp": 10,
+      "gmp_asof": "2026-12-07T00:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 4.5,
       "gmp_spread": {
         "min": 4,
         "max": 10,
@@ -6924,10 +6999,10 @@
         "diff_pct_of_price": 2.7
       },
       "gmp_trend": {
-        "dir": "falling",
-        "change": -6,
+        "dir": "steady",
+        "change": 0,
         "days": 3,
-        "since": "2026-12-04"
+        "since": "2026-12-05"
       },
       "status": "upcoming",
       "news": [
@@ -7185,7 +7260,7 @@
         {
           "source": "Tracker D",
           "gmp": 3,
-          "at": "2026-12-06T21:15"
+          "at": "2026-12-07T00:01"
         },
         {
           "source": "Tracker B",
@@ -7217,14 +7292,18 @@
         {
           "date": "2026-12-06",
           "gmp": 3
+        },
+        {
+          "date": "2026-12-07",
+          "gmp": 3
         }
       ],
-      "history_source": "Tracker C",
+      "history_source": "Tracker D",
       "gmp_low": 3,
       "gmp_high": 3,
       "gmp": 3,
-      "gmp_asof": "2026-12-06T21:37",
-      "gmp_source_latest": "Tracker C",
+      "gmp_asof": "2026-12-07T00:01",
+      "gmp_source_latest": "Tracker D",
       "gmp_pct": 3.33,
       "gmp_spread": {
         "min": 3,
@@ -7237,9 +7316,9 @@
         "dir": "steady",
         "change": 0,
         "days": 3,
-        "since": "2026-12-04"
+        "since": "2026-12-05"
       },
-      "status": "open",
+      "status": "closing_today",
       "unconfirmed": false
     },
     {
@@ -7313,7 +7392,7 @@
         {
           "source": "Tracker D",
           "gmp": 3,
-          "at": "2026-12-06T21:15"
+          "at": "2026-12-07T00:01"
         }
       ],
       "gmp_history": [
@@ -7328,13 +7407,17 @@
         {
           "date": "2026-12-06",
           "gmp": 3
+        },
+        {
+          "date": "2026-12-07",
+          "gmp": 3
         }
       ],
       "history_source": "Tracker D",
       "gmp_low": 3,
       "gmp_high": 3,
       "gmp": 3,
-      "gmp_asof": "2026-12-06T21:15",
+      "gmp_asof": "2026-12-07T00:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 4.55,
       "gmp_spread": {
@@ -7348,9 +7431,9 @@
         "dir": "steady",
         "change": 0,
         "days": 3,
-        "since": "2026-12-04"
+        "since": "2026-12-05"
       },
-      "status": "upcoming",
+      "status": "open",
       "unconfirmed": false
     },
     {
@@ -7443,118 +7526,6 @@
       "unconfirmed": false
     },
     {
-      "boa": "2026-12-01",
-      "close": "2026-11-30",
-      "from_peers": true,
-      "id": "foodlink-f-b-holdings",
-      "listing": "2026-12-03",
-      "lot": 78,
-      "name": "Foodlink F&B Holdings",
-      "open": "2026-11-26",
-      "price": 191,
-      "segment": "MAIN",
-      "size_cr": 360.76,
-      "tracker_rating": 1,
-      "sub": {
-        "total": 3.1
-      },
-      "sub_basis": "Tracker C",
-      "sub_asof": null,
-      "gmp_sources": [
-        {
-          "source": "Tracker C",
-          "gmp": 1.5,
-          "at": "2026-12-03T09:37"
-        },
-        {
-          "source": "Tracker D",
-          "gmp": 12,
-          "at": "2026-11-23T11:36"
-        },
-        {
-          "source": "Tracker B",
-          "gmp": 1,
-          "at": "2026-12-02T13:01"
-        }
-      ],
-      "gmp_history": [
-        {
-          "date": "2026-11-20",
-          "gmp": 12
-        },
-        {
-          "date": "2026-11-21",
-          "gmp": 12
-        },
-        {
-          "date": "2026-11-22",
-          "gmp": 12
-        },
-        {
-          "date": "2026-11-23",
-          "gmp": 15
-        },
-        {
-          "date": "2026-11-24",
-          "gmp": 20
-        },
-        {
-          "date": "2026-11-25",
-          "gmp": 18
-        },
-        {
-          "date": "2026-11-26",
-          "gmp": 16.5
-        },
-        {
-          "date": "2026-11-27",
-          "gmp": 7
-        },
-        {
-          "date": "2026-11-28",
-          "gmp": 3.5
-        },
-        {
-          "date": "2026-11-29",
-          "gmp": 3.5
-        },
-        {
-          "date": "2026-11-30",
-          "gmp": 1.75
-        },
-        {
-          "date": "2026-12-01",
-          "gmp": 1.25
-        },
-        {
-          "date": "2026-12-02",
-          "gmp": 1
-        }
-      ],
-      "history_source": "Tracker B",
-      "gmp_low": 1,
-      "gmp_high": 27,
-      "gmp": 1.5,
-      "gmp_asof": "2026-12-03T09:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 0.79,
-      "gmp_spread": {
-        "min": 1,
-        "max": 12,
-        "diff": 11,
-        "n": 3,
-        "diff_pct_of_price": 5.76
-      },
-      "gmp_trend": {
-        "dir": "steady",
-        "change": -0.75,
-        "days": 3,
-        "since": "2026-11-30"
-      },
-      "status": "listed",
-      "unconfirmed": false
-    },
-    {
       "boa": "2026-12-10",
       "close": "2026-12-09",
       "from_peers": true,
@@ -7625,7 +7596,7 @@
         {
           "source": "Tracker D",
           "gmp": 16,
-          "at": "2026-12-06T21:15"
+          "at": "2026-12-07T00:01"
         }
       ],
       "gmp_history": [
@@ -7644,15 +7615,19 @@
         {
           "date": "2026-12-06",
           "gmp": 16
+        },
+        {
+          "date": "2026-12-07",
+          "gmp": 16
         }
       ],
       "history_source": "Tracker D",
       "gmp_low": 12,
       "gmp_high": 21,
-      "gmp": 17,
-      "gmp_asof": "2026-12-06T21:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 11.18,
+      "gmp": 16,
+      "gmp_asof": "2026-12-07T00:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 10.53,
       "gmp_spread": {
         "min": 16,
         "max": 17,
@@ -7661,12 +7636,12 @@
         "diff_pct_of_price": 0.66
       },
       "gmp_trend": {
-        "dir": "falling",
-        "change": -5,
+        "dir": "steady",
+        "change": 0,
         "days": 3,
-        "since": "2026-12-04"
+        "since": "2026-12-05"
       },
-      "status": "upcoming",
+      "status": "open",
       "news": [
         {
           "date": "2026-12-02",
@@ -7967,7 +7942,7 @@
       "sector": "Agricultural Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-06T23:45"
+        "at": "2026-12-07T00:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
