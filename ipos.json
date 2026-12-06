@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:15+05:30",
+  "generated_at": "2026-12-06T10:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-06T10:15+05:30",
+    "nse_ok_at": "2026-12-06T10:31+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -3817,9 +3817,9 @@
     {
       "id": "shreesidhi",
       "name": "Shree Siddhivinayak Greentech Industries",
-      "lot": 1000,
-      "size_cr": 93.66,
-      "boa": "2026-11-30",
+      "lot": null,
+      "size_cr": null,
+      "boa": null,
       "listing": "2026-12-02",
       "anchor": null,
       "rating": null,
@@ -3830,10 +3830,14 @@
       "price": 142,
       "segment": "SME",
       "sub": {
-        "total": 1.69
+        "qib": 0.0,
+        "nii": 0.0,
+        "bnii": 0.0,
+        "snii": 0.0,
+        "total": 0.0
       },
-      "sub_basis": "Tracker C",
-      "sub_asof": null,
+      "sub_basis": "NSE+BSE",
+      "sub_asof": "2026-11-27T17:51",
       "registrar": "Mas Services Limited",
       "lead_managers": [
         "Erudore Capital Private Limited"
@@ -3859,8 +3863,6 @@
       "nse_status": "Closed",
       "shares_offered": 6596000.0,
       "updated_on": "2026-11-27T23:31+05:30",
-      "tracker_rating": 1,
-      "lot_basis": "tracker",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -6658,7 +6660,7 @@
       },
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-06T10:15"
+        "at": "2026-12-06T10:31"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -7367,7 +7369,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-06T08:56"
+        "at": "2026-12-06T09:54"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -7971,7 +7973,7 @@
       "sector": "Agricultural Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-06T10:15"
+        "at": "2026-12-06T10:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -8001,7 +8003,7 @@
       "sub_asof": null,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-06T08:59"
+        "at": "2026-12-06T09:53"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -8038,7 +8040,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-06T09:01"
+        "at": "2026-12-06T09:54"
       },
       "gmp_sources": [],
       "gmp_history": [],
