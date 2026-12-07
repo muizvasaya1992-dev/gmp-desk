@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T05:15+05:30",
+  "generated_at": "2026-12-07T05:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-07T05:15+05:30",
+    "nse_ok_at": "2026-12-07T05:31+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -6424,9 +6424,9 @@
       "id": "gujvictory",
       "name": "Gujarat Victory Forgings",
       "lot": 98,
-      "size_cr": null,
-      "boa": null,
-      "listing": null,
+      "size_cr": 281.2,
+      "boa": "2026-12-10",
+      "listing": "2026-12-14",
       "anchor": null,
       "rating": null,
       "symbol": "GUJVICTORY",
@@ -6459,11 +6459,55 @@
       "shares_offered": 12950000.0,
       "updated_on": "2026-12-07T00:01+05:30",
       "bse_ipo_no": "8117",
-      "gmp_sources": [],
-      "gmp_history": [],
+      "reservation": {
+        "qib": 50.0,
+        "nii": 15.0,
+        "retail": 35.0
+      },
+      "sector": "Non-Ferrous Metals / Copper Products",
+      "issue_split": {
+        "fresh_cr": 98.8,
+        "ofs_cr": 182.4
+      },
+      "gmp_sources": [
+        {
+          "source": "Tracker B",
+          "gmp": 17,
+          "at": "2026-12-06T23:55"
+        }
+      ],
+      "gmp_history": [
+        {
+          "date": "2026-12-03",
+          "gmp": 19
+        },
+        {
+          "date": "2026-12-04",
+          "gmp": 16
+        },
+        {
+          "date": "2026-12-05",
+          "gmp": 17
+        },
+        {
+          "date": "2026-12-06",
+          "gmp": 17
+        }
+      ],
+      "history_source": "Tracker B",
+      "gmp_low": 16,
+      "gmp_high": 19,
       "exchange": "SME",
-      "gmp": null,
-      "gmp_pct": null,
+      "gmp": 17,
+      "gmp_asof": "2026-12-06T23:55",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 11.18,
+      "gmp_trend": {
+        "dir": "steady",
+        "change": 1,
+        "days": 3,
+        "since": "2026-12-04"
+      },
       "status": "open",
       "unconfirmed": false
     },
@@ -6721,7 +6765,7 @@
       },
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-07T05:15"
+        "at": "2026-12-07T05:31"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -7942,7 +7986,7 @@
       "sector": "Agricultural Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-07T05:15"
+        "at": "2026-12-07T05:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
