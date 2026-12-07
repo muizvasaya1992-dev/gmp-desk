@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:00+05:30",
+  "generated_at": "2026-12-07T09:08+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-07T09:00+05:30",
+    "nse_ok_at": "2026-12-07T09:08+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -5552,52 +5552,52 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 222.5,
-          "at": "2026-12-07T06:10"
+          "gmp": 220,
+          "at": "2026-12-07T09:05"
         }
       ],
       "gmp_history": [
         {
           "date": "2026-11-30",
-          "gmp": 167
-        },
-        {
-          "date": "2026-12-01",
           "gmp": 166
         },
         {
+          "date": "2026-12-01",
+          "gmp": 172.5
+        },
+        {
           "date": "2026-12-02",
-          "gmp": 185
+          "gmp": 176.5
         },
         {
           "date": "2026-12-03",
-          "gmp": 190
+          "gmp": 196.5
         },
         {
           "date": "2026-12-04",
-          "gmp": 225
+          "gmp": 226
         },
         {
           "date": "2026-12-05",
-          "gmp": 225
+          "gmp": 226
         },
         {
           "date": "2026-12-06",
-          "gmp": 225
+          "gmp": 223.5
         },
         {
           "date": "2026-12-07",
-          "gmp": 225
+          "gmp": 220
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker B",
       "gmp_low": 160,
       "gmp_high": 230,
       "exchange": "SME",
-      "gmp": 225,
-      "gmp_asof": "2026-12-07T06:15",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 34.25,
+      "gmp": 220,
+      "gmp_asof": "2026-12-07T09:05",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 33.49,
       "gmp_spread": {
         "min": 220,
         "max": 225,
@@ -5607,7 +5607,7 @@
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": 0,
+        "change": -6,
         "days": 3,
         "since": "2026-12-05"
       },
@@ -6700,12 +6700,12 @@
       "price": 114,
       "segment": "SME",
       "sub": {
-        "nii": 0.12,
         "retail": 0.39,
+        "nii": 0.12,
         "total": 0.25
       },
-      "sub_basis": "Tracker D",
-      "sub_asof": "2026-12-04T16:53",
+      "sub_basis": "Tracker B",
+      "sub_asof": "2026-12-07T09:07",
       "registrar": "Mas Services Limited",
       "lead_managers": [
         "Credora Partners Private Limited"
@@ -6802,7 +6802,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-07T09:00"
+        "at": "2026-12-07T09:08"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -7334,7 +7334,7 @@
         "total": 3.6
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-07T08:28",
+      "sub_asof": "2026-12-07T09:07",
       "lot_basis": "tracker",
       "gmp_sources": [
         {
@@ -7917,8 +7917,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 19,
-          "at": "2026-12-07T06:10"
+          "gmp": 18,
+          "at": "2026-12-07T09:06"
         }
       ],
       "gmp_history": [
@@ -7972,16 +7972,16 @@
         },
         {
           "date": "2026-12-07",
-          "gmp": 19
+          "gmp": 18
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 15,
       "gmp_high": 24,
-      "gmp": 19,
-      "gmp_asof": "2026-12-07T06:10",
+      "gmp": 18,
+      "gmp_asof": "2026-12-07T09:06",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 29.23,
+      "gmp_pct": 27.69,
       "gmp_spread": {
         "min": 18,
         "max": 20,
@@ -7990,8 +7990,8 @@
         "diff_pct_of_price": 3.08
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": 0,
+        "dir": "falling",
+        "change": -1,
         "days": 3,
         "since": "2026-12-05"
       },
@@ -8039,7 +8039,7 @@
       "sector": "Agricultural Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-07T09:00"
+        "at": "2026-12-07T09:08"
       },
       "gmp_sources": [],
       "gmp_history": [],
