@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:15+05:30",
+  "generated_at": "2026-12-07T20:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-07T20:15+05:30",
+    "nse_ok_at": "2026-12-07T20:31+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -4392,8 +4392,8 @@
       "gmp_sources": [
         {
           "source": "Tracker C",
-          "gmp": 9,
-          "at": "2026-12-07T17:02"
+          "gmp": 13,
+          "at": "2026-12-07T20:02"
         },
         {
           "source": "Tracker D",
@@ -4449,17 +4449,17 @@
         },
         {
           "date": "2026-12-07",
-          "gmp": 9
+          "gmp": 13
         }
       ],
       "history_source": "Tracker C",
       "gmp_low": 7,
       "gmp_high": 26,
       "exchange": "SME",
-      "gmp": 9,
-      "gmp_asof": "2026-12-07T19:56",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 5.0,
+      "gmp": 13,
+      "gmp_asof": "2026-12-07T20:02",
+      "gmp_source_latest": "Tracker C",
+      "gmp_pct": 7.22,
       "gmp_spread": {
         "min": 9,
         "max": 26,
@@ -4468,8 +4468,8 @@
         "diff_pct_of_price": 9.44
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": 1,
+        "dir": "rising",
+        "change": 5,
         "days": 3,
         "since": "2026-12-05"
       },
@@ -7826,13 +7826,13 @@
       "price": 70,
       "segment": "SME",
       "sub": {
-        "retail": 0.11,
-        "nii": 5.14,
+        "retail": 0.1,
+        "nii": 4.29,
         "qib": 3.52,
-        "total": 2.16
+        "total": 1.97
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-07T19:49",
+      "sub_asof": "2026-12-07T20:20",
       "registrar": "Mufg Intime India Private Limited",
       "lead_managers": [
         "Gretex Corporate Services Limited"
@@ -8031,7 +8031,7 @@
         "total": 0.39
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-07T20:14",
+      "sub_asof": "2026-12-07T20:29",
       "registrar": "Mas Services Limited",
       "lead_managers": [
         "Credora Partners Private Limited"
@@ -8128,7 +8128,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-07T20:15"
+        "at": "2026-12-07T20:31"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -8168,7 +8168,7 @@
         "total": 0.05
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-07T19:14",
+      "sub_asof": "2026-12-07T20:19",
       "registrar": "Integrated Registry Management Services Private Limited",
       "lead_managers": [
         "Finshore Management Services Limited"
@@ -8404,7 +8404,7 @@
         {
           "source": "Tracker C",
           "gmp": 5,
-          "at": "2026-12-07T17:02"
+          "at": "2026-12-07T20:02"
         },
         {
           "source": "Tracker D",
@@ -8415,28 +8415,28 @@
       "gmp_history": [
         {
           "date": "2026-12-04",
-          "gmp": 15
+          "gmp": 10
         },
         {
           "date": "2026-12-05",
-          "gmp": 10
+          "gmp": 4
         },
         {
           "date": "2026-12-06",
-          "gmp": 10
+          "gmp": 4
         },
         {
           "date": "2026-12-07",
           "gmp": 5
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker C",
       "gmp_low": 4,
       "gmp_high": 20,
       "exchange": "SME",
       "gmp": 5,
-      "gmp_asof": "2026-12-07T18:15",
-      "gmp_source_latest": "Tracker D",
+      "gmp_asof": "2026-12-07T20:02",
+      "gmp_source_latest": "Tracker C",
       "gmp_pct": 2.25,
       "gmp_spread": {
         "min": 5,
@@ -8446,8 +8446,8 @@
         "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
-        "dir": "falling",
-        "change": -5,
+        "dir": "steady",
+        "change": 1,
         "days": 3,
         "since": "2026-12-05"
       },
@@ -8504,7 +8504,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-07T19:28"
+        "at": "2026-12-07T20:00"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -8548,7 +8548,7 @@
         {
           "source": "Tracker C",
           "gmp": 5,
-          "at": "2026-12-07T17:02"
+          "at": "2026-12-07T20:02"
         }
       ],
       "gmp_history": [
@@ -8570,7 +8570,7 @@
       "gmp_high": 7,
       "exchange": "SME",
       "gmp": 5,
-      "gmp_asof": "2026-12-07T17:02",
+      "gmp_asof": "2026-12-07T20:02",
       "gmp_source_latest": "Tracker C",
       "gmp_pct": 1.42,
       "gmp_trend": {
@@ -9649,7 +9649,7 @@
       "sector": "Agricultural Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-07T20:15"
+        "at": "2026-12-07T20:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -9761,7 +9761,7 @@
       "sub_asof": null,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-07T19:34"
+        "at": "2026-12-07T20:02"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -9798,7 +9798,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-07T19:31"
+        "at": "2026-12-07T20:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
