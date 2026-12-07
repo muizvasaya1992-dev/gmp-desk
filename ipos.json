@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T09:31+05:30",
+  "generated_at": "2026-12-07T09:45+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-07T09:31+05:30",
+    "nse_ok_at": "2026-12-07T09:45+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -6725,7 +6725,7 @@
         "total": 0.25
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-07T09:25",
+      "sub_asof": "2026-12-07T09:40",
       "registrar": "Mas Services Limited",
       "lead_managers": [
         "Credora Partners Private Limited"
@@ -6822,7 +6822,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-07T09:31"
+        "at": "2026-12-07T09:45"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -6847,7 +6847,7 @@
       "lot": 1600,
       "size_cr": 52.73,
       "boa": "2026-12-10",
-      "listing": "2026-12-14",
+      "listing": "2026-12-12",
       "anchor": null,
       "rating": null,
       "symbol": "YOGIRAJ",
@@ -6877,6 +6877,15 @@
       "nse_status": "Active",
       "shares_offered": 6510400.0,
       "updated_on": "2026-12-07T00:01+05:30",
+      "reservation": {
+        "nii": 50.0,
+        "retail": 50.0
+      },
+      "sector": "Electrical EPC and Infrastructure",
+      "issue_split": {
+        "fresh_cr": 52.73,
+        "ofs_cr": 0.0
+      },
       "tracker_rating": 2,
       "uses": [
         {
@@ -6888,7 +6897,6 @@
           "use": "Working Capital"
         }
       ],
-      "sector": "Electrical and Mechanical EPC Infrastructure",
       "fin": {
         "years": [
           {
@@ -6938,6 +6946,11 @@
           "source": "Tracker D",
           "gmp": 4,
           "at": "2026-12-07T09:15"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 8,
+          "at": "2026-12-07T09:40"
         }
       ],
       "gmp_history": [
@@ -6962,15 +6975,15 @@
       "gmp_low": 4,
       "gmp_high": 8,
       "exchange": "SME",
-      "gmp": 4,
-      "gmp_asof": "2026-12-07T09:15",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 4.94,
+      "gmp": 8,
+      "gmp_asof": "2026-12-07T09:40",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 9.88,
       "gmp_spread": {
         "min": 4,
         "max": 8,
         "diff": 4,
-        "n": 2,
+        "n": 3,
         "diff_pct_of_price": 4.94
       },
       "gmp_trend": {
@@ -7354,7 +7367,7 @@
         "total": 3.6
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-07T09:25",
+      "sub_asof": "2026-12-07T09:41",
       "lot_basis": "tracker",
       "gmp_sources": [
         {
@@ -8079,7 +8092,7 @@
       "sector": "Agricultural Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-07T09:31"
+        "at": "2026-12-07T09:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
