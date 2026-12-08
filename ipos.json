@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T09:31+05:30",
+  "generated_at": "2026-12-08T09:45+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-08T09:31+05:30",
+    "nse_ok_at": "2026-12-08T09:45+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -6340,8 +6340,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 25,
-          "at": "2026-12-08T09:15"
+          "gmp": 15,
+          "at": "2026-12-08T09:45"
         },
         {
           "source": "Tracker B",
@@ -6380,27 +6380,27 @@
         },
         {
           "date": "2026-12-08",
-          "gmp": 25
+          "gmp": 15
         }
       ],
       "history_source": "Tracker D",
       "gmp_low": 14,
       "gmp_high": 98,
       "exchange": "SME",
-      "gmp": 25,
-      "gmp_asof": "2026-12-08T09:15",
+      "gmp": 15,
+      "gmp_asof": "2026-12-08T09:45",
       "gmp_source_latest": "Tracker D",
-      "gmp_pct": 3.89,
+      "gmp_pct": 2.34,
       "gmp_spread": {
         "min": 14,
-        "max": 25,
-        "diff": 11,
+        "max": 15,
+        "diff": 1,
         "n": 3,
-        "diff_pct_of_price": 1.71
+        "diff_pct_of_price": 0.16
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": -2,
+        "dir": "falling",
+        "change": -12,
         "days": 3,
         "since": "2026-12-06"
       },
@@ -7776,7 +7776,7 @@
         "total": 2.09
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-08T09:31",
+      "sub_asof": "2026-12-08T09:41",
       "registrar": "Mufg Intime India Private Limited",
       "lead_managers": [
         "Gretex Corporate Services Limited"
@@ -7979,7 +7979,7 @@
         "total": 0.39
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-08T09:31",
+      "sub_asof": "2026-12-08T09:41",
       "registrar": "Mas Services Limited",
       "lead_managers": [
         "Credora Partners Private Limited"
@@ -8076,7 +8076,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-08T09:31"
+        "at": "2026-12-08T09:45"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -8116,7 +8116,7 @@
         "total": 0.05
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-08T09:26",
+      "sub_asof": "2026-12-08T09:41",
       "registrar": "Integrated Registry Management Services Private Limited",
       "lead_managers": [
         "Finshore Management Services Limited"
@@ -8327,12 +8327,12 @@
       },
       "uses": [
         {
-          "use": "Facility",
-          "cr": 75.0
+          "cr": 75.0,
+          "use": "Facility"
         },
         {
-          "use": "Working Capital",
-          "cr": 30.0
+          "cr": 30.0,
+          "use": "Working Capital"
         }
       ],
       "gmp_sources": [
@@ -8344,7 +8344,7 @@
         {
           "source": "Tracker D",
           "gmp": 28,
-          "at": "2026-12-08T09:31"
+          "at": "2026-12-08T09:45"
         }
       ],
       "gmp_history": [
@@ -8374,7 +8374,7 @@
       "gmp_high": 30,
       "exchange": "SME",
       "gmp": 28,
-      "gmp_asof": "2026-12-08T09:31",
+      "gmp_asof": "2026-12-08T09:45",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 11.67,
       "gmp_spread": {
@@ -9131,7 +9131,7 @@
         "total": 1.65
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-08T09:31",
+      "sub_asof": "2026-12-08T09:41",
       "lot_basis": "tracker",
       "gmp_sources": [
         {
@@ -9193,6 +9193,56 @@
         }
       ],
       "unconfirmed": false
+    },
+    {
+      "boa": "2026-12-16",
+      "close": "2026-12-15",
+      "from_peers": true,
+      "id": "atomberg-technologies",
+      "listing": "2026-12-18",
+      "lot": 118,
+      "name": "Atomberg Technologies",
+      "open": "2026-12-11",
+      "price": 127,
+      "segment": "MAIN",
+      "size_cr": 1329.57,
+      "tracker_rating": 1,
+      "gmp_watch": {
+        "sources": 1,
+        "at": "2026-12-08T08:30"
+      },
+      "gmp_sources": [],
+      "gmp_history": [],
+      "gmp": null,
+      "gmp_pct": null,
+      "status": "upcoming",
+      "news": [
+        {
+          "date": "2026-12-08",
+          "source": "Economic Times",
+          "title": "Temasek-backed Atomberg announces IPO price band for Rs 1,329-crore offer. Check dates, other key details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/temasek-backed-atomberg-announces-ipo-price-band-for-rs-1329-crore-offer-check-dates-other-key-details/articleshow/136546223.cms"
+        },
+        {
+          "date": "2026-12-08",
+          "source": "cnbctv18.com",
+          "title": "Atomberg IPO: Price band set at ₹120-127; issue to open on December 11",
+          "url": "https://www.cnbctv18.com/market/atomberg-ipo-price-band-set-subscription-opens-december-11-issue-lot-size-20050179.htm"
+        },
+        {
+          "date": "2026-12-07",
+          "source": "Economic Times",
+          "title": "Indian appliance maker Atomberg to launch IPO on December 11, cuts issue size",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/indian-appliance-maker-atomberg-to-launch-ipo-on-december-11-cuts-issue-size/articleshow/136513124.cms"
+        },
+        {
+          "date": "2026-12-07",
+          "source": "BusinessLine",
+          "title": "Atomberg to launch ₹425-crore IPO on December 11",
+          "url": "https://www.thehindubusinessline.com/markets/atomberg-to-launch-425-crore-ipo-on-december-11/article71785685.ece"
+        }
+      ],
+      "unconfirmed": true
     },
     {
       "boa": "2026-12-10",
@@ -9686,7 +9736,7 @@
       ],
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-08T09:31"
+        "at": "2026-12-08T09:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -9846,7 +9896,7 @@
       "sector": "Media & Entertainment",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-08T09:31"
+        "at": "2026-12-08T09:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -9913,62 +9963,6 @@
           "source": "Economic Times",
           "title": "Fibe parent Social Worth Technologies sets IPO price band at Rs 170-179. Check key dates and details",
           "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/fibe-parent-social-worth-technologies-sets-ipo-price-band-at-rs-170-179-check-key-dates-and-details/articleshow/136514439.cms"
-        }
-      ],
-      "unconfirmed": true
-    },
-    {
-      "id": "atomberg-technologies",
-      "name": "Atomberg Technologies",
-      "segment": "MAIN",
-      "price": 127,
-      "price_low": null,
-      "lot": 118,
-      "size_cr": 1329.57,
-      "open": "2026-12-11",
-      "close": "2026-12-15",
-      "boa": "2026-12-16",
-      "listing": "2026-12-18",
-      "anchor": null,
-      "rating": null,
-      "sub": null,
-      "updated_on": "2026-12-08T09:31+05:30",
-      "from_peers": true,
-      "tracker_rating": 1,
-      "gmp_watch": {
-        "sources": 1,
-        "at": "2026-12-08T08:30"
-      },
-      "lot_basis": "tracker",
-      "gmp_sources": [],
-      "gmp_history": [],
-      "gmp": null,
-      "gmp_pct": null,
-      "status": "upcoming",
-      "news": [
-        {
-          "date": "2026-12-08",
-          "source": "Economic Times",
-          "title": "Temasek-backed Atomberg announces IPO price band for Rs 1,329-crore offer. Check dates, other key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/temasek-backed-atomberg-announces-ipo-price-band-for-rs-1329-crore-offer-check-dates-other-key-details/articleshow/136546223.cms"
-        },
-        {
-          "date": "2026-12-08",
-          "source": "cnbctv18.com",
-          "title": "Atomberg IPO: Price band set at ₹120-127; issue to open on December 11",
-          "url": "https://www.cnbctv18.com/market/atomberg-ipo-price-band-set-subscription-opens-december-11-issue-lot-size-20050179.htm"
-        },
-        {
-          "date": "2026-12-07",
-          "source": "Economic Times",
-          "title": "Indian appliance maker Atomberg to launch IPO on December 11, cuts issue size",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/indian-appliance-maker-atomberg-to-launch-ipo-on-december-11-cuts-issue-size/articleshow/136513124.cms"
-        },
-        {
-          "date": "2026-12-07",
-          "source": "BusinessLine",
-          "title": "Atomberg to launch ₹425-crore IPO on December 11",
-          "url": "https://www.thehindubusinessline.com/markets/atomberg-to-launch-425-crore-ipo-on-december-11/article71785685.ece"
         }
       ],
       "unconfirmed": true
