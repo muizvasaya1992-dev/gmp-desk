@@ -1,7 +1,82 @@
 {
  "b": {
-  "fetched_at": "2026-12-08T05:16+05:30",
+  "fetched_at": "2026-12-08T05:31+05:30",
   "records": [
+   {
+    "src": "Tracker B",
+    "slug": "integris-medtech",
+    "name": "Integris Medtech",
+    "segment": "MAIN",
+    "exchange": null,
+    "open": "2026-12-04",
+    "close": "2026-12-08",
+    "boa": "2026-12-09",
+    "listing": "2026-12-11",
+    "price": 473.0,
+    "price_low": 450.0,
+    "size_cr": 1112.6,
+    "gmp": 9.5,
+    "gmp_at": "2026-12-07T23:56",
+    "sub_total": 0.22,
+    "sub_retail": 0.76,
+    "sub_at": "2026-12-08T04:39",
+    "sub_cats": {
+     "retail": 0.76,
+     "nii": 0.29,
+     "bnii": 0.25,
+     "snii": 0.36,
+     "qib": 0.01,
+     "total": 0.22
+    },
+    "gmp_days": [
+     [
+      "2026-11-30",
+      47.0
+     ],
+     [
+      "2026-12-01",
+      22.0
+     ],
+     [
+      "2026-12-02",
+      17.5
+     ],
+     [
+      "2026-12-03",
+      25.0
+     ],
+     [
+      "2026-12-04",
+      15.0
+     ],
+     [
+      "2026-12-05",
+      14.0
+     ],
+     [
+      "2026-12-06",
+      14.0
+     ],
+     [
+      "2026-12-07",
+      9.5
+     ]
+    ],
+    "rhp_url": "https://media.ipoji.com/rhp/integris-medtech-limited-rhp.pdf",
+    "drhp_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/integris-medtech-limited_97425.html",
+    "lot_raw": 31.0,
+    "sector": "Medical Devices and Laboratory Solutions",
+    "quota": {
+     "qib": 75.0,
+     "nii": 15.0,
+     "retail": 10.0
+    },
+    "fresh_cr": 600.0,
+    "ofs_cr": 512.6,
+    "registrar": "KFin Technologies Ltd",
+    "lead_manager": "\"ICICI Securities Ltd; Axis Capital Ltd; Citigroup Global Markets India Pvt Ltd; IIFL Capital Services Ltd\"",
+    "live": true
+   },
    {
     "src": "Tracker B",
     "slug": "travelstack-tech",
@@ -90,7 +165,7 @@
     "gmp_at": "2026-12-07T23:56",
     "sub_total": 0.52,
     "sub_retail": 1.82,
-    "sub_at": "2026-12-08T05:07",
+    "sub_at": "2026-12-08T05:24",
     "sub_cats": {
      "retail": 1.82,
      "nii": 0.66,
@@ -147,81 +222,6 @@
    },
    {
     "src": "Tracker B",
-    "slug": "integris-medtech",
-    "name": "Integris Medtech",
-    "segment": "MAIN",
-    "exchange": null,
-    "open": "2026-12-04",
-    "close": "2026-12-08",
-    "boa": "2026-12-09",
-    "listing": "2026-12-11",
-    "price": 473.0,
-    "price_low": 450.0,
-    "size_cr": 1112.6,
-    "gmp": 9.5,
-    "gmp_at": "2026-12-07T23:56",
-    "sub_total": 0.22,
-    "sub_retail": 0.76,
-    "sub_at": "2026-12-08T04:39",
-    "sub_cats": {
-     "retail": 0.76,
-     "nii": 0.29,
-     "bnii": 0.25,
-     "snii": 0.36,
-     "qib": 0.01,
-     "total": 0.22
-    },
-    "gmp_days": [
-     [
-      "2026-11-30",
-      47.0
-     ],
-     [
-      "2026-12-01",
-      22.0
-     ],
-     [
-      "2026-12-02",
-      17.5
-     ],
-     [
-      "2026-12-03",
-      25.0
-     ],
-     [
-      "2026-12-04",
-      15.0
-     ],
-     [
-      "2026-12-05",
-      14.0
-     ],
-     [
-      "2026-12-06",
-      14.0
-     ],
-     [
-      "2026-12-07",
-      9.5
-     ]
-    ],
-    "rhp_url": "https://media.ipoji.com/rhp/integris-medtech-limited-rhp.pdf",
-    "drhp_url": "https://www.sebi.gov.in/filings/public-issues/oct-2025/integris-medtech-limited_97425.html",
-    "lot_raw": 31.0,
-    "sector": "Medical Devices and Laboratory Solutions",
-    "quota": {
-     "qib": 75.0,
-     "nii": 15.0,
-     "retail": 10.0
-    },
-    "fresh_cr": 600.0,
-    "ofs_cr": 512.6,
-    "registrar": "KFin Technologies Ltd",
-    "lead_manager": "\"ICICI Securities Ltd; Axis Capital Ltd; Citigroup Global Markets India Pvt Ltd; IIFL Capital Services Ltd\"",
-    "live": true
-   },
-   {
-    "src": "Tracker B",
     "slug": "gujarat-victory-forgings",
     "name": "Gujarat Victory Forgings",
     "segment": "MAIN",
@@ -237,7 +237,7 @@
     "gmp_at": "2026-12-07T23:56",
     "sub_total": 0.68,
     "sub_retail": 0.49,
-    "sub_at": "2026-12-08T05:12",
+    "sub_at": "2026-12-08T05:22",
     "sub_cats": {
      "retail": 0.49,
      "nii": 1.07,
@@ -792,43 +792,33 @@
    },
    {
     "src": "Tracker B",
-    "slug": "shreyas-fabtech",
-    "name": "Shreyas Fabtech",
+    "slug": "cloud-interiors",
+    "name": "Cloud Interiors Limited",
     "segment": "SME",
-    "exchange": "NSE SME",
+    "exchange": "BSE SME",
     "open": "2026-12-07",
     "close": "2026-12-09",
     "boa": "2026-12-10",
     "listing": "2026-12-14",
-    "price": 70.0,
-    "price_low": 66.0,
-    "size_cr": 40.4,
-    "gmp": 3.0,
-    "gmp_at": "2026-12-07T23:56",
-    "sub_total": 2.16,
-    "sub_retail": 0.11,
-    "sub_at": "2026-12-08T02:30",
-    "sub_cats": {
-     "retail": 0.11,
-     "nii": 5.14,
-     "qib": 3.52,
-     "total": 2.16
-    },
-    "gmp_days": [
-     [
-      "2026-12-07",
-      3.0
-     ]
-    ],
+    "price": 66.0,
+    "price_low": 64.0,
+    "size_cr": 43.03,
+    "gmp": 0.0,
+    "gmp_at": "2026-12-08T05:19",
+    "sub_total": 0.0,
+    "sub_retail": null,
+    "sub_at": null,
+    "sub_cats": null,
+    "gmp_days": [],
     "rhp_url": null,
     "drhp_url": null,
     "lot_raw": 2000.0,
-    "sector": "Engineering and Metal Fabrication",
+    "sector": "Interior Design and Fit-outs",
     "quota": null,
     "fresh_cr": null,
     "ofs_cr": null,
-    "registrar": "MUFG Intime India Private Limited",
-    "lead_manager": "Gretex Corporate Services Limited",
+    "registrar": "Bigshare Services Pvt. Ltd.",
+    "lead_manager": "Axial Capital Pvt. Ltd.",
     "live": true
    },
    {
@@ -872,6 +862,47 @@
     "ofs_cr": 0.0,
     "registrar": "Skyline Financial Services Private Limited",
     "lead_manager": "Finshore Management Services Limited",
+    "live": true
+   },
+   {
+    "src": "Tracker B",
+    "slug": "shreyas-fabtech",
+    "name": "Shreyas Fabtech",
+    "segment": "SME",
+    "exchange": "NSE SME",
+    "open": "2026-12-07",
+    "close": "2026-12-09",
+    "boa": "2026-12-10",
+    "listing": "2026-12-14",
+    "price": 70.0,
+    "price_low": 66.0,
+    "size_cr": 40.4,
+    "gmp": 3.0,
+    "gmp_at": "2026-12-07T23:56",
+    "sub_total": 2.16,
+    "sub_retail": 0.11,
+    "sub_at": "2026-12-08T02:30",
+    "sub_cats": {
+     "retail": 0.11,
+     "nii": 5.14,
+     "qib": 3.52,
+     "total": 2.16
+    },
+    "gmp_days": [
+     [
+      "2026-12-07",
+      3.0
+     ]
+    ],
+    "rhp_url": null,
+    "drhp_url": null,
+    "lot_raw": 2000.0,
+    "sector": "Engineering and Metal Fabrication",
+    "quota": null,
+    "fresh_cr": null,
+    "ofs_cr": null,
+    "registrar": "MUFG Intime India Private Limited",
+    "lead_manager": "Gretex Corporate Services Limited",
     "live": true
    },
    {
@@ -1011,7 +1042,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-08T05:16+05:30",
+  "fetched_at": "2026-12-08T05:31+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1566,7 +1597,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-08T05:16+05:30",
+  "fetched_at": "2026-12-08T05:31+05:30",
   "records": [
    {
     "src": "Tracker D",
