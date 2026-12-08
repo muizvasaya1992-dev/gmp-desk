@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-09T03:31+05:30",
+  "fetched_at": "2026-12-09T03:46+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -19,7 +19,7 @@
     "gmp_at": "2026-12-08T23:56",
     "sub_total": 1.25,
     "sub_retail": 1.04,
-    "sub_at": "2026-12-09T03:27",
+    "sub_at": "2026-12-09T03:43",
     "sub_cats": {
      "retail": 1.04,
      "nii": 2.41,
@@ -86,7 +86,7 @@
     "gmp_at": "2026-12-08T23:56",
     "sub_total": 0.17,
     "sub_retail": 0.04,
-    "sub_at": "2026-12-09T03:26",
+    "sub_at": "2026-12-09T03:42",
     "sub_cats": {
      "retail": 0.04,
      "nii": 0.0,
@@ -153,7 +153,7 @@
     "gmp_at": "2026-12-08T23:56",
     "sub_total": 1.28,
     "sub_retail": 1.04,
-    "sub_at": "2026-12-09T03:28",
+    "sub_at": "2026-12-09T03:36",
     "sub_cats": {
      "retail": 1.04,
      "nii": 1.53,
@@ -995,7 +995,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-09T03:31+05:30",
+  "fetched_at": "2026-12-09T03:46+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1880,7 +1880,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-09T03:31+05:30",
+  "fetched_at": "2026-12-09T03:46+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -3100,56 +3100,56 @@
        24.0
       ]
      ],
-     "sub": {
-      "total": 1.31,
-      "qib": 1.52,
-      "nii": 1.53,
-      "retail": 1.09,
-      "employee": 1.21
-     },
-     "sub_at": "2026-12-08T17:22",
      "reservation": {
-      "qib": {
-       "shares": 3138000,
-       "pct": 49.06
-      },
       "anchor": {
-       "shares": 1882800,
-       "pct": 29.44
-      },
-      "qib_ex_anchor": {
-       "shares": 1255200,
-       "pct": 19.62
-      },
-      "nii": {
-       "shares": 941400,
-       "pct": 14.72
+       "pct": 29.44,
+       "shares": 1882800
       },
       "bnii": {
-       "shares": 627600,
-       "pct": 9.81
-      },
-      "snii": {
-       "shares": 313800,
-       "pct": 4.91
-      },
-      "retail": {
-       "shares": 2196600,
-       "pct": 34.34
+       "pct": 9.81,
+       "shares": 627600
       },
       "employee": {
-       "shares": 120000,
-       "pct": 1.88
+       "pct": 1.88,
+       "shares": 120000
+      },
+      "nii": {
+       "pct": 14.72,
+       "shares": 941400
+      },
+      "qib": {
+       "pct": 49.06,
+       "shares": 3138000
+      },
+      "qib_ex_anchor": {
+       "pct": 19.62,
+       "shares": 1255200
+      },
+      "retail": {
+       "pct": 34.34,
+       "shares": 2196600
+      },
+      "snii": {
+       "pct": 4.91,
+       "shares": 313800
       }
      },
+     "sub": {
+      "employee": 1.21,
+      "nii": 1.53,
+      "qib": 1.52,
+      "retail": 1.09,
+      "total": 1.31
+     },
+     "sub_at": "2026-12-08T17:22",
      "uses": [
       {
-       "use": "Facility",
-       "cr": 75.0
+       "cr": 75.0,
+       "use": "Facility"
       },
       {
-       "use": "Working Capital",
-       "cr": 30.0
+       "cr": 30.0,
+       "use": "Working Capital"
       }
      ]
     }
@@ -3189,12 +3189,12 @@
      ],
      "uses": [
       {
-       "use": "Capital",
-       "cr": 20.0
+       "cr": 20.0,
+       "use": "Capital"
       },
       {
-       "use": "Other",
-       "cr": 4.0
+       "cr": 4.0,
+       "use": "Other"
       }
      ]
     }
