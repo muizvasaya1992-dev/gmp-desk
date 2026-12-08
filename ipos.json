@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T05:45+05:30",
+  "generated_at": "2026-12-08T06:00+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-08T05:45+05:30",
+    "nse_ok_at": "2026-12-08T06:00+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -8115,7 +8115,7 @@
       },
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-08T05:45"
+        "at": "2026-12-08T06:00"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -9069,7 +9069,17 @@
       "lead_managers": [
         "Axial Capital Pvt. Ltd."
       ],
+      "reservation": {
+        "qib": 0.95,
+        "nii": 23.74,
+        "retail": 70.31,
+        "market_maker": 5.0
+      },
       "sector": "Interior Design and Fit-outs",
+      "issue_split": {
+        "fresh_cr": 36.43,
+        "ofs_cr": 6.6
+      },
       "tracker_rating": 1,
       "reservation_detail": {
         "bnii": {
@@ -9096,12 +9106,6 @@
           "pct": 7.91,
           "shares": 516000
         }
-      },
-      "reservation": {
-        "qib": 0.95,
-        "nii": 23.74,
-        "retail": 70.31,
-        "market_maker": 5.0
       },
       "uses": [
         {
@@ -9145,13 +9149,13 @@
         "ratios": {}
       },
       "sub": {
+        "retail": 0.04,
         "nii": 6.1,
         "qib": 9.74,
-        "retail": 0.04,
         "total": 1.65
       },
-      "sub_basis": "Tracker D",
-      "sub_asof": "2026-12-07T17:45",
+      "sub_basis": "Tracker B",
+      "sub_asof": "2026-12-08T05:58",
       "lot_basis": "tracker",
       "gmp_sources": [
         {
@@ -9653,6 +9657,20 @@
       "price": 42,
       "segment": "SME",
       "size_cr": 26.57,
+      "registrar": "Purva Sharegistry (India) Pvt. Ltd.",
+      "lead_managers": [
+        "Finshore Management Services Ltd."
+      ],
+      "reservation": {
+        "qib": 50.0,
+        "nii": 15.0,
+        "retail": 35.0
+      },
+      "sector": "Agriculture and Food Processing",
+      "issue_split": {
+        "fresh_cr": 26.57,
+        "ofs_cr": 0.0
+      },
       "tracker_rating": 1,
       "uses": [
         {
@@ -9664,10 +9682,9 @@
           "use": "Operations"
         }
       ],
-      "sector": "Agricultural Products",
       "gmp_watch": {
-        "sources": 2,
-        "at": "2026-12-08T05:45"
+        "sources": 3,
+        "at": "2026-12-08T06:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
