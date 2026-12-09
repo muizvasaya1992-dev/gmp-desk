@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-10T03:01+05:30",
+  "fetched_at": "2026-12-10T03:16+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -19,7 +19,7 @@
     "gmp_at": "2026-12-09T23:56",
     "sub_total": 0.2,
     "sub_retail": 0.1,
-    "sub_at": "2026-12-10T02:55",
+    "sub_at": "2026-12-10T03:04",
     "sub_cats": {
      "retail": 0.1,
      "nii": 0.03,
@@ -90,7 +90,7 @@
     "gmp_at": "2026-12-09T23:55",
     "sub_total": 5.76,
     "sub_retail": 4.94,
-    "sub_at": "2026-12-10T02:56",
+    "sub_at": "2026-12-10T03:14",
     "sub_cats": {
      "retail": 4.94,
      "nii": 13.67,
@@ -1083,7 +1083,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-10T03:01+05:30",
+  "fetched_at": "2026-12-10T03:16+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1968,7 +1968,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-10T03:01+05:30",
+  "fetched_at": "2026-12-10T03:16+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -2348,50 +2348,50 @@
        0.0
       ]
      ],
-     "reservation": {
-      "anchor": {
-       "pct": 28.17,
-       "shares": 1782000
-      },
-      "bnii": {
-       "pct": 9.67,
-       "shares": 612000
-      },
-      "nii": {
-       "pct": 14.51,
-       "shares": 918000
-      },
-      "qib": {
-       "pct": 47.08,
-       "shares": 2979000
-      },
-      "qib_ex_anchor": {
-       "pct": 18.92,
-       "shares": 1197000
-      },
-      "retail": {
-       "pct": 33.38,
-       "shares": 2112000
-      },
-      "snii": {
-       "pct": 4.84,
-       "shares": 306000
-      }
-     },
      "sub": {
+      "total": 0.63,
       "nii": 2.21,
-      "retail": 0.3,
-      "total": 0.63
+      "retail": 0.3
      },
      "sub_at": "2026-12-09T16:45",
+     "reservation": {
+      "qib": {
+       "shares": 2979000,
+       "pct": 47.08
+      },
+      "anchor": {
+       "shares": 1782000,
+       "pct": 28.17
+      },
+      "qib_ex_anchor": {
+       "shares": 1197000,
+       "pct": 18.92
+      },
+      "nii": {
+       "shares": 918000,
+       "pct": 14.51
+      },
+      "bnii": {
+       "shares": 612000,
+       "pct": 9.67
+      },
+      "snii": {
+       "shares": 306000,
+       "pct": 4.84
+      },
+      "retail": {
+       "shares": 2112000,
+       "pct": 33.38
+      }
+     },
      "uses": [
       {
-       "cr": 10.36,
-       "use": "Expansion"
+       "use": "Expansion",
+       "cr": 10.36
       },
       {
-       "cr": 8.83,
-       "use": "Operations"
+       "use": "Operations",
+       "cr": 8.83
       }
      ]
     }
@@ -2433,51 +2433,51 @@
        15.0
       ]
      ],
-     "reservation": {
-      "anchor": {
-       "pct": 30.0,
-       "shares": 21959460
-      },
-      "bnii": {
-       "pct": 10.0,
-       "shares": 4391892
-      },
-      "nii": {
-       "pct": 15.0,
-       "shares": 6587837
-      },
-      "qib": {
-       "pct": 50.0,
-       "shares": 21959460
-      },
-      "qib_ex_anchor": {
-       "pct": 20.0,
-       "shares": 8783787
-      },
-      "retail": {
-       "pct": 35.0,
-       "shares": 15371621
-      },
-      "snii": {
-       "pct": 5.0,
-       "shares": 2195945
-      }
-     },
      "sub": {
-      "nii": 0.03,
+      "total": 0.21,
       "qib": 0.54,
-      "retail": 0.1,
-      "total": 0.21
+      "nii": 0.03,
+      "retail": 0.1
      },
      "sub_at": "2026-12-09T17:11",
+     "reservation": {
+      "qib": {
+       "shares": 21959460,
+       "pct": 50.0
+      },
+      "anchor": {
+       "shares": 21959460,
+       "pct": 30.0
+      },
+      "qib_ex_anchor": {
+       "shares": 8783787,
+       "pct": 20.0
+      },
+      "nii": {
+       "shares": 6587837,
+       "pct": 15.0
+      },
+      "bnii": {
+       "shares": 4391892,
+       "pct": 10.0
+      },
+      "snii": {
+       "shares": 2195945,
+       "pct": 5.0
+      },
+      "retail": {
+       "shares": 15371621,
+       "pct": 35.0
+      }
+     },
      "uses": [
       {
-       "cr": 375.0,
-       "use": "Debt"
+       "use": "Debt",
+       "cr": 375.0
       },
       {
-       "cr": 317.913,
-       "use": "Facility"
+       "use": "Facility",
+       "cr": 317.913
       }
      ]
     }
