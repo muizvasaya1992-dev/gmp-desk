@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:45+05:30",
+  "generated_at": "2026-12-10T04:01+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-10T03:45+05:30",
+    "nse_ok_at": "2026-12-10T04:01+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -10381,8 +10381,8 @@
       "tracker_rating": 1,
       "reservation_detail": {
         "qib": {
-          "shares": 986400,
-          "pct": 20.0
+          "pct": 20.0,
+          "shares": 986400
         }
       },
       "reservation": {
@@ -10390,20 +10390,20 @@
       },
       "uses": [
         {
-          "use": "Operations",
-          "cr": 26.25
+          "cr": 26.25,
+          "use": "Operations"
         },
         {
-          "use": "Machinery",
-          "cr": 4.22
+          "cr": 4.22,
+          "use": "Machinery"
         },
         {
-          "use": "Expansion",
-          "cr": 2.1
+          "cr": 2.1,
+          "use": "Expansion"
         },
         {
-          "use": "Technology",
-          "cr": 0.62
+          "cr": 0.62,
+          "use": "Technology"
         }
       ],
       "lot_basis": "tracker",
@@ -10603,40 +10603,40 @@
       },
       "tracker_rating": 1,
       "reservation_detail": {
-        "qib": {
-          "shares": 16859995,
-          "pct": 50.0
-        },
         "anchor": {
-          "shares": 10115997,
-          "pct": 30.0
-        },
-        "qib_ex_anchor": {
-          "shares": 6743998,
-          "pct": 20.0
-        },
-        "nii": {
-          "shares": 5057998,
-          "pct": 15.0
+          "pct": 30.0,
+          "shares": 10115997
         },
         "bnii": {
-          "shares": 3371999,
-          "pct": 10.0
+          "pct": 10.0,
+          "shares": 3371999
         },
-        "snii": {
-          "shares": 1685999,
-          "pct": 5.0
+        "nii": {
+          "pct": 15.0,
+          "shares": 5057998
+        },
+        "qib": {
+          "pct": 50.0,
+          "shares": 16859995
+        },
+        "qib_ex_anchor": {
+          "pct": 20.0,
+          "shares": 6743998
         },
         "retail": {
-          "shares": 11801996,
-          "pct": 35.0
+          "pct": 35.0,
+          "shares": 11801996
+        },
+        "snii": {
+          "pct": 5.0,
+          "shares": 1685999
         }
       },
       "anchor_shares": 10115997,
       "uses": [
         {
-          "use": "Capital",
-          "cr": 900.0
+          "cr": 900.0,
+          "use": "Capital"
         }
       ],
       "gmp_sources": [
@@ -10979,8 +10979,8 @@
       "tracker_rating": 1,
       "uses": [
         {
-          "use": "Subsidiary",
-          "cr": 1250.0
+          "cr": 1250.0,
+          "use": "Subsidiary"
         }
       ],
       "gmp_sources": [
@@ -12375,7 +12375,7 @@
       "sub_asof": "2026-12-10T02:55",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-10T03:45"
+        "at": "2026-12-10T04:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
