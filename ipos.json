@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T23:45+05:30",
+  "generated_at": "2026-12-11T00:01+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-10T23:45+05:30",
+    "nse_ok_at": "2026-12-11T00:01+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -1061,14 +1061,14 @@
           "at": "2026-11-03T08:02"
         },
         {
-          "source": "Tracker B",
-          "gmp": 15.5,
-          "at": "2026-11-03T15:35"
-        },
-        {
           "source": "Tracker D",
           "gmp": 15.5,
           "at": "2026-11-03T19:38"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 15.5,
+          "at": "2026-11-03T15:35"
         }
       ],
       "gmp_history": [
@@ -1354,11 +1354,6 @@
           "source": "Public trackers",
           "gmp": 51,
           "at": "2026-10-31T12:00"
-        },
-        {
-          "source": "Tracker B",
-          "gmp": 54,
-          "at": "2026-11-02T17:25"
         }
       ],
       "gmp_history": [
@@ -1394,17 +1389,10 @@
       "history_source": "Public trackers",
       "gmp_low": 10,
       "gmp_high": 120,
-      "gmp": 54,
-      "gmp_asof": "2026-11-02T17:25",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 3.24,
-      "gmp_spread": {
-        "min": 51,
-        "max": 54,
-        "diff": 3,
-        "n": 2,
-        "diff_pct_of_price": 0.18
-      },
+      "gmp": 51,
+      "gmp_asof": "2026-10-31T12:00",
+      "gmp_source_latest": "Public trackers",
+      "gmp_pct": 3.06,
       "gmp_trend": {
         "dir": "rising",
         "change": 25,
@@ -1642,9 +1630,9 @@
           "at": "2026-11-04T08:00"
         },
         {
-          "source": "Tracker C",
+          "source": "Tracker D",
           "gmp": 8,
-          "at": "2026-11-05T07:02"
+          "at": "2026-11-05T10:58"
         },
         {
           "source": "Tracker B",
@@ -1652,9 +1640,9 @@
           "at": "2026-11-05T10:55"
         },
         {
-          "source": "Tracker D",
+          "source": "Tracker C",
           "gmp": 8,
-          "at": "2026-11-05T10:58"
+          "at": "2026-11-05T07:02"
         }
       ],
       "gmp_history": [
@@ -1861,11 +1849,6 @@
       "price_low": 76,
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 5,
-          "at": "2026-11-06T00:01"
-        },
-        {
           "source": "Tracker C",
           "gmp": 4,
           "at": "2026-11-04T07:37"
@@ -1874,6 +1857,11 @@
           "source": "Tracker D",
           "gmp": 4,
           "at": "2026-11-04T11:19"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 5,
+          "at": "2026-11-06T00:01"
         }
       ],
       "gmp_history": [
@@ -2180,9 +2168,9 @@
           "at": "2026-11-03T11:45"
         },
         {
-          "source": "Tracker C",
-          "gmp": 11,
-          "at": "2026-11-04T09:37"
+          "source": "Tracker D",
+          "gmp": 11.5,
+          "at": "2026-11-04T11:19"
         },
         {
           "source": "Tracker B",
@@ -2190,9 +2178,9 @@
           "at": "2026-11-04T11:15"
         },
         {
-          "source": "Tracker D",
-          "gmp": 11.5,
-          "at": "2026-11-04T11:19"
+          "source": "Tracker C",
+          "gmp": 11,
+          "at": "2026-11-04T09:37"
         }
       ],
       "gmp_history": [
@@ -2306,9 +2294,9 @@
           "at": "2026-11-05T10:00"
         },
         {
-          "source": "Tracker B",
+          "source": "Tracker D",
           "gmp": 105,
-          "at": "2026-11-06T23:55"
+          "at": "2026-11-06T10:12"
         },
         {
           "source": "Tracker C",
@@ -2316,9 +2304,9 @@
           "at": "2026-11-06T07:02"
         },
         {
-          "source": "Tracker D",
+          "source": "Tracker B",
           "gmp": 105,
-          "at": "2026-11-06T10:12"
+          "at": "2026-11-06T23:55"
         }
       ],
       "gmp_history": [
@@ -2426,6 +2414,11 @@
           "at": "2026-11-05T10:30"
         },
         {
+          "source": "Tracker D",
+          "gmp": 27,
+          "at": "2026-11-06T10:12"
+        },
+        {
           "source": "Tracker B",
           "gmp": 27,
           "at": "2026-11-06T23:55"
@@ -2434,11 +2427,6 @@
           "source": "Tracker C",
           "gmp": 27,
           "at": "2026-11-06T07:02"
-        },
-        {
-          "source": "Tracker D",
-          "gmp": 27,
-          "at": "2026-11-06T10:12"
         }
       ],
       "gmp_history": [
@@ -2526,9 +2514,9 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker C",
+          "source": "Tracker D",
           "gmp": 1,
-          "at": "2026-11-09T09:37"
+          "at": "2026-11-07T09:56"
         },
         {
           "source": "Tracker B",
@@ -2536,16 +2524,12 @@
           "at": "2026-11-07T09:55"
         },
         {
-          "source": "Tracker D",
+          "source": "Tracker C",
           "gmp": 1,
-          "at": "2026-11-07T09:56"
+          "at": "2026-11-09T09:37"
         }
       ],
       "gmp_history": [
-        {
-          "date": "2026-11-02",
-          "gmp": 15
-        },
         {
           "date": "2026-11-03",
           "gmp": 13
@@ -6352,33 +6336,7 @@
         "days": 3,
         "since": "2026-12-08"
       },
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-09",
-          "source": "Economic Times",
-          "title": "TMC Transformers IPO allotment status: Check status online, subscription details, listing date",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-ipo-allotment-status-check-status-online-subscription-details-listing-date/articleshow/136578716.cms"
-        },
-        {
-          "date": "2026-12-08",
-          "source": "Economic Times",
-          "title": "TMC Transformers IPO booked 3.32 times on Day 3, retail portion subscribed 2 times",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-ipo-booked-60-so-far-on-day-3-retail-portion-subscribed-2-times/articleshow/136550042.cms"
-        },
-        {
-          "date": "2026-12-07",
-          "source": "Economic Times",
-          "title": "TMC Transformers' Rs 550 crore IPO booked 52% on Day 2. Should you apply?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/tmc-transformers-rs-550-crore-ipo-booked-38-on-day-2-so-far-should-you-apply/articleshow/136523420.cms"
-        },
-        {
-          "date": "2026-12-04",
-          "source": "valueresearchonline.com",
-          "title": "TMC Transformers IPO: Strong margin, growing working-capital",
-          "url": "https://www.valueresearchonline.com/stories/230435/tmc-transformers-ipo-review/"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -6942,33 +6900,7 @@
         "days": 3,
         "since": "2026-12-06"
       },
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-09",
-          "source": "Economic Times",
-          "title": "Travelstack Tech IPO allotment today: Check status online, subscription data and listing date",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/travelstack-tech-ipo-allotment-today-check-status-online-subscription-data-and-listing-date/articleshow/136577954.cms"
-        },
-        {
-          "date": "2026-12-08",
-          "source": "Economic Times",
-          "title": "Goldman Sachs, Anupam Mittal-backed Travelstack Tech IPO subscribed 96% on Day 3. What brokerages said about the issue",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/goldman-sachs-anupam-mittal-backed-travelstack-tech-ipo-subscribed-27-on-day-3-what-brokerages-said-about-the-issue/articleshow/136550878.cms"
-        },
-        {
-          "date": "2026-12-07",
-          "source": "Economic Times",
-          "title": "Goldman Sachs-backed Travelstack Tech IPO Day 2: Rs 663-crore issue subscribed just 26%, QIBs lead demand",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/goldman-sachs-backed-travelstack-tech-ipo-day-2-rs-663-crore-issue-subscribed-just-26-qibs-lead-demand/articleshow/136534408.cms"
-        },
-        {
-          "date": "2026-12-03",
-          "source": "valueresearchonline.com",
-          "title": "Travelstack Tech IPO: growing fast, earning less",
-          "url": "https://www.valueresearchonline.com/stories/230427/travelstack-tech-ipo-review/"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -7665,33 +7597,7 @@
         "days": 3,
         "since": "2026-12-08"
       },
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-09",
-          "source": "Economic Times",
-          "title": "Integris MedTech IPO allotment today: Here's how to check status online on BSE, NSE and KFin Tech",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/integris-medtech-ipo-allotment-today-heres-how-to-check-status-online-on-bse-nse-and-kfin-tech/articleshow/136577593.cms"
-        },
-        {
-          "date": "2026-12-08",
-          "source": "Economic Times",
-          "title": "Integris MedtechIPO Day 3: Stent maker’s Rs 1,113-crore issue booked 1.95 times. Should you apply?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/integris-medtechipo-day-3-stent-makers-rs-1113-crore-issue-booked-26-so-far-should-you-apply/articleshow/136550795.cms"
-        },
-        {
-          "date": "2026-12-07",
-          "source": "Economic Times",
-          "title": "Integris Medtech’s Rs 1,113-crore IPO subscribed 22% on Day 2; should you apply?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/integris-medtechs-rs-1113-crore-ipo-subscribed-14-on-day-2-should-you-apply/articleshow/136517901.cms"
-        },
-        {
-          "date": "2026-12-04",
-          "source": "valueresearchonline.com",
-          "title": "Integris Medtech IPO: the profit is smaller than it looks",
-          "url": "https://www.valueresearchonline.com/stories/230448/integris-medtech-ipo-review/"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -8535,7 +8441,7 @@
         {
           "source": "Tracker B",
           "gmp": 0.5,
-          "at": "2026-12-10T20:55"
+          "at": "2026-12-10T23:55"
         }
       ],
       "gmp_history": [
@@ -8577,7 +8483,7 @@
       "gmp_high": 19,
       "exchange": "SME",
       "gmp": 0.5,
-      "gmp_asof": "2026-12-10T20:55",
+      "gmp_asof": "2026-12-10T23:55",
       "gmp_source_latest": "Tracker B",
       "gmp_pct": 0.33,
       "gmp_trend": {
@@ -8798,7 +8704,7 @@
       },
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-10T23:40"
+        "at": "2026-12-10T23:55"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -8806,15 +8712,7 @@
       "exchange": "SME",
       "gmp": null,
       "gmp_pct": null,
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-04",
-          "source": "Economic Times",
-          "title": "Shree Balajee Tapes & Packaging IPO opens for subscription: Check price, lot size, key dates and other details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/shree-balajee-tapes-packaging-ipo-opens-for-subscription-check-price-lot-size-key-dates-and-other-details/articleshow/136437900.cms"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -9943,47 +9841,51 @@
         {
           "source": "Tracker D",
           "gmp": 23,
-          "at": "2026-12-10T21:31"
+          "at": "2026-12-11T00:01"
         }
       ],
       "gmp_history": [
         {
-          "date": "2026-12-04",
-          "gmp": 30
-        },
-        {
-          "date": "2026-12-05",
-          "gmp": 29
-        },
-        {
-          "date": "2026-12-06",
-          "gmp": 29
-        },
-        {
-          "date": "2026-12-07",
-          "gmp": 28.5
-        },
-        {
-          "date": "2026-12-08",
-          "gmp": 23
-        },
-        {
-          "date": "2026-12-09",
+          "date": "2026-12-03",
           "gmp": 24
         },
         {
+          "date": "2026-12-04",
+          "gmp": 25
+        },
+        {
+          "date": "2026-12-05",
+          "gmp": 30
+        },
+        {
+          "date": "2026-12-07",
+          "gmp": 28
+        },
+        {
+          "date": "2026-12-08",
+          "gmp": 25
+        },
+        {
+          "date": "2026-12-09",
+          "gmp": 24.5
+        },
+        {
           "date": "2026-12-10",
-          "gmp": 22
+          "gmp": 23
+        },
+        {
+          "date": "2026-12-11",
+          "gmp": 23
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 21,
       "gmp_high": 30,
       "exchange": "SME",
-      "gmp": 22,
-      "gmp_asof": "2026-12-10T23:25",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 9.17,
+      "gmp": 23,
+      "gmp_asof": "2026-12-11T00:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 9.58,
       "gmp_spread": {
         "min": 22,
         "max": 23,
@@ -9993,11 +9895,11 @@
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": -1,
+        "change": -1.5,
         "days": 3,
-        "since": "2026-12-08"
+        "since": "2026-12-09"
       },
-      "status": "closing_today",
+      "status": "closed",
       "news": [
         {
           "date": "2026-12-10",
@@ -10584,7 +10486,7 @@
         {
           "source": "Tracker D",
           "gmp": 1.5,
-          "at": "2026-12-10T21:31"
+          "at": "2026-12-11T00:01"
         },
         {
           "source": "Tracker B",
@@ -10594,20 +10496,16 @@
       ],
       "gmp_history": [
         {
-          "date": "2026-12-03",
-          "gmp": 20
-        },
-        {
           "date": "2026-12-04",
-          "gmp": 13
+          "gmp": 15
         },
         {
           "date": "2026-12-05",
-          "gmp": 4
+          "gmp": 10
         },
         {
           "date": "2026-12-06",
-          "gmp": 4
+          "gmp": 10
         },
         {
           "date": "2026-12-07",
@@ -10623,17 +10521,21 @@
         },
         {
           "date": "2026-12-10",
-          "gmp": 1
+          "gmp": 1.5
+        },
+        {
+          "date": "2026-12-11",
+          "gmp": 1.5
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 1,
       "gmp_high": 20,
       "exchange": "SME",
-      "gmp": 1,
-      "gmp_asof": "2026-12-10T23:02",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 0.45,
+      "gmp": 1.5,
+      "gmp_asof": "2026-12-11T00:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 0.68,
       "gmp_spread": {
         "min": 1,
         "max": 1.5,
@@ -10643,11 +10545,11 @@
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -4,
+        "change": -3.5,
         "days": 3,
-        "since": "2026-12-08"
+        "since": "2026-12-09"
       },
-      "status": "closing_today",
+      "status": "closed",
       "news": [
         {
           "date": "2026-12-10",
@@ -10729,7 +10631,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 4604400.0,
-      "updated_on": "2026-12-10T22:31+05:30",
+      "updated_on": "2026-12-11T00:01+05:30",
       "sector": "Gems Jewellery and Ornaments",
       "issue_split": {
         "fresh_cr": 55.08,
@@ -10773,7 +10675,7 @@
         {
           "source": "Tracker D",
           "gmp": 2,
-          "at": "2026-12-10T21:15"
+          "at": "2026-12-11T00:01"
         },
         {
           "source": "Tracker C",
@@ -10789,15 +10691,19 @@
         {
           "date": "2026-12-10",
           "gmp": 2
+        },
+        {
+          "date": "2026-12-11",
+          "gmp": 2
         }
       ],
-      "history_source": "Tracker C",
+      "history_source": "Tracker D",
       "gmp_low": 2,
       "gmp_high": 2,
       "exchange": "SME",
       "gmp": 2,
-      "gmp_asof": "2026-12-10T23:02",
-      "gmp_source_latest": "Tracker C",
+      "gmp_asof": "2026-12-11T00:01",
+      "gmp_source_latest": "Tracker D",
       "gmp_pct": 1.89,
       "gmp_spread": {
         "min": 2,
@@ -10809,10 +10715,10 @@
       "gmp_trend": {
         "dir": "steady",
         "change": 0,
-        "days": 2,
+        "days": 3,
         "since": "2026-12-09"
       },
-      "status": "open",
+      "status": "closing_today",
       "news": [
         {
           "date": "2026-12-09",
@@ -11050,7 +10956,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 24443185.0,
-      "updated_on": "2026-12-10T22:31+05:30",
+      "updated_on": "2026-12-11T00:01+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/12163/IPO%20Prior/DRHP_20260729212007.zip",
       "sector": "NBFC",
       "issue_split": {
@@ -11109,7 +11015,7 @@
         {
           "source": "Tracker D",
           "gmp": 3,
-          "at": "2026-12-10T22:01"
+          "at": "2026-12-11T00:01"
         }
       ],
       "gmp_history": [
@@ -11143,8 +11049,8 @@
       "gmp_high": 7,
       "exchange": "SME",
       "gmp": 3,
-      "gmp_asof": "2026-12-10T23:02",
-      "gmp_source_latest": "Tracker C",
+      "gmp_asof": "2026-12-11T00:01",
+      "gmp_source_latest": "Tracker D",
       "gmp_pct": 0.85,
       "gmp_spread": {
         "min": 3,
@@ -11159,7 +11065,7 @@
         "days": 3,
         "since": "2026-12-08"
       },
-      "status": "open",
+      "status": "closing_today",
       "news": [
         {
           "date": "2026-12-10",
@@ -11649,7 +11555,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 82101740.0,
-      "updated_on": "2026-12-10T22:31+05:30",
+      "updated_on": "2026-12-11T00:01+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/InCred_Holdings_Limited_UDRHP_I.zip",
       "sector": "Financial Services / NBFC",
       "issue_split": {
@@ -11672,30 +11578,26 @@
         {
           "source": "Tracker B",
           "gmp": 1.25,
-          "at": "2026-12-10T20:40"
+          "at": "2026-12-10T23:55"
         },
         {
           "source": "Tracker D",
           "gmp": 1.25,
-          "at": "2026-12-10T21:31"
+          "at": "2026-12-11T00:01"
         }
       ],
       "gmp_history": [
         {
           "date": "2026-12-04",
-          "gmp": 4
+          "gmp": 6
         },
         {
           "date": "2026-12-05",
-          "gmp": 3
-        },
-        {
-          "date": "2026-12-06",
-          "gmp": 2.5
+          "gmp": 4
         },
         {
           "date": "2026-12-07",
-          "gmp": 2.5
+          "gmp": 3
         },
         {
           "date": "2026-12-08",
@@ -11708,14 +11610,18 @@
         {
           "date": "2026-12-10",
           "gmp": 1.25
+        },
+        {
+          "date": "2026-12-11",
+          "gmp": 1.25
         }
       ],
-      "history_source": "Tracker C",
+      "history_source": "Tracker D",
       "gmp_low": 1.25,
       "gmp_high": 6.75,
       "exchange": "SME",
       "gmp": 1.25,
-      "gmp_asof": "2026-12-10T21:31",
+      "gmp_asof": "2026-12-11T00:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 0.96,
       "gmp_spread": {
@@ -11729,9 +11635,9 @@
         "dir": "steady",
         "change": -0.75,
         "days": 3,
-        "since": "2026-12-08"
+        "since": "2026-12-09"
       },
-      "status": "open",
+      "status": "closing_today",
       "news": [
         {
           "date": "2026-12-10",
@@ -11787,6 +11693,11 @@
       "close": "2026-12-15",
       "price": 13,
       "segment": "SME",
+      "sub": {
+        "total": 0.0
+      },
+      "sub_basis": "NSE+BSE",
+      "sub_asof": null,
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Axis Capital Limited, Citigroup Global Markets India Private Limited, Goldman Sachs (India) Securities Private Limited, ICICI Securities Limited, InCred Capital Financial Services Limited, Intensive Fiscal Services Private Limited, JM Financial Limited and SBI Capital Markets Limited"
@@ -11795,17 +11706,22 @@
       "retail_max": 200000,
       "cutoff_time": "5:00 PM",
       "price_low": 12,
-      "sub_history": null,
-      "series": "Equity",
-      "nse_status": "Forthcoming",
+      "sub_history": [
+        {
+          "at": "2026-12-11T00:01+05:30",
+          "total": 0.0
+        }
+      ],
+      "series": "EQ",
+      "nse_status": "Active",
       "shares_offered": 1535867422.0,
-      "updated_on": "2026-12-10T22:31+05:30",
+      "updated_on": "2026-12-11T00:01+05:30",
       "gmp_sources": [],
       "gmp_history": [],
       "exchange": "SME",
       "gmp": null,
       "gmp_pct": null,
-      "status": "upcoming",
+      "status": "open",
       "unconfirmed": false
     },
     {
@@ -11838,6 +11754,12 @@
       "lead_managers": [
         "Kotak Mahindra Capital Company Limited, Axis Capital Limited, DAM Capital Advisors Limited and JM Financial Limited"
       ],
+      "reservation": {
+        "qib": 27.69,
+        "nii": 21.55,
+        "retail": 50.29,
+        "employee": 0.46
+      },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_FIBE.zip",
       "retail_max": 200000,
       "cutoff_time": "5:00 PM",
@@ -12091,12 +12013,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 56524311.0,
-      "updated_on": "2026-12-10T22:31+05:30",
-      "reservation": {
-        "qib": 50.0,
-        "nii": 15.0,
-        "retail": 35.0
-      },
+      "updated_on": "2026-12-11T00:01+05:30",
       "sector": "NBFC",
       "issue_split": {
         "fresh_cr": 750.42,
@@ -12118,12 +12035,12 @@
         {
           "source": "Tracker B",
           "gmp": 2,
-          "at": "2026-12-10T20:40"
+          "at": "2026-12-10T23:55"
         },
         {
           "source": "Tracker D",
           "gmp": 2,
-          "at": "2026-12-10T21:31"
+          "at": "2026-12-11T00:01"
         }
       ],
       "gmp_history": [
@@ -12142,6 +12059,10 @@
         {
           "date": "2026-12-10",
           "gmp": 2
+        },
+        {
+          "date": "2026-12-11",
+          "gmp": 2
         }
       ],
       "history_source": "Tracker D",
@@ -12149,7 +12070,7 @@
       "gmp_high": 9.5,
       "exchange": "SME",
       "gmp": 2,
-      "gmp_asof": "2026-12-10T21:31",
+      "gmp_asof": "2026-12-11T00:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 1.12,
       "gmp_spread": {
@@ -12161,9 +12082,9 @@
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -6,
+        "change": -5,
         "days": 3,
-        "since": "2026-12-08"
+        "since": "2026-12-09"
       },
       "status": "open",
       "news": [
@@ -12219,13 +12140,13 @@
       "series": "DEBT",
       "nse_status": "Active",
       "shares_offered": 5000000.0,
-      "updated_on": "2026-12-10T22:31+05:30",
+      "updated_on": "2026-12-11T00:01+05:30",
       "gmp_sources": [],
       "gmp_history": [],
       "exchange": "SME",
       "gmp": null,
       "gmp_pct": null,
-      "status": "open",
+      "status": "closing_today",
       "news": [
         {
           "date": "2026-12-10",
@@ -12295,6 +12216,11 @@
       "lead_managers": [
         "IIFL Capital Services Limited, Motilal Oswal Investment Advisors Limited, Nuvama Wealth Management Limited"
       ],
+      "reservation": {
+        "qib": 28.57,
+        "nii": 21.43,
+        "retail": 50.0
+      },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_LALBABA.zip",
       "retail_max": 200000,
       "cutoff_time": "5:00 PM",
@@ -12578,12 +12504,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 16922502.0,
-      "updated_on": "2026-12-10T22:31+05:30",
-      "reservation": {
-        "qib": 50.0,
-        "nii": 15.0,
-        "retail": 35.0
-      },
+      "updated_on": "2026-12-11T00:01+05:30",
       "sector": "Engineering and Industrial Products",
       "issue_split": {
         "fresh_cr": 680.0,
@@ -12609,7 +12530,7 @@
         {
           "source": "Tracker D",
           "gmp": 72,
-          "at": "2026-12-10T22:45"
+          "at": "2026-12-11T00:01"
         },
         {
           "source": "Tracker B",
@@ -12620,29 +12541,33 @@
       "gmp_history": [
         {
           "date": "2026-12-07",
-          "gmp": 29
+          "gmp": 25
         },
         {
           "date": "2026-12-08",
-          "gmp": 50
+          "gmp": 34
         },
         {
           "date": "2026-12-09",
-          "gmp": 65
+          "gmp": 58.5
         },
         {
           "date": "2026-12-10",
-          "gmp": 77
+          "gmp": 72
+        },
+        {
+          "date": "2026-12-11",
+          "gmp": 72
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 22,
       "gmp_high": 83,
       "exchange": "SME",
-      "gmp": 77,
-      "gmp_asof": "2026-12-10T23:30",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 18.25,
+      "gmp": 72,
+      "gmp_asof": "2026-12-11T00:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 17.06,
       "gmp_spread": {
         "min": 72,
         "max": 83,
@@ -12652,9 +12577,9 @@
       },
       "gmp_trend": {
         "dir": "rising",
-        "change": 27,
+        "change": 13.5,
         "days": 3,
-        "since": "2026-12-08"
+        "since": "2026-12-09"
       },
       "status": "open",
       "news": [
@@ -12700,6 +12625,11 @@
       "close": "2026-12-15",
       "price": 127,
       "segment": "SME",
+      "sub": {
+        "total": 0.0
+      },
+      "sub_basis": "NSE+BSE",
+      "sub_asof": null,
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "ICICI Securities Limited, Avendus Capital Private Limited and IIFL Capital Services Limited"
@@ -12708,11 +12638,16 @@
       "retail_max": 200000,
       "cutoff_time": "5:00 PM",
       "price_low": 120,
-      "sub_history": null,
-      "series": "Equity",
-      "nse_status": "Forthcoming",
+      "sub_history": [
+        {
+          "at": "2026-12-11T00:01+05:30",
+          "total": 0.0
+        }
+      ],
+      "series": "EQ",
+      "nse_status": "Active",
       "shares_offered": 57736392.0,
-      "updated_on": "2026-12-10T22:31+05:30",
+      "updated_on": "2026-12-11T00:01+05:30",
       "tracker_rating": 4,
       "uses": [
         {
@@ -12738,31 +12673,35 @@
         {
           "source": "Tracker D",
           "gmp": 34,
-          "at": "2026-12-10T21:15"
+          "at": "2026-12-11T00:01"
         }
       ],
       "gmp_history": [
         {
           "date": "2026-12-08",
-          "gmp": 25.5
+          "gmp": 20
         },
         {
           "date": "2026-12-09",
-          "gmp": 29
+          "gmp": 26
         },
         {
           "date": "2026-12-10",
-          "gmp": 40
+          "gmp": 34
+        },
+        {
+          "date": "2026-12-11",
+          "gmp": 34
         }
       ],
-      "history_source": "Tracker C",
+      "history_source": "Tracker D",
       "gmp_low": 15,
       "gmp_high": 40,
       "exchange": "SME",
-      "gmp": 40,
-      "gmp_asof": "2026-12-10T22:02",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 31.5,
+      "gmp": 34,
+      "gmp_asof": "2026-12-11T00:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 26.77,
       "gmp_spread": {
         "min": 34,
         "max": 40,
@@ -12772,11 +12711,11 @@
       },
       "gmp_trend": {
         "dir": "rising",
-        "change": 14.5,
+        "change": 8,
         "days": 3,
-        "since": "2026-12-08"
+        "since": "2026-12-09"
       },
-      "status": "upcoming",
+      "status": "open",
       "news": [
         {
           "date": "2026-12-10",
@@ -12819,11 +12758,11 @@
       "series": "SME",
       "nse_status": "Forthcoming",
       "shares_offered": 3750000.0,
-      "updated_on": "2026-12-10T22:31+05:30",
+      "updated_on": "2026-12-11T00:01+05:30",
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-10T22:59"
+        "at": "2026-12-10T23:29"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -12897,6 +12836,11 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
+          "source": "Tracker D",
+          "gmp": 8,
+          "at": "2026-11-06T10:12"
+        },
+        {
           "source": "Tracker B",
           "gmp": 8,
           "at": "2026-11-06T23:55"
@@ -12905,11 +12849,6 @@
           "source": "Tracker C",
           "gmp": 8,
           "at": "2026-11-06T07:02"
-        },
-        {
-          "source": "Tracker D",
-          "gmp": 8,
-          "at": "2026-11-06T10:12"
         }
       ],
       "gmp_history": [
@@ -13221,7 +13160,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-10T23:00"
+        "at": "2026-12-10T23:34"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -13306,7 +13245,7 @@
       "gmp_asof": "2026-12-10T23:02",
       "gmp_source_latest": "Tracker C",
       "gmp_pct": 5.62,
-      "status": "upcoming",
+      "status": "open",
       "unconfirmed": true
     },
     {
@@ -13484,7 +13423,7 @@
         "days": 3,
         "since": "2026-12-08"
       },
-      "status": "closing_today",
+      "status": "closed",
       "news": [
         {
           "date": "2026-12-10",
@@ -13505,7 +13444,7 @@
           "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mehta-hitech-industries-rs-154-crore-ipo-opens-today-check-price-band-lot-size-and-key-details-about-the-business/articleshow/136545978.cms"
         }
       ],
-      "unconfirmed": true
+      "unconfirmed": false
     },
     {
       "boa": "2026-12-18",
@@ -13523,7 +13462,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-10T22:57"
+        "at": "2026-12-10T23:35"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -13739,13 +13678,13 @@
       "sub_asof": "2026-12-10T19:05",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-10T23:45"
+        "at": "2026-12-11T00:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
       "gmp": null,
       "gmp_pct": null,
-      "status": "closing_today",
+      "status": "closed",
       "news": [
         {
           "date": "2026-12-08",
@@ -13754,7 +13693,7 @@
           "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mother-agri-food-ipo-opens-today-price-band-lot-size-dates-and-other-key-details/articleshow/136545856.cms"
         }
       ],
-      "unconfirmed": true
+      "unconfirmed": false
     },
     {
       "boa": "2026-12-16",
@@ -13771,8 +13710,8 @@
       "tracker_rating": 1,
       "uses": [
         {
-          "use": "Investment",
-          "cr": 2512.5
+          "cr": 2512.5,
+          "use": "Investment"
         }
       ],
       "sector": "Hotels & Resorts",
@@ -13785,7 +13724,7 @@
         {
           "source": "Tracker D",
           "gmp": 0.7,
-          "at": "2026-12-10T21:01"
+          "at": "2026-12-11T00:01"
         }
       ],
       "gmp_history": [
@@ -13809,10 +13748,10 @@
       "history_source": "Tracker C",
       "gmp_low": 0.2,
       "gmp_high": 1.25,
-      "gmp": 0.6,
-      "gmp_asof": "2026-12-10T22:57",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 4.62,
+      "gmp": 0.7,
+      "gmp_asof": "2026-12-11T00:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 5.38,
       "gmp_spread": {
         "min": 0.6,
         "max": 0.7,
@@ -13826,7 +13765,7 @@
         "days": 3,
         "since": "2026-12-08"
       },
-      "status": "upcoming",
+      "status": "open",
       "news": [
         {
           "date": "2026-12-10",
@@ -13888,25 +13827,13 @@
       "sub_asof": null,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-10T23:00"
+        "at": "2026-12-10T23:30"
       },
       "gmp_sources": [],
       "gmp_history": [],
       "gmp": null,
       "gmp_pct": null,
-      "status": "closed",
-      "ai_gmp_none": {
-        "why": "neither check found a figure",
-        "checked": "2026-12-01T12:58+05:30"
-      },
-      "news": [
-        {
-          "date": "2026-12-04",
-          "source": "Economic Times",
-          "title": "Shree Balajee Tapes & Packaging IPO opens for subscription: Check price, lot size, key dates and other details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/shree-balajee-tapes-packaging-ipo-opens-for-subscription-check-price-lot-size-key-dates-and-other-details/articleshow/136437900.cms"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -13967,7 +13894,7 @@
         {
           "source": "Tracker D",
           "gmp": 12,
-          "at": "2026-12-10T22:45"
+          "at": "2026-12-11T00:01"
         }
       ],
       "gmp_history": [
@@ -13978,13 +13905,17 @@
         {
           "date": "2026-12-10",
           "gmp": 12
+        },
+        {
+          "date": "2026-12-11",
+          "gmp": 12
         }
       ],
       "history_source": "Tracker D",
       "gmp_low": 7,
       "gmp_high": 12,
       "gmp": 12,
-      "gmp_asof": "2026-12-10T22:45",
+      "gmp_asof": "2026-12-11T00:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 14.81,
       "gmp_spread": {
@@ -13997,10 +13928,10 @@
       "gmp_trend": {
         "dir": "rising",
         "change": 5,
-        "days": 2,
+        "days": 3,
         "since": "2026-12-09"
       },
-      "status": "open",
+      "status": "closing_today",
       "news": [
         {
           "date": "2026-12-09",
