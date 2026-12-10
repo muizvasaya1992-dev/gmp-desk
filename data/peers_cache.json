@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-11T04:01+05:30",
+  "fetched_at": "2026-12-11T04:16+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -19,7 +19,7 @@
     "gmp_at": "2026-12-10T23:55",
     "sub_total": 0.69,
     "sub_retail": 0.12,
-    "sub_at": "2026-12-11T03:43",
+    "sub_at": "2026-12-11T04:03",
     "sub_cats": {
      "retail": 0.12,
      "nii": 0.14,
@@ -162,7 +162,7 @@
     "gmp_at": "2026-12-10T23:55",
     "sub_total": 0.39,
     "sub_retail": 0.48,
-    "sub_at": "2026-12-11T03:54",
+    "sub_at": "2026-12-11T04:09",
     "sub_cats": {
      "retail": 0.48,
      "nii": 0.61,
@@ -1108,7 +1108,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-11T04:01+05:30",
+  "fetched_at": "2026-12-11T04:16+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1993,7 +1993,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-11T04:01+05:30",
+  "fetched_at": "2026-12-11T04:16+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -2588,20 +2588,20 @@
       ]
      ],
      "sub": {
-      "total": 0.29,
-      "qib": 0.03,
       "nii": 0.65,
-      "retail": 0.51
+      "qib": 0.03,
+      "retail": 0.51,
+      "total": 0.29
      },
      "sub_at": "2026-12-10T17:21",
      "uses": [
       {
-       "use": "Expansion",
-       "cr": 265.03
+       "cr": 265.03,
+       "use": "Expansion"
       },
       {
-       "use": "Debt",
-       "cr": 250.0
+       "cr": 250.0,
+       "use": "Debt"
       }
      ]
     }
@@ -2648,17 +2648,17 @@
       ]
      ],
      "sub": {
-      "total": 0.23,
-      "qib": 0.42,
+      "employee": 0.84,
       "nii": 0.01,
+      "qib": 0.42,
       "retail": 0.04,
-      "employee": 0.84
+      "total": 0.23
      },
      "sub_at": "2026-12-10T17:35",
      "uses": [
       {
-       "use": "Onward Lending",
-       "cr": 562.6
+       "cr": 562.6,
+       "use": "Onward Lending"
       }
      ]
     }
@@ -2687,39 +2687,39 @@
     "live": true,
     "detail": {
      "reservation": {
-      "qib": {
-       "shares": 40800,
-       "pct": 1.06
+      "bnii": {
+       "pct": 15.88,
+       "shares": 643200
       },
       "nii": {
-       "shares": 964800,
-       "pct": 25.09
+       "pct": 25.09,
+       "shares": 964800
       },
-      "bnii": {
-       "shares": 643200,
-       "pct": 15.88
-      },
-      "snii": {
-       "shares": 321600,
-       "pct": 7.94
+      "qib": {
+       "pct": 1.06,
+       "shares": 40800
       },
       "retail": {
-       "shares": 2840000,
-       "pct": 73.85
+       "pct": 73.85,
+       "shares": 2840000
+      },
+      "snii": {
+       "pct": 7.94,
+       "shares": 321600
       }
      },
      "uses": [
       {
-       "use": "Expansion",
-       "cr": 4.6217
+       "cr": 4.6217,
+       "use": "Expansion"
       },
       {
-       "use": "Operations",
-       "cr": 33.0
+       "cr": 33.0,
+       "use": "Operations"
       },
       {
-       "use": "Deleveraging",
-       "cr": 14.6
+       "cr": 14.6,
+       "use": "Deleveraging"
       }
      ]
     }
@@ -2767,16 +2767,16 @@
      ],
      "uses": [
       {
-       "use": "Debt",
-       "cr": 90.0
+       "cr": 90.0,
+       "use": "Debt"
       },
       {
-       "use": "Marketing",
-       "cr": 130.0
+       "cr": 130.0,
+       "use": "Marketing"
       },
       {
-       "use": "Expense",
-       "cr": 100.0
+       "cr": 100.0,
+       "use": "Expense"
       }
      ]
     }

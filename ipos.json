@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T04:01+05:30",
+  "generated_at": "2026-12-11T04:15+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-11T04:01+05:30",
+    "nse_ok_at": "2026-12-11T04:15+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -12026,8 +12026,8 @@
       "tracker_rating": 1,
       "uses": [
         {
-          "use": "Onward Lending",
-          "cr": 562.6
+          "cr": 562.6,
+          "use": "Onward Lending"
         }
       ],
       "gmp_sources": [
@@ -12517,12 +12517,12 @@
       "tracker_rating": 3,
       "uses": [
         {
-          "use": "Expansion",
-          "cr": 265.03
+          "cr": 265.03,
+          "use": "Expansion"
         },
         {
-          "use": "Debt",
-          "cr": 250.0
+          "cr": 250.0,
+          "use": "Debt"
         }
       ],
       "gmp_sources": [
@@ -12655,16 +12655,16 @@
       "tracker_rating": 4,
       "uses": [
         {
-          "use": "Debt",
-          "cr": 90.0
+          "cr": 90.0,
+          "use": "Debt"
         },
         {
-          "use": "Marketing",
-          "cr": 130.0
+          "cr": 130.0,
+          "use": "Marketing"
         },
         {
-          "use": "Expense",
-          "cr": 100.0
+          "cr": 100.0,
+          "use": "Expense"
         }
       ],
       "sector": "Consumer Electronics",
@@ -13188,25 +13188,25 @@
       "size_cr": 72.08,
       "tracker_rating": 2,
       "reservation_detail": {
-        "qib": {
-          "shares": 40800,
-          "pct": 1.06
+        "bnii": {
+          "pct": 15.88,
+          "shares": 643200
         },
         "nii": {
-          "shares": 964800,
-          "pct": 25.09
+          "pct": 25.09,
+          "shares": 964800
         },
-        "bnii": {
-          "shares": 643200,
-          "pct": 15.88
-        },
-        "snii": {
-          "shares": 321600,
-          "pct": 7.94
+        "qib": {
+          "pct": 1.06,
+          "shares": 40800
         },
         "retail": {
-          "shares": 2840000,
-          "pct": 73.85
+          "pct": 73.85,
+          "shares": 2840000
+        },
+        "snii": {
+          "pct": 7.94,
+          "shares": 321600
         }
       },
       "reservation": {
@@ -13216,16 +13216,16 @@
       },
       "uses": [
         {
-          "use": "Expansion",
-          "cr": 4.6217
+          "cr": 4.6217,
+          "use": "Expansion"
         },
         {
-          "use": "Operations",
-          "cr": 33.0
+          "cr": 33.0,
+          "use": "Operations"
         },
         {
-          "use": "Deleveraging",
-          "cr": 14.6
+          "cr": 14.6,
+          "use": "Deleveraging"
         }
       ],
       "sector": "Other Food Products",
@@ -13682,7 +13682,7 @@
       "sub_asof": "2026-12-10T19:05",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-11T04:01"
+        "at": "2026-12-11T04:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
