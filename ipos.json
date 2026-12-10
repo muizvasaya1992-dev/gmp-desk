@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:15+05:30",
+  "generated_at": "2026-12-10T19:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-10T19:15+05:30",
+    "nse_ok_at": "2026-12-10T19:31+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -1647,11 +1647,6 @@
           "at": "2026-11-04T08:00"
         },
         {
-          "source": "Tracker B",
-          "gmp": 8,
-          "at": "2026-11-05T10:55"
-        },
-        {
           "source": "Tracker C",
           "gmp": 8,
           "at": "2026-11-05T07:02"
@@ -1660,6 +1655,11 @@
           "source": "Tracker D",
           "gmp": 8,
           "at": "2026-11-05T10:58"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 8,
+          "at": "2026-11-05T10:55"
         }
       ],
       "gmp_history": [
@@ -8827,7 +8827,7 @@
       },
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-10T19:15"
+        "at": "2026-12-10T19:30"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -12636,8 +12636,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 72,
-          "at": "2026-12-10T18:25"
+          "gmp": 73,
+          "at": "2026-12-10T19:30"
         }
       ],
       "gmp_history": [
@@ -12655,27 +12655,27 @@
         },
         {
           "date": "2026-12-10",
-          "gmp": 72
+          "gmp": 73
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 22,
       "gmp_high": 80,
       "exchange": "SME",
-      "gmp": 72,
-      "gmp_asof": "2026-12-10T18:25",
+      "gmp": 73,
+      "gmp_asof": "2026-12-10T19:30",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 17.06,
+      "gmp_pct": 17.3,
       "gmp_spread": {
         "min": 72,
-        "max": 72,
-        "diff": 0,
+        "max": 73,
+        "diff": 1,
         "n": 3,
-        "diff_pct_of_price": 0.0
+        "diff_pct_of_price": 0.24
       },
       "gmp_trend": {
         "dir": "rising",
-        "change": 22,
+        "change": 23,
         "days": 3,
         "since": "2026-12-08"
       },
@@ -13309,7 +13309,7 @@
       "sector": "Other Food Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-10T19:15"
+        "at": "2026-12-10T19:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -13742,7 +13742,7 @@
       "sub_asof": "2026-12-10T19:05",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-10T19:15"
+        "at": "2026-12-10T19:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
