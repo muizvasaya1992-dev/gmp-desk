@@ -45,10 +45,25 @@
    ]
   }
  },
+ "alps-digital-devices": {
+  "at": "2026-12-11T10:01+05:30",
+  "detail": {
+   "uses": [
+    {
+     "cr": 40.0,
+     "use": "Capital"
+    }
+   ]
+  }
+ },
  "atomberg-technologies": {
-  "at": "2026-12-11T04:01+05:30",
+  "at": "2026-12-11T10:01+05:30",
   "detail": {
    "gmp_history": [
+    [
+     "2026-12-11",
+     40.0
+    ],
     [
      "2026-12-10",
      34.0
@@ -82,9 +97,56 @@
    ]
   }
  },
- "govindah-nutrition": {
-  "at": "2026-12-11T04:01+05:30",
+ "dasra-healthcare": {
+  "at": "2026-12-11T10:01+05:30",
   "detail": {
+   "reservation": {
+    "market_maker": {
+     "pct": 5.04,
+     "shares": 189000
+    },
+    "nii": {
+     "pct": 25.15,
+     "shares": 943200
+    },
+    "qib": {
+     "pct": 1.01,
+     "shares": 37800
+    },
+    "retail": {
+     "pct": 68.8,
+     "shares": 2580000
+    }
+   },
+   "uses": [
+    {
+     "cr": 21.0,
+     "use": "Loans"
+    },
+    {
+     "cr": 10.9,
+     "use": "Equipment"
+    },
+    {
+     "cr": 7.15,
+     "use": "Renovation"
+    },
+    {
+     "cr": 6.0,
+     "use": "Working Capital"
+    }
+   ]
+  }
+ },
+ "govindah-nutrition": {
+  "at": "2026-12-11T10:01+05:30",
+  "detail": {
+   "gmp_history": [
+    [
+     "2026-12-11",
+     10.0
+    ]
+   ],
    "reservation": {
     "bnii": {
      "pct": 15.88,
@@ -165,9 +227,13 @@
   }
  },
  "lalbaba-engineering": {
-  "at": "2026-12-11T04:01+05:30",
+  "at": "2026-12-11T10:01+05:30",
   "detail": {
    "gmp_history": [
+    [
+     "2026-12-11",
+     83.0
+    ],
     [
      "2026-12-10",
      72.0
@@ -204,217 +270,31 @@
    ]
   }
  },
- "mehta-hitech-industries": {
-  "at": "2026-12-11T09:31+05:30",
+ "meta-tech-ventures": {
+  "at": "2026-12-11T10:01+05:30",
   "detail": {
-   "gmp_history": [
-    [
-     "2026-12-10",
-     23.0
-    ],
-    [
-     "2026-12-09",
-     25.0
-    ],
-    [
-     "2026-12-08",
-     25.0
-    ],
-    [
-     "2026-12-07",
-     28.0
-    ],
-    [
-     "2026-12-05",
-     30.0
-    ],
-    [
-     "2026-12-04",
-     25.0
-    ],
-    [
-     "2026-12-03",
-     24.0
-    ]
-   ],
    "reservation": {
-    "anchor": {
-     "pct": 29.44,
-     "shares": 1882800
-    },
-    "bnii": {
-     "pct": 9.81,
-     "shares": 627600
-    },
-    "employee": {
-     "pct": 1.88,
-     "shares": 120000
+    "market_maker": {
+     "pct": 5.03,
+     "shares": 105600
     },
     "nii": {
-     "pct": 14.72,
-     "shares": 941400
-    },
-    "qib": {
-     "pct": 49.06,
-     "shares": 3138000
-    },
-    "qib_ex_anchor": {
-     "pct": 19.62,
-     "shares": 1255200
+     "pct": 47.45,
+     "shares": 996800
     },
     "retail": {
-     "pct": 34.34,
-     "shares": 2196600
-    },
-    "snii": {
-     "pct": 4.91,
-     "shares": 313800
+     "pct": 47.52,
+     "shares": 998400
     }
    },
-   "sub": {
-    "employee": 5.4,
-    "nii": 227.9,
-    "qib": 65.14,
-    "retail": 35.41,
-    "total": 83.03
-   },
-   "sub_at": "2026-12-10T17:23",
    "uses": [
     {
-     "cr": 75.0,
-     "use": "Facility"
+     "cr": 9.95,
+     "use": "Capital"
     },
     {
-     "cr": 30.0,
-     "use": "Working Capital"
-    }
-   ]
-  }
- },
- "milestone-gears": {
-  "at": "2026-12-11T09:16+05:30",
-  "detail": {
-   "gmp_history": [
-    [
-     "2026-12-10",
-     2.0
-    ],
-    [
-     "2026-12-07",
-     5.0
-    ],
-    [
-     "2026-12-05",
-     10.0
-    ],
-    [
-     "2026-12-04",
-     15.0
-    ]
-   ],
-   "reservation": {
-    "anchor": {
-     "pct": 30.0,
-     "shares": 21959460
-    },
-    "bnii": {
-     "pct": 10.0,
-     "shares": 4391892
-    },
-    "nii": {
-     "pct": 15.0,
-     "shares": 6587837
-    },
-    "qib": {
-     "pct": 50.0,
-     "shares": 21959460
-    },
-    "qib_ex_anchor": {
-     "pct": 20.0,
-     "shares": 8783787
-    },
-    "retail": {
-     "pct": 35.0,
-     "shares": 15371621
-    },
-    "snii": {
-     "pct": 5.0,
-     "shares": 2195945
-    }
-   },
-   "sub": {
-    "nii": 0.31,
-    "qib": 2.87,
-    "retail": 0.34,
-    "total": 1.06
-   },
-   "sub_at": "2026-12-10T17:24",
-   "uses": [
-    {
-     "cr": 375.0,
-     "use": "Debt"
-    },
-    {
-     "cr": 317.913,
-     "use": "Facility"
-    }
-   ]
-  }
- },
- "mother-agri-food": {
-  "at": "2026-12-11T09:16+05:30",
-  "detail": {
-   "gmp_history": [
-    [
-     "2026-12-05",
-     0.0
-    ]
-   ],
-   "reservation": {
-    "anchor": {
-     "pct": 28.17,
-     "shares": 1782000
-    },
-    "bnii": {
-     "pct": 9.67,
-     "shares": 612000
-    },
-    "nii": {
-     "pct": 14.51,
-     "shares": 918000
-    },
-    "qib": {
-     "pct": 47.08,
-     "shares": 2979000
-    },
-    "qib_ex_anchor": {
-     "pct": 18.92,
-     "shares": 1197000
-    },
-    "retail": {
-     "pct": 33.38,
-     "shares": 2112000
-    },
-    "snii": {
-     "pct": 4.84,
-     "shares": 306000
-    }
-   },
-   "sub": {
-    "nii": 7.15,
-    "qib": 1.8,
-    "retail": 3.24,
-    "total": 3.68
-   },
-   "sub_at": "2026-12-10T15:56",
-   "uses": [
-    {
-     "cr": 10.36,
-     "use": "Expansion"
-    },
-    {
-     "cr": 8.83,
-     "use": "Operations"
+     "cr": 1.39,
+     "use": "Corporate"
     }
    ]
   }
@@ -488,7 +368,7 @@
   }
  },
  "social-worth-technologies": {
-  "at": "2026-12-11T04:01+05:30",
+  "at": "2026-12-11T10:01+05:30",
   "detail": {
    "gmp_history": [
     [
