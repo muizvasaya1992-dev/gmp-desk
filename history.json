@@ -1,7 +1,7 @@
 {
  "year": 2026,
  "bse_as_of": "2026-12-04T10:42+05:30",
- "nse_as_of": "2026-12-11T00:01+05:30",
+ "nse_as_of": "2026-12-12T00:01+05:30",
  "rows": [
   {
    "name": "Appl Containers",
@@ -200,7 +200,7 @@
    "exchange": "SME",
    "live": true,
    "id": "acol",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-09",
    "close": "2026-12-11",
    "price": 106,
@@ -214,7 +214,7 @@
    "exchange": "SME",
    "live": true,
    "id": "veritasfin",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-09",
    "close": "2026-12-11",
    "price": 351,
@@ -228,7 +228,7 @@
    "exchange": "SME",
    "live": true,
    "id": "incrdfin",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-09",
    "close": "2026-12-11",
    "price": 130,
@@ -242,12 +242,11 @@
    "exchange": "BSE SME",
    "live": true,
    "id": "sobo-films-holdings",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-09",
    "close": "2026-12-11",
    "price": 81,
-   "price_low": null,
-   "unconfirmed": true
+   "price_low": null
   },
   {
    "name": "Mehta Hitech Industries",
@@ -369,11 +368,25 @@
    "exchange": "SME",
    "live": true,
    "id": "yogiraj",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-07",
    "close": "2026-12-09",
    "price": 81,
    "price_low": 81
+  },
+  {
+   "name": "Shree Balajee Tapes and Packaging",
+   "segment": "SME",
+   "symbol": "SBTAPES",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "listing": "2026-12-11",
+   "price": 114,
+   "price_low": 114,
+   "exchange": "NSE Emerge",
+   "live": true,
+   "id": "sbtapes",
+   "status": "listed"
   },
   {
    "name": "TMC Transformers (India)",
@@ -425,7 +438,7 @@
    "exchange": "SME",
    "live": true,
    "id": "aelncd4",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-09",
    "close": "2026-12-11",
    "price": 1000,
@@ -528,20 +541,6 @@
    "close": "2026-12-03",
    "price": 172,
    "price_low": 163
-  },
-  {
-   "name": "Shree Balajee Tapes and Packaging",
-   "segment": "SME",
-   "symbol": "SBTAPES",
-   "listing": null,
-   "exchange": "SME",
-   "live": true,
-   "id": "sbtapes",
-   "status": "closed",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "price": 114,
-   "price_low": 114
   },
   {
    "name": "Airpro Technology India",
@@ -6318,5 +6317,5 @@
    "status": "listed"
   }
  ],
- "generated_at": "2026-12-11T16:00+05:30"
+ "generated_at": "2026-12-12T00:01+05:30"
 }
