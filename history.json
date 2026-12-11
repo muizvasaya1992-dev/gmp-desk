@@ -418,20 +418,6 @@
    "price_low": 450
   },
   {
-   "name": "Shree Balajee Tapes and Packaging",
-   "segment": "SME",
-   "symbol": "SBTAPES",
-   "listing": "2026-12-11",
-   "exchange": "SME",
-   "live": true,
-   "id": "sbtapes",
-   "status": "listed",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "price": 114,
-   "price_low": 114
-  },
-  {
    "name": "Adani Enterprises",
    "segment": "SME",
    "symbol": "AELNCD4",
@@ -544,6 +530,20 @@
    "price_low": 163
   },
   {
+   "name": "Shree Balajee Tapes and Packaging",
+   "segment": "SME",
+   "symbol": "SBTAPES",
+   "listing": null,
+   "exchange": "SME",
+   "live": true,
+   "id": "sbtapes",
+   "status": "closed",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "price": 114,
+   "price_low": 114
+  },
+  {
    "name": "Airpro Technology India",
    "segment": "SME",
    "symbol": "AIRPRO",
@@ -654,20 +654,6 @@
    "status": "listed"
   },
   {
-   "name": "Mahanadi Coalfields",
-   "segment": "SME",
-   "symbol": "MAHACOAL",
-   "listing": "2026-11-27",
-   "exchange": "SME",
-   "live": true,
-   "id": "mahacoal",
-   "status": "listed",
-   "open": "2026-11-19",
-   "close": "2026-11-23",
-   "price": 136,
-   "price_low": 129
-  },
-  {
    "name": "Crystal Crop Protection",
    "segment": "MAIN",
    "symbol": null,
@@ -686,6 +672,20 @@
    "bse_url": "https://www.bseindia.com/stock-share-price/crystal-crop-protection-ltd/crystalcp/545031/",
    "id": "crystal-crop-protection",
    "status": "listed"
+  },
+  {
+   "name": "Mahanadi Coalfields",
+   "segment": "SME",
+   "symbol": "MAHACOAL",
+   "listing": null,
+   "exchange": "SME",
+   "live": true,
+   "id": "mahacoal",
+   "status": "closed",
+   "open": "2026-11-19",
+   "close": "2026-11-23",
+   "price": 136,
+   "price_low": 129
   },
   {
    "name": "Crystal Crop Protection",
@@ -6318,5 +6318,5 @@
    "status": "listed"
   }
  ],
- "generated_at": "2026-12-11T12:31+05:30"
+ "generated_at": "2026-12-11T16:00+05:30"
 }
