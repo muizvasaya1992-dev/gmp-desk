@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T08:31+05:30",
+  "generated_at": "2026-12-11T08:45+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-11T08:31+05:30",
+    "nse_ok_at": "2026-12-11T08:45+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -2159,14 +2159,14 @@
           "at": "2026-11-03T11:45"
         },
         {
-          "source": "Tracker B",
-          "gmp": 11,
-          "at": "2026-11-04T11:15"
-        },
-        {
           "source": "Tracker D",
           "gmp": 11.5,
           "at": "2026-11-04T11:19"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 11,
+          "at": "2026-11-04T11:15"
         },
         {
           "source": "Tracker C",
@@ -8703,7 +8703,7 @@
       },
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-11T08:25"
+        "at": "2026-12-11T08:45"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -9838,8 +9838,8 @@
       "gmp_sources": [
         {
           "source": "Tracker B",
-          "gmp": 22,
-          "at": "2026-12-11T06:15"
+          "gmp": 21,
+          "at": "2026-12-11T08:45"
         },
         {
           "source": "Tracker D",
@@ -9878,27 +9878,27 @@
         },
         {
           "date": "2026-12-11",
-          "gmp": 22
+          "gmp": 21
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 21,
       "gmp_high": 30,
       "exchange": "SME",
-      "gmp": 23,
-      "gmp_asof": "2026-12-11T06:15",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 9.58,
+      "gmp": 21,
+      "gmp_asof": "2026-12-11T08:45",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 8.75,
       "gmp_spread": {
-        "min": 22,
+        "min": 21,
         "max": 23,
-        "diff": 1,
+        "diff": 2,
         "n": 2,
-        "diff_pct_of_price": 0.42
+        "diff_pct_of_price": 0.83
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": -2,
+        "dir": "falling",
+        "change": -3,
         "days": 3,
         "since": "2026-12-09"
       },
@@ -10613,7 +10613,7 @@
         "total": 0.7
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-11T07:47",
+      "sub_asof": "2026-12-11T08:41",
       "registrar": "Integrated Registry Management Services Private Limited",
       "lead_managers": [
         "SVK Finvalue Advisors Private Limited"
@@ -13789,7 +13789,7 @@
       "sub_asof": "2026-12-10T19:05",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-11T08:31"
+        "at": "2026-12-11T08:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -13994,7 +13994,7 @@
         "total": 0.24
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-11T08:27",
+      "sub_asof": "2026-12-11T08:37",
       "gmp_sources": [
         {
           "source": "Tracker B",
