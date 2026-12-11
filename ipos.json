@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T09:31+05:30",
+  "generated_at": "2026-12-11T09:45+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-11T09:31+05:30",
+    "nse_ok_at": "2026-12-11T09:45+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -8681,7 +8681,7 @@
       },
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-11T09:25"
+        "at": "2026-12-11T09:45"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -9769,48 +9769,48 @@
         "ofs_cr": 0.0
       },
       "reservation_detail": {
-        "qib": {
-          "shares": 3138000,
-          "pct": 49.06
-        },
         "anchor": {
-          "shares": 1882800,
-          "pct": 29.44
-        },
-        "qib_ex_anchor": {
-          "shares": 1255200,
-          "pct": 19.62
-        },
-        "nii": {
-          "shares": 941400,
-          "pct": 14.72
+          "pct": 29.44,
+          "shares": 1882800
         },
         "bnii": {
-          "shares": 627600,
-          "pct": 9.81
-        },
-        "snii": {
-          "shares": 313800,
-          "pct": 4.91
-        },
-        "retail": {
-          "shares": 2196600,
-          "pct": 34.34
+          "pct": 9.81,
+          "shares": 627600
         },
         "employee": {
-          "shares": 120000,
-          "pct": 1.88
+          "pct": 1.88,
+          "shares": 120000
+        },
+        "nii": {
+          "pct": 14.72,
+          "shares": 941400
+        },
+        "qib": {
+          "pct": 49.06,
+          "shares": 3138000
+        },
+        "qib_ex_anchor": {
+          "pct": 19.62,
+          "shares": 1255200
+        },
+        "retail": {
+          "pct": 34.34,
+          "shares": 2196600
+        },
+        "snii": {
+          "pct": 4.91,
+          "shares": 313800
         }
       },
       "anchor_shares": 1882800,
       "uses": [
         {
-          "use": "Facility",
-          "cr": 75.0
+          "cr": 75.0,
+          "use": "Facility"
         },
         {
-          "use": "Working Capital",
-          "cr": 30.0
+          "cr": 30.0,
+          "use": "Working Capital"
         }
       ],
       "gmp_sources": [
@@ -10591,7 +10591,7 @@
         "total": 0.71
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-11T09:25",
+      "sub_asof": "2026-12-11T09:45",
       "registrar": "Integrated Registry Management Services Private Limited",
       "lead_managers": [
         "SVK Finvalue Advisors Private Limited"
@@ -10625,8 +10625,8 @@
       "tracker_rating": 1,
       "reservation_detail": {
         "qib": {
-          "pct": 20.0,
-          "shares": 986400
+          "shares": 986400,
+          "pct": 20.0
         }
       },
       "reservation": {
@@ -10634,20 +10634,20 @@
       },
       "uses": [
         {
-          "cr": 26.25,
-          "use": "Operations"
+          "use": "Operations",
+          "cr": 26.25
         },
         {
-          "cr": 4.22,
-          "use": "Machinery"
+          "use": "Machinery",
+          "cr": 4.22
         },
         {
-          "cr": 2.1,
-          "use": "Expansion"
+          "use": "Expansion",
+          "cr": 2.1
         },
         {
-          "cr": 0.62,
-          "use": "Technology"
+          "use": "Technology",
+          "cr": 0.62
         }
       ],
       "lot_basis": "tracker",
@@ -10950,40 +10950,40 @@
       },
       "tracker_rating": 1,
       "reservation_detail": {
-        "anchor": {
-          "pct": 30.0,
-          "shares": 10115997
-        },
-        "bnii": {
-          "pct": 10.0,
-          "shares": 3371999
-        },
-        "nii": {
-          "pct": 15.0,
-          "shares": 5057998
-        },
         "qib": {
-          "pct": 50.0,
-          "shares": 16859995
+          "shares": 16859995,
+          "pct": 50.0
+        },
+        "anchor": {
+          "shares": 10115997,
+          "pct": 30.0
         },
         "qib_ex_anchor": {
-          "pct": 20.0,
-          "shares": 6743998
+          "shares": 6743998,
+          "pct": 20.0
         },
-        "retail": {
-          "pct": 35.0,
-          "shares": 11801996
+        "nii": {
+          "shares": 5057998,
+          "pct": 15.0
+        },
+        "bnii": {
+          "shares": 3371999,
+          "pct": 10.0
         },
         "snii": {
-          "pct": 5.0,
-          "shares": 1685999
+          "shares": 1685999,
+          "pct": 5.0
+        },
+        "retail": {
+          "shares": 11801996,
+          "pct": 35.0
         }
       },
       "anchor_shares": 10115997,
       "uses": [
         {
-          "cr": 900.0,
-          "use": "Capital"
+          "use": "Capital",
+          "cr": 900.0
         }
       ],
       "gmp_sources": [
@@ -11554,8 +11554,8 @@
       "tracker_rating": 1,
       "uses": [
         {
-          "cr": 1250.0,
-          "use": "Subsidiary"
+          "use": "Subsidiary",
+          "cr": 1250.0
         }
       ],
       "gmp_sources": [
@@ -13773,7 +13773,7 @@
       "sub_asof": "2026-12-10T19:05",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-11T09:31"
+        "at": "2026-12-11T09:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -13964,12 +13964,12 @@
       "tracker_rating": 3,
       "uses": [
         {
-          "use": "Capital",
-          "cr": 20.0
+          "cr": 20.0,
+          "use": "Capital"
         },
         {
-          "use": "Other",
-          "cr": 4.0
+          "cr": 4.0,
+          "use": "Other"
         }
       ],
       "sub": {
@@ -13978,7 +13978,7 @@
         "total": 0.24
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-11T09:29",
+      "sub_asof": "2026-12-11T09:45",
       "gmp_sources": [
         {
           "source": "Tracker B",
@@ -14042,28 +14042,22 @@
       "unconfirmed": true
     },
     {
-      "id": "svatantra-microfin",
-      "name": "Svatantra Microfin",
-      "segment": "MAIN",
-      "price": 110,
-      "price_low": null,
-      "lot": 136,
-      "size_cr": 2116.21,
-      "open": "2026-12-16",
-      "close": "2026-12-18",
       "boa": "2026-12-21",
-      "listing": "2026-12-23",
-      "anchor": null,
-      "rating": null,
-      "sub": null,
-      "updated_on": "2026-12-11T09:31+05:30",
+      "close": "2026-12-18",
       "from_peers": true,
+      "id": "svatantra-microfin",
+      "listing": "2026-12-23",
+      "lot": 136,
+      "name": "Svatantra Microfin",
+      "open": "2026-12-16",
+      "price": 110,
+      "segment": "MAIN",
+      "size_cr": 2116.21,
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
         "at": "2026-12-11T08:36"
       },
-      "lot_basis": "tracker",
       "gmp_sources": [],
       "gmp_history": [],
       "gmp": null,
