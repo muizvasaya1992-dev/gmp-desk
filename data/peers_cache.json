@@ -1086,7 +1086,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-13T02:45+05:30",
+  "fetched_at": "2026-12-13T03:01+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1971,7 +1971,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-13T02:45+05:30",
+  "fetched_at": "2026-12-13T03:01+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -2721,43 +2721,43 @@
     "live": true,
     "detail": {
      "reservation": {
-      "bnii": {
-       "pct": 28.47,
-       "shares": 1137600
-      },
-      "market_maker": {
-       "pct": 5.11,
-       "shares": 204000
-      },
-      "nii": {
-       "pct": 42.7,
-       "shares": 1706400
-      },
       "qib": {
-       "pct": 9.49,
-       "shares": 379200
+       "shares": 379200,
+       "pct": 9.49
       },
       "qib_ex_anchor": {
-       "pct": 9.49,
-       "shares": 379200
+       "shares": 379200,
+       "pct": 9.49
       },
-      "retail": {
-       "pct": 42.7,
-       "shares": 1706400
+      "nii": {
+       "shares": 1706400,
+       "pct": 42.7
+      },
+      "bnii": {
+       "shares": 1137600,
+       "pct": 28.47
       },
       "snii": {
-       "pct": 14.23,
-       "shares": 568800
+       "shares": 568800,
+       "pct": 14.23
+      },
+      "retail": {
+       "shares": 1706400,
+       "pct": 42.7
+      },
+      "market_maker": {
+       "shares": 204000,
+       "pct": 5.11
       }
      },
      "uses": [
       {
-       "cr": 16.0,
-       "use": "Debt"
+       "use": "Debt",
+       "cr": 16.0
       },
       {
-       "cr": 15.5,
-       "use": "Operations"
+       "use": "Operations",
+       "cr": 15.5
       }
      ]
     }
