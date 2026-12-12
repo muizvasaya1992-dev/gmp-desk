@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T06:15+05:30",
+  "generated_at": "2026-12-12T06:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-12T06:15+05:30",
+    "nse_ok_at": "2026-12-12T06:31+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -2672,11 +2672,6 @@
           "source": "Public trackers",
           "gmp": 14,
           "at": "2026-11-23T14:15"
-        },
-        {
-          "source": "Tracker D",
-          "gmp": 17,
-          "at": "2026-11-26T11:37"
         }
       ],
       "gmp_history": [
@@ -2705,17 +2700,10 @@
       "gmp_low": 13,
       "gmp_high": 19,
       "exchange": "SME",
-      "gmp": 17,
-      "gmp_asof": "2026-11-26T11:37",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 6.25,
-      "gmp_spread": {
-        "min": 14,
-        "max": 17,
-        "diff": 3,
-        "n": 2,
-        "diff_pct_of_price": 1.1
-      },
+      "gmp": 14,
+      "gmp_asof": "2026-11-23T14:15",
+      "gmp_source_latest": "Public trackers",
+      "gmp_pct": 5.15,
       "gmp_trend": {
         "dir": "falling",
         "change": -5,
@@ -2725,10 +2713,10 @@
       "status": "closed",
       "news": [
         {
-          "title": "Crystal Crop Protection IPO: margins up, returns waiting",
-          "url": "https://www.valueresearchonline.com/stories/230242/crystal-crop-protection-ipo-review/",
+          "date": "2026-11-18",
           "source": "valueresearchonline.com",
-          "date": "2026-11-18"
+          "title": "Crystal Crop Protection IPO: margins up, returns waiting",
+          "url": "https://www.valueresearchonline.com/stories/230242/crystal-crop-protection-ipo-review/"
         }
       ],
       "unconfirmed": false
@@ -2783,11 +2771,6 @@
           "at": "2026-11-23T17:00"
         },
         {
-          "source": "Tracker D",
-          "gmp": 24,
-          "at": "2026-11-27T10:44"
-        },
-        {
           "source": "Tracker B",
           "gmp": 23,
           "at": "2026-11-27T10:45"
@@ -2796,6 +2779,11 @@
           "source": "Tracker C",
           "gmp": 23,
           "at": "2026-11-27T09:37"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 24,
+          "at": "2026-11-27T10:44"
         }
       ],
       "gmp_history": [
@@ -3189,11 +3177,6 @@
           "at": "2026-11-23T17:00"
         },
         {
-          "source": "Tracker D",
-          "gmp": 0.7,
-          "at": "2026-11-27T10:44"
-        },
-        {
           "source": "Tracker B",
           "gmp": 0.7,
           "at": "2026-11-27T10:45"
@@ -3202,6 +3185,11 @@
           "source": "Tracker C",
           "gmp": 0.7,
           "at": "2026-11-27T09:37"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 0.7,
+          "at": "2026-11-27T10:44"
         }
       ],
       "gmp_history": [
@@ -3299,11 +3287,6 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 1,
-          "at": "2026-11-30T15:11"
-        },
-        {
           "source": "Tracker B",
           "gmp": 1,
           "at": "2026-12-02T13:01"
@@ -3312,6 +3295,11 @@
           "source": "Tracker C",
           "gmp": 1,
           "at": "2026-12-02T09:37"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 1,
+          "at": "2026-11-30T15:11"
         }
       ],
       "gmp_history": [
@@ -3338,7 +3326,7 @@
       ],
       "history_source": "Tracker B",
       "gmp_low": 1,
-      "gmp_high": 25,
+      "gmp_high": 6,
       "exchange": "SME",
       "gmp": 1,
       "gmp_asof": "2026-12-02T13:01",
@@ -3557,11 +3545,6 @@
           "at": "2026-11-23T14:15"
         },
         {
-          "source": "Tracker D",
-          "gmp": 1.75,
-          "at": "2026-11-30T15:11"
-        },
-        {
           "source": "Tracker B",
           "gmp": 1,
           "at": "2026-12-02T13:01"
@@ -3570,6 +3553,11 @@
           "source": "Tracker C",
           "gmp": 1.5,
           "at": "2026-12-03T09:37"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 1.75,
+          "at": "2026-11-30T15:11"
         }
       ],
       "gmp_history": [
@@ -3579,7 +3567,7 @@
         },
         {
           "date": "2026-11-27",
-          "gmp": 7
+          "gmp": 4
         },
         {
           "date": "2026-11-28",
@@ -3604,7 +3592,7 @@
       ],
       "history_source": "Tracker B",
       "gmp_low": 1,
-      "gmp_high": 16.5,
+      "gmp_high": 12,
       "exchange": "SME",
       "gmp": 1.5,
       "gmp_asof": "2026-12-03T09:37",
@@ -3668,14 +3656,14 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 1.5,
-          "at": "2026-12-01T13:04"
-        },
-        {
           "source": "Tracker C",
           "gmp": 1.5,
           "at": "2026-12-01T09:37"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 1.5,
+          "at": "2026-12-01T13:04"
         },
         {
           "source": "Tracker B",
@@ -3707,7 +3695,7 @@
       ],
       "history_source": "Tracker B",
       "gmp_low": 1,
-      "gmp_high": 4,
+      "gmp_high": 3,
       "exchange": "SME",
       "gmp": 1.5,
       "gmp_asof": "2026-12-01T13:04",
@@ -3774,14 +3762,14 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 26,
-          "at": "2026-12-02T13:04"
-        },
-        {
           "source": "Tracker C",
           "gmp": 13,
           "at": "2026-12-08T09:41"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 26,
+          "at": "2026-12-02T13:04"
         },
         {
           "source": "Tracker B",
@@ -4428,14 +4416,14 @@
           "at": "2026-11-23T14:00"
         },
         {
-          "source": "Tracker D",
-          "gmp": 35,
-          "at": "2026-12-02T13:04"
-        },
-        {
           "source": "Tracker C",
           "gmp": 13,
           "at": "2026-12-08T09:41"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 35,
+          "at": "2026-12-02T13:04"
         },
         {
           "source": "Tracker B",
@@ -8088,22 +8076,22 @@
       "status": "closed",
       "news": [
         {
+          "date": "2026-12-10",
+          "source": "Economic Times",
           "title": "Gujarat Victory Forging IPO allotment today: Check status online, subscription details, listing date",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/gujarat-victory-forging-ipo-allotment-today-check-status-online-subscription-details-listing-date/articleshow/136609013.cms",
-          "source": "Economic Times",
-          "date": "2026-12-10"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/gujarat-victory-forging-ipo-allotment-today-check-status-online-subscription-details-listing-date/articleshow/136609013.cms"
         },
         {
+          "date": "2026-12-09",
+          "source": "Economic Times",
           "title": "Gujarat Victory Forging IPO Day 3: Rs 281-crore issue subscribed 1.58 times, NIIs lead demand",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/gujarat-victory-forging-ipo-day-3-rs-281-crore-issue-subscribed-1-58-times-niis-lead-demand/articleshow/136582530.cms",
-          "source": "Economic Times",
-          "date": "2026-12-09"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/gujarat-victory-forging-ipo-day-3-rs-281-crore-issue-subscribed-1-58-times-niis-lead-demand/articleshow/136582530.cms"
         },
         {
-          "title": "Gujarat Victory Forging IPO Day 2: Rs 281-cr issue booked 95% so far, NII portion fully booked",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/gujarat-victory-forging-ipo-day-2-rs-281-cr-issue-booked-95-so-far-nii-portion-fully-booked/articleshow/136553378.cms",
+          "date": "2026-12-08",
           "source": "Economic Times",
-          "date": "2026-12-08"
+          "title": "Gujarat Victory Forging IPO Day 2: Rs 281-cr issue booked 95% so far, NII portion fully booked",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/gujarat-victory-forging-ipo-day-2-rs-281-cr-issue-booked-95-so-far-nii-portion-fully-booked/articleshow/136553378.cms"
         }
       ],
       "unconfirmed": false
@@ -8163,7 +8151,7 @@
         {
           "source": "Tracker C",
           "gmp": 2,
-          "at": "2026-12-11T23:37"
+          "at": "2026-12-12T06:02"
         },
         {
           "source": "Tracker D",
@@ -8177,14 +8165,6 @@
         }
       ],
       "gmp_history": [
-        {
-          "date": "2026-12-02",
-          "gmp": 3
-        },
-        {
-          "date": "2026-12-03",
-          "gmp": 3
-        },
         {
           "date": "2026-12-04",
           "gmp": 2
@@ -8212,9 +8192,17 @@
         {
           "date": "2026-12-10",
           "gmp": 3
+        },
+        {
+          "date": "2026-12-11",
+          "gmp": 2
+        },
+        {
+          "date": "2026-12-12",
+          "gmp": 2
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker C",
       "gmp_low": 2,
       "gmp_high": 3,
       "exchange": "SME",
@@ -8230,10 +8218,10 @@
         "diff_pct_of_price": 1.43
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": 0,
+        "dir": "falling",
+        "change": -1,
         "days": 3,
-        "since": "2026-12-08"
+        "since": "2026-12-10"
       },
       "status": "closed",
       "news": [
@@ -8353,7 +8341,7 @@
         {
           "source": "Tracker C",
           "gmp": 1,
-          "at": "2026-12-11T23:37"
+          "at": "2026-12-12T06:02"
         },
         {
           "source": "Tracker D",
@@ -8398,6 +8386,10 @@
         {
           "date": "2026-12-11",
           "gmp": 1
+        },
+        {
+          "date": "2026-12-12",
+          "gmp": 1
         }
       ],
       "history_source": "Tracker C",
@@ -8419,7 +8411,7 @@
         "dir": "steady",
         "change": 0,
         "days": 3,
-        "since": "2026-12-09"
+        "since": "2026-12-10"
       },
       "status": "listed",
       "unconfirmed": false
@@ -9444,22 +9436,22 @@
       "status": "closed",
       "news": [
         {
+          "date": "2026-12-11",
+          "source": "Economic Times",
           "title": "Mehta Hitech Industries, Milestone Gears IPO allotment today: How to check if you got shares on KFin Technologies, NSE and BSE",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mehta-hitech-industries-milestone-gears-ipo-allotment-today-how-to-check-if-you-got-shares-on-kfin-technologies-nse-and-bse/articleshow/136642511.cms",
-          "source": "Economic Times",
-          "date": "2026-12-11"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mehta-hitech-industries-milestone-gears-ipo-allotment-today-how-to-check-if-you-got-shares-on-kfin-technologies-nse-and-bse/articleshow/136642511.cms"
         },
         {
+          "date": "2026-12-10",
+          "source": "Economic Times",
           "title": "Milestone Gears IPO subscribed 1.01 times, Mehta Hitech Industries gets 82.93x bids. Check allotment dates and key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/milestone-gears-ipo-day-3-check-subscription-status-allotment-dates-and-key-details-about-the-issue/articleshow/136614059.cms",
-          "source": "Economic Times",
-          "date": "2026-12-10"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/milestone-gears-ipo-day-3-check-subscription-status-allotment-dates-and-key-details-about-the-issue/articleshow/136614059.cms"
         },
         {
-          "title": "Mehta Hitech Industries, Milestone Gears IPO Day 2: Check subscription status and key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mehta-hitech-industries-milestone-gears-ipo-day-2-check-subscription-status-and-key-details/articleshow/136588576.cms",
+          "date": "2026-12-09",
           "source": "Economic Times",
-          "date": "2026-12-09"
+          "title": "Mehta Hitech Industries, Milestone Gears IPO Day 2: Check subscription status and key details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mehta-hitech-industries-milestone-gears-ipo-day-2-check-subscription-status-and-key-details/articleshow/136588576.cms"
         }
       ],
       "unconfirmed": false
@@ -9982,7 +9974,7 @@
         {
           "source": "Tracker C",
           "gmp": 0.5,
-          "at": "2026-12-11T22:02"
+          "at": "2026-12-12T06:02"
         },
         {
           "source": "Tracker D",
@@ -10061,34 +10053,34 @@
       "status": "closed",
       "news": [
         {
+          "date": "2026-12-11",
+          "source": "Economic Times",
           "title": "Mehta Hitech Industries, Milestone Gears IPO allotment today: How to check if you got shares on KFin Technologies, NSE and BSE",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mehta-hitech-industries-milestone-gears-ipo-allotment-today-how-to-check-if-you-got-shares-on-kfin-technologies-nse-and-bse/articleshow/136642511.cms",
-          "source": "Economic Times",
-          "date": "2026-12-11"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mehta-hitech-industries-milestone-gears-ipo-allotment-today-how-to-check-if-you-got-shares-on-kfin-technologies-nse-and-bse/articleshow/136642511.cms"
         },
         {
+          "date": "2026-12-10",
+          "source": "Economic Times",
           "title": "Milestone Gears IPO subscribed 1.01 times, Mehta Hitech Industries gets 82.93x bids. Check allotment dates and key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/milestone-gears-ipo-day-3-check-subscription-status-allotment-dates-and-key-details-about-the-issue/articleshow/136614059.cms",
-          "source": "Economic Times",
-          "date": "2026-12-10"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/milestone-gears-ipo-day-3-check-subscription-status-allotment-dates-and-key-details-about-the-issue/articleshow/136614059.cms"
         },
         {
+          "date": "2026-12-09",
+          "source": "Economic Times",
           "title": "Mehta Hitech Industries, Milestone Gears IPO Day 2: Check subscription status and key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mehta-hitech-industries-milestone-gears-ipo-day-2-check-subscription-status-and-key-details/articleshow/136588576.cms",
-          "source": "Economic Times",
-          "date": "2026-12-09"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mehta-hitech-industries-milestone-gears-ipo-day-2-check-subscription-status-and-key-details/articleshow/136588576.cms"
         },
         {
+          "date": "2026-12-08",
+          "source": "Economic Times",
           "title": "Milestone Gears' Rs 975 crore IPO opens for subscription. Check price band and key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/milestone-gears-rs-975-crore-ipo-opens-today-check-price-band-financials-and-key-dates/articleshow/136546046.cms",
-          "source": "Economic Times",
-          "date": "2026-12-08"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/milestone-gears-rs-975-crore-ipo-opens-today-check-price-band-financials-and-key-dates/articleshow/136546046.cms"
         },
         {
-          "title": "Milestone Gears IPO: a better business at a full price",
-          "url": "https://www.valueresearchonline.com/stories/230462/milestone-gears-ipo-review/",
+          "date": "2026-12-07",
           "source": "valueresearchonline.com",
-          "date": "2026-12-07"
+          "title": "Milestone Gears IPO: a better business at a full price",
+          "url": "https://www.valueresearchonline.com/stories/230462/milestone-gears-ipo-review/"
         }
       ],
       "unconfirmed": false
@@ -10189,7 +10181,7 @@
         {
           "source": "Tracker C",
           "gmp": 0.5,
-          "at": "2026-12-11T23:37"
+          "at": "2026-12-12T06:02"
         }
       ],
       "gmp_history": [
@@ -10234,10 +10226,10 @@
       "status": "closed",
       "news": [
         {
-          "title": "Aditya Creative Ornaments IPO opens for subscription. Should you apply?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/aditya-creative-ornaments-ipo-opens-today-price-band-lot-size-key-dates-and-other-details/articleshow/136577845.cms",
+          "date": "2026-12-09",
           "source": "Economic Times",
-          "date": "2026-12-09"
+          "title": "Aditya Creative Ornaments IPO opens for subscription. Should you apply?",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/aditya-creative-ornaments-ipo-opens-today-price-band-lot-size-key-dates-and-other-details/articleshow/136577845.cms"
         }
       ],
       "unconfirmed": false
@@ -10814,40 +10806,40 @@
       "status": "closed",
       "news": [
         {
+          "date": "2026-12-11",
+          "source": "Economic Times",
           "title": "InCred Holdings, Veritas Finance, Social Worth Technologies IPO: Check subscription status, price band and brokerage views",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/incred-holdings-veritas-finance-social-worth-technologies-ipo-check-subscription-status-price-band-and-brokerage-views/articleshow/136653900.cms",
-          "source": "Economic Times",
-          "date": "2026-12-11"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/incred-holdings-veritas-finance-social-worth-technologies-ipo-check-subscription-status-price-band-and-brokerage-views/articleshow/136653900.cms"
         },
         {
-          "title": "InCred Holdings IPO subscription cross 4X, Veritas Finance sails through",
-          "url": "https://www.thehindubusinessline.com/markets/incred-holdings-ipo-subscribed-over-2x-veritas-finance-booked-73-so-far-on-final-day/article71803508.ece",
+          "date": "2026-12-11",
           "source": "BusinessLine",
-          "date": "2026-12-11"
+          "title": "InCred Holdings IPO subscription cross 4X, Veritas Finance sails through",
+          "url": "https://www.thehindubusinessline.com/markets/incred-holdings-ipo-subscribed-over-2x-veritas-finance-booked-73-so-far-on-final-day/article71803508.ece"
         },
         {
+          "date": "2026-12-10",
+          "source": "Economic Times",
           "title": "Veritas Finance, InCred Holdings IPOs Day 2: Check subscription status, price bands and brokerage views on the issues",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/veritas-finance-incred-holdings-ipos-day-2-check-subscription-status-price-bands-and-brokerage-views-on-the-issues/articleshow/136616161.cms",
-          "source": "Economic Times",
-          "date": "2026-12-10"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/veritas-finance-incred-holdings-ipos-day-2-check-subscription-status-price-bands-and-brokerage-views-on-the-issues/articleshow/136616161.cms"
         },
         {
+          "date": "2026-12-10",
+          "source": "Economic Times",
           "title": "Can Veritas Finance IPO deliver long-term growth for high-risk investors?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-veritas-finance-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136607936.cms",
-          "source": "Economic Times",
-          "date": "2026-12-10"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-veritas-finance-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136607936.cms"
         },
         {
+          "date": "2026-12-09",
+          "source": "Economic Times",
           "title": "Veritas Finance, InCred Holdings IPOs Day 1: Check subscription status, price bands and key details about the issues",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-ipo-day-1-rs-1494-cr-issue-booked-2-so-far-check-price-band-lot-size-and-key-details/articleshow/136585806.cms",
-          "source": "Economic Times",
-          "date": "2026-12-09"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-ipo-day-1-rs-1494-cr-issue-booked-2-so-far-check-price-band-lot-size-and-key-details/articleshow/136585806.cms"
         },
         {
-          "title": "Kedaara Capital-backed Veritas Finance IPO opens: Check price band, lot size, financials and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/kedaara-capital-backed-veritas-finance-ipo-opens-today-check-price-band-lot-size-financials-and-key-dates/articleshow/136578066.cms",
+          "date": "2026-12-09",
           "source": "Economic Times",
-          "date": "2026-12-09"
+          "title": "Kedaara Capital-backed Veritas Finance IPO opens: Check price band, lot size, financials and key dates",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/kedaara-capital-backed-veritas-finance-ipo-opens-today-check-price-band-lot-size-financials-and-key-dates/articleshow/136578066.cms"
         }
       ],
       "unconfirmed": false
@@ -11609,7 +11601,7 @@
         {
           "source": "Tracker C",
           "gmp": 0.85,
-          "at": "2026-12-11T23:37"
+          "at": "2026-12-12T06:02"
         },
         {
           "source": "Tracker B",
@@ -11684,40 +11676,40 @@
       "status": "closed",
       "news": [
         {
+          "date": "2026-12-11",
+          "source": "Economic Times",
           "title": "InCred Holdings, Veritas Finance, Social Worth Technologies IPO: Check subscription status, price band and brokerage views",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/incred-holdings-veritas-finance-social-worth-technologies-ipo-check-subscription-status-price-band-and-brokerage-views/articleshow/136653900.cms",
-          "source": "Economic Times",
-          "date": "2026-12-11"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/incred-holdings-veritas-finance-social-worth-technologies-ipo-check-subscription-status-price-band-and-brokerage-views/articleshow/136653900.cms"
         },
         {
-          "title": "InCred Holdings IPO subscription cross 4X, Veritas Finance sails through",
-          "url": "https://www.thehindubusinessline.com/markets/incred-holdings-ipo-subscribed-over-2x-veritas-finance-booked-73-so-far-on-final-day/article71803508.ece",
+          "date": "2026-12-11",
           "source": "BusinessLine",
-          "date": "2026-12-11"
+          "title": "InCred Holdings IPO subscription cross 4X, Veritas Finance sails through",
+          "url": "https://www.thehindubusinessline.com/markets/incred-holdings-ipo-subscribed-over-2x-veritas-finance-booked-73-so-far-on-final-day/article71803508.ece"
         },
         {
+          "date": "2026-12-10",
+          "source": "Economic Times",
           "title": "Veritas Finance, InCred Holdings IPOs Day 2: Check subscription status, price bands and brokerage views on the issues",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/veritas-finance-incred-holdings-ipos-day-2-check-subscription-status-price-bands-and-brokerage-views-on-the-issues/articleshow/136616161.cms",
-          "source": "Economic Times",
-          "date": "2026-12-10"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/veritas-finance-incred-holdings-ipos-day-2-check-subscription-status-price-bands-and-brokerage-views-on-the-issues/articleshow/136616161.cms"
         },
         {
+          "date": "2026-12-09",
+          "source": "Economic Times",
           "title": "Veritas Finance, InCred Holdings IPOs Day 1: Check subscription status, price bands and key details about the issues",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-ipo-day-1-rs-1494-cr-issue-booked-2-so-far-check-price-band-lot-size-and-key-details/articleshow/136585806.cms",
-          "source": "Economic Times",
-          "date": "2026-12-09"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-ipo-day-1-rs-1494-cr-issue-booked-2-so-far-check-price-band-lot-size-and-key-details/articleshow/136585806.cms"
         },
         {
+          "date": "2026-12-09",
+          "source": "Economic Times",
           "title": "KKR-backed InCred Holdings launches Rs 1,494 crore IPO. Should you apply?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-ipo-opens-today-should-you-apply-check-price-band-financials-and-brokerage-views/articleshow/136578440.cms",
-          "source": "Economic Times",
-          "date": "2026-12-09"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/kkr-backed-incred-holdings-ipo-opens-today-should-you-apply-check-price-band-financials-and-brokerage-views/articleshow/136578440.cms"
         },
         {
-          "title": "Can InCred Holdings IPO deliver long-term growth for high-risk investors?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-incred-holdings-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136576662.cms",
+          "date": "2026-12-09",
           "source": "Economic Times",
-          "date": "2026-12-09"
+          "title": "Can InCred Holdings IPO deliver long-term growth for high-risk investors?",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-incred-holdings-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136576662.cms"
         }
       ],
       "unconfirmed": false
@@ -12649,7 +12641,7 @@
         {
           "source": "Tracker C",
           "gmp": 4,
-          "at": "2026-12-11T21:02"
+          "at": "2026-12-12T06:02"
         },
         {
           "source": "Tracker B",
@@ -12712,16 +12704,16 @@
       "status": "open",
       "news": [
         {
-          "title": "InCred Holdings, Veritas Finance, Social Worth Technologies IPO: Check subscription status, price band and brokerage views",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/incred-holdings-veritas-finance-social-worth-technologies-ipo-check-subscription-status-price-band-and-brokerage-views/articleshow/136653900.cms",
+          "date": "2026-12-11",
           "source": "Economic Times",
-          "date": "2026-12-11"
+          "title": "InCred Holdings, Veritas Finance, Social Worth Technologies IPO: Check subscription status, price band and brokerage views",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/incred-holdings-veritas-finance-social-worth-technologies-ipo-check-subscription-status-price-band-and-brokerage-views/articleshow/136653900.cms"
         },
         {
-          "title": "Piramal Finance-backed Social Worth Technologies IPO opens today: Should you apply? Check price band, business overview and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/piramal-finance-backed-social-worth-technologies-ipo-opens-today-should-you-apply-check-price-band-business-overview-and-key-dates/articleshow/136609109.cms",
+          "date": "2026-12-10",
           "source": "Economic Times",
-          "date": "2026-12-10"
+          "title": "Piramal Finance-backed Social Worth Technologies IPO opens today: Should you apply? Check price band, business overview and key dates",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/piramal-finance-backed-social-worth-technologies-ipo-opens-today-should-you-apply-check-price-band-business-overview-and-key-dates/articleshow/136609109.cms"
         }
       ],
       "unconfirmed": false
@@ -12766,16 +12758,16 @@
       "status": "closed",
       "news": [
         {
-          "title": "Top 4 stocks to buy for up to 34% return: Jindal Stainless, Adani Energy Solutions, Astral, PNB Housing Finance",
-          "url": "https://www.livemint.com/market/stock-market-news/top-4-stocks-to-buy-for-up-to-34-return-jindal-stainless-adani-energy-solutions-astral-pnb-housing-finance-11796975155846.html",
+          "date": "2026-12-11",
           "source": "Mint",
-          "date": "2026-12-11"
+          "title": "Top 4 stocks to buy for up to 34% return: Jindal Stainless, Adani Energy Solutions, Astral, PNB Housing Finance",
+          "url": "https://www.livemint.com/market/stock-market-news/top-4-stocks-to-buy-for-up-to-34-return-jindal-stainless-adani-energy-solutions-astral-pnb-housing-finance-11796975155846.html"
         },
         {
-          "title": "Investors pile into Adani’s latest retail bond sale on first day",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms",
+          "date": "2026-12-09",
           "source": "Economic Times",
-          "date": "2026-12-09"
+          "title": "Investors pile into Adani’s latest retail bond sale on first day",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/investors-pile-into-adanis-latest-retail-bond-sale-on-first-day/articleshow/136590737.cms"
         }
       ],
       "unconfirmed": false
@@ -13405,7 +13397,7 @@
         {
           "source": "Tracker C",
           "gmp": 80,
-          "at": "2026-12-11T23:37"
+          "at": "2026-12-12T06:02"
         },
         {
           "source": "Tracker D",
@@ -13468,16 +13460,16 @@
       "status": "open",
       "news": [
         {
-          "title": "Lalbaba Engineering IPO: Rs 967-crore issue subscribed 77% so far on Day 2, NII and retail portions fully booked",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/lalbaba-engineering-ipo-rs-967-crore-issue-subscribed-77-so-far-on-day-2-nii-and-retail-portions-fully-booked/articleshow/136648973.cms",
+          "date": "2026-12-11",
           "source": "Economic Times",
-          "date": "2026-12-11"
+          "title": "Lalbaba Engineering IPO: Rs 967-crore issue subscribed 77% so far on Day 2, NII and retail portions fully booked",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/lalbaba-engineering-ipo-rs-967-crore-issue-subscribed-77-so-far-on-day-2-nii-and-retail-portions-fully-booked/articleshow/136648973.cms"
         },
         {
-          "title": "Lalbaba Engineering IPO opens for subscription. Should you apply or skip?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/lalbaba-engineering-ipo-opens-today-should-you-apply-check-price-band-lot-size-and-valuation/articleshow/136608976.cms",
+          "date": "2026-12-10",
           "source": "Economic Times",
-          "date": "2026-12-10"
+          "title": "Lalbaba Engineering IPO opens for subscription. Should you apply or skip?",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/lalbaba-engineering-ipo-opens-today-should-you-apply-check-price-band-lot-size-and-valuation/articleshow/136608976.cms"
         }
       ],
       "unconfirmed": false
@@ -13847,7 +13839,7 @@
         {
           "source": "Tracker C",
           "gmp": 50,
-          "at": "2026-12-11T22:02"
+          "at": "2026-12-12T06:02"
         },
         {
           "source": "Tracker D",
@@ -13906,40 +13898,40 @@
       "status": "open",
       "news": [
         {
+          "date": "2026-12-11",
+          "source": "Economic Times",
           "title": "Atomberg Technologies IPO Day 1: Issue fully booked within hours of opening; retail investors lead demand",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/atomberg-technologies-ipo-day-1-issue-fully-booked-within-hours-of-opening-retail-investors-lead-demand/articleshow/136648010.cms",
-          "source": "Economic Times",
-          "date": "2026-12-11"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/atomberg-technologies-ipo-day-1-issue-fully-booked-within-hours-of-opening-retail-investors-lead-demand/articleshow/136648010.cms"
         },
         {
+          "date": "2026-12-11",
+          "source": "Economic Times",
           "title": "Premium fan-maker Atomberg IPO goes live. All you need to know before subscribing",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/premium-fan-maker-atombergs-ipo-opens-today-should-you-apply-check-price-band-dates-business-overview-and-brokerage-views/articleshow/136642713.cms",
-          "source": "Economic Times",
-          "date": "2026-12-11"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/premium-fan-maker-atombergs-ipo-opens-today-should-you-apply-check-price-band-dates-business-overview-and-brokerage-views/articleshow/136642713.cms"
         },
         {
+          "date": "2026-12-11",
+          "source": "cnbctv18.com",
           "title": "Atomberg faces market share, profitability challenges as competition intensifies: HDFC Securities",
-          "url": "https://www.cnbctv18.com/videos/market/atomberg-market-share-profitability-challenges-competition-20052980.htm",
-          "source": "cnbctv18.com",
-          "date": "2026-12-11"
+          "url": "https://www.cnbctv18.com/videos/market/atomberg-market-share-profitability-challenges-competition-20052980.htm"
         },
         {
+          "date": "2026-12-11",
+          "source": "cnbctv18.com",
           "title": "Atomberg IPO: CEO says fan business profitable, kitchen segment to support future growth",
-          "url": "https://www.cnbctv18.com/market/atomberg-technologies-ipo-fan-business-profitable-kitchen-appliances-segment-future-growth-alpha-article-20052730.htm",
-          "source": "cnbctv18.com",
-          "date": "2026-12-11"
+          "url": "https://www.cnbctv18.com/market/atomberg-technologies-ipo-fan-business-profitable-kitchen-appliances-segment-future-growth-alpha-article-20052730.htm"
         },
         {
+          "date": "2026-12-11",
+          "source": "cnbctv18.com",
           "title": "Atomberg IPO: BLDC fan maker targets growth as it expands into kitchen appliances and B2B",
-          "url": "https://www.cnbctv18.com/videos/market/atomberg-technologies-ipo-profitability-bldc-fans-kitchen-appliances-growth-20052784.htm",
-          "source": "cnbctv18.com",
-          "date": "2026-12-11"
+          "url": "https://www.cnbctv18.com/videos/market/atomberg-technologies-ipo-profitability-bldc-fans-kitchen-appliances-growth-20052784.htm"
         },
         {
-          "title": "Atomberg Technologies ₹1,330 crore IPO opens for subscription: Should you bid?",
-          "url": "https://www.cnbctv18.com/market/atomberg-technologies-ipo-opens-for-subscription-should-you-bid-check-gmp-price-band-key-details-20052607.htm",
+          "date": "2026-12-11",
           "source": "cnbctv18.com",
-          "date": "2026-12-11"
+          "title": "Atomberg Technologies ₹1,330 crore IPO opens for subscription: Should you bid?",
+          "url": "https://www.cnbctv18.com/market/atomberg-technologies-ipo-opens-for-subscription-should-you-bid-check-gmp-price-band-key-details-20052607.htm"
         }
       ],
       "unconfirmed": false
@@ -13974,7 +13966,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-11T23:34"
+        "at": "2026-12-12T05:56"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -14022,7 +14014,7 @@
       "sector": "Consumer Electronics",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-12T06:15"
+        "at": "2026-12-12T06:31"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -14346,7 +14338,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-11T23:32"
+        "at": "2026-12-12T05:55"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -14355,10 +14347,10 @@
       "status": "upcoming",
       "news": [
         {
-          "title": "APPL Containers' ₹307-cr IPO to open on Dec 17",
-          "url": "https://www.thehindubusinessline.com/markets/appl-containers-307-cr-ipo-to-open-on-dec-17/article71802759.ece",
+          "date": "2026-12-11",
           "source": "BusinessLine",
-          "date": "2026-12-11"
+          "title": "APPL Containers' ₹307-cr IPO to open on Dec 17",
+          "url": "https://www.thehindubusinessline.com/markets/appl-containers-307-cr-ipo-to-open-on-dec-17/article71802759.ece"
         }
       ],
       "unconfirmed": true
@@ -14439,7 +14431,7 @@
         {
           "source": "Tracker C",
           "gmp": 20,
-          "at": "2026-12-11T23:37"
+          "at": "2026-12-12T06:02"
         },
         {
           "source": "Tracker B",
@@ -14454,6 +14446,10 @@
       ],
       "gmp_history": [
         {
+          "date": "2026-12-10",
+          "gmp": 10
+        },
+        {
           "date": "2026-12-11",
           "gmp": 20
         },
@@ -14462,7 +14458,7 @@
           "gmp": 20
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker C",
       "gmp_low": 10,
       "gmp_high": 20,
       "gmp": 20,
@@ -14477,18 +14473,18 @@
         "diff_pct_of_price": 3.09
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": 0,
-        "days": 2,
-        "since": "2026-12-11"
+        "dir": "rising",
+        "change": 10,
+        "days": 3,
+        "since": "2026-12-10"
       },
       "status": "open",
       "news": [
         {
-          "title": "Govindah Nutrition IPO opens: Price band, lot size, key dates and other details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/govindah-nutrition-ipo-opens-today-price-band-lot-size-key-dates-and-other-details/articleshow/136642488.cms",
+          "date": "2026-12-11",
           "source": "Economic Times",
-          "date": "2026-12-11"
+          "title": "Govindah Nutrition IPO opens: Price band, lot size, key dates and other details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/govindah-nutrition-ipo-opens-today-price-band-lot-size-key-dates-and-other-details/articleshow/136642488.cms"
         }
       ],
       "unconfirmed": true
@@ -14515,7 +14511,7 @@
         {
           "source": "Tracker C",
           "gmp": 0.5,
-          "at": "2026-12-11T23:37"
+          "at": "2026-12-12T06:02"
         },
         {
           "source": "Tracker D",
@@ -14555,13 +14551,17 @@
         {
           "date": "2026-12-11",
           "gmp": 0.5
+        },
+        {
+          "date": "2026-12-12",
+          "gmp": 0.5
         }
       ],
       "history_source": "Tracker C",
       "gmp_low": 0.5,
       "gmp_high": 21,
       "gmp": 0.5,
-      "gmp_asof": "2026-12-11T23:37",
+      "gmp_asof": "2026-12-12T06:02",
       "gmp_source_latest": "Tracker C",
       "gmp_pct": 0.33,
       "gmp_spread": {
@@ -14575,27 +14575,27 @@
         "dir": "steady",
         "change": 0.0,
         "days": 3,
-        "since": "2026-12-09"
+        "since": "2026-12-10"
       },
       "status": "closed",
       "news": [
         {
+          "date": "2026-12-10",
+          "source": "Economic Times",
           "title": "Gujarat Victory Forging IPO allotment today: Check status online, subscription details, listing date",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/gujarat-victory-forging-ipo-allotment-today-check-status-online-subscription-details-listing-date/articleshow/136609013.cms",
-          "source": "Economic Times",
-          "date": "2026-12-10"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/gujarat-victory-forging-ipo-allotment-today-check-status-online-subscription-details-listing-date/articleshow/136609013.cms"
         },
         {
+          "date": "2026-12-09",
+          "source": "Economic Times",
           "title": "Gujarat Victory Forging IPO Day 3: Rs 281-crore issue subscribed 1.58 times, NIIs lead demand",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/gujarat-victory-forging-ipo-day-3-rs-281-crore-issue-subscribed-1-58-times-niis-lead-demand/articleshow/136582530.cms",
-          "source": "Economic Times",
-          "date": "2026-12-09"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/gujarat-victory-forging-ipo-day-3-rs-281-crore-issue-subscribed-1-58-times-niis-lead-demand/articleshow/136582530.cms"
         },
         {
-          "title": "Gujarat Victory Forging IPO Day 2: Rs 281-cr issue booked 95% so far, NII portion fully booked",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/gujarat-victory-forging-ipo-day-2-rs-281-cr-issue-booked-95-so-far-nii-portion-fully-booked/articleshow/136553378.cms",
+          "date": "2026-12-08",
           "source": "Economic Times",
-          "date": "2026-12-08"
+          "title": "Gujarat Victory Forging IPO Day 2: Rs 281-cr issue booked 95% so far, NII portion fully booked",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/gujarat-victory-forging-ipo-day-2-rs-281-cr-issue-booked-95-so-far-nii-portion-fully-booked/articleshow/136553378.cms"
         }
       ],
       "unconfirmed": false
@@ -14622,7 +14622,7 @@
         {
           "source": "Tracker C",
           "gmp": 24,
-          "at": "2026-12-11T23:37"
+          "at": "2026-12-12T06:02"
         }
       ],
       "gmp_history": [
@@ -14657,40 +14657,44 @@
         {
           "date": "2026-12-11",
           "gmp": 24
+        },
+        {
+          "date": "2026-12-12",
+          "gmp": 24
         }
       ],
       "history_source": "Tracker C",
       "gmp_low": 19,
       "gmp_high": 30,
       "gmp": 24,
-      "gmp_asof": "2026-12-11T23:37",
+      "gmp_asof": "2026-12-12T06:02",
       "gmp_source_latest": "Tracker C",
       "gmp_pct": 10.0,
       "gmp_trend": {
-        "dir": "steady",
-        "change": 0,
+        "dir": "rising",
+        "change": 3,
         "days": 3,
-        "since": "2026-12-09"
+        "since": "2026-12-10"
       },
       "status": "closed",
       "news": [
         {
+          "date": "2026-12-11",
+          "source": "Economic Times",
           "title": "Mehta Hitech Industries, Milestone Gears IPO allotment today: How to check if you got shares on KFin Technologies, NSE and BSE",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mehta-hitech-industries-milestone-gears-ipo-allotment-today-how-to-check-if-you-got-shares-on-kfin-technologies-nse-and-bse/articleshow/136642511.cms",
-          "source": "Economic Times",
-          "date": "2026-12-11"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mehta-hitech-industries-milestone-gears-ipo-allotment-today-how-to-check-if-you-got-shares-on-kfin-technologies-nse-and-bse/articleshow/136642511.cms"
         },
         {
+          "date": "2026-12-10",
+          "source": "Economic Times",
           "title": "Milestone Gears IPO subscribed 1.01 times, Mehta Hitech Industries gets 82.93x bids. Check allotment dates and key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/milestone-gears-ipo-day-3-check-subscription-status-allotment-dates-and-key-details-about-the-issue/articleshow/136614059.cms",
-          "source": "Economic Times",
-          "date": "2026-12-10"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/milestone-gears-ipo-day-3-check-subscription-status-allotment-dates-and-key-details-about-the-issue/articleshow/136614059.cms"
         },
         {
-          "title": "Mehta Hitech Industries, Milestone Gears IPO Day 2: Check subscription status and key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mehta-hitech-industries-milestone-gears-ipo-day-2-check-subscription-status-and-key-details/articleshow/136588576.cms",
+          "date": "2026-12-09",
           "source": "Economic Times",
-          "date": "2026-12-09"
+          "title": "Mehta Hitech Industries, Milestone Gears IPO Day 2: Check subscription status and key details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mehta-hitech-industries-milestone-gears-ipo-day-2-check-subscription-status-and-key-details/articleshow/136588576.cms"
         }
       ],
       "unconfirmed": false
@@ -14711,7 +14715,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-11T23:36"
+        "at": "2026-12-12T05:54"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -14748,14 +14752,14 @@
       "sub_asof": null,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 20,
-          "at": "2026-12-05T06:15"
-        },
-        {
           "source": "Tracker C",
           "gmp": 12.75,
           "at": "2026-12-09T07:02"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 20,
+          "at": "2026-12-05T06:15"
         },
         {
           "source": "Tracker B",
@@ -14886,7 +14890,7 @@
       "sub_asof": "2026-12-10T19:05",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-12T06:10"
+        "at": "2026-12-12T06:25"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -14936,7 +14940,7 @@
         {
           "source": "Tracker C",
           "gmp": 0.45,
-          "at": "2026-12-11T22:00"
+          "at": "2026-12-12T06:02"
         },
         {
           "source": "Tracker D",
@@ -14964,6 +14968,10 @@
         {
           "date": "2026-12-11",
           "gmp": 0.45
+        },
+        {
+          "date": "2026-12-12",
+          "gmp": 0.45
         }
       ],
       "history_source": "Tracker C",
@@ -14981,48 +14989,48 @@
         "diff_pct_of_price": 0.77
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": -0.05,
+        "dir": "falling",
+        "change": -0.15,
         "days": 3,
-        "since": "2026-12-09"
+        "since": "2026-12-10"
       },
       "status": "open",
       "news": [
         {
+          "date": "2026-12-11",
+          "source": "Economic Times",
           "title": "OYO IPO booked 40% as QIBs drive demand on Day 1. Check key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-ipo-opens-today-should-you-subscribe-check-price-band-valuation-key-dates-and-brokerage-views/articleshow/136641097.cms",
-          "source": "Economic Times",
-          "date": "2026-12-11"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-ipo-opens-today-should-you-subscribe-check-price-band-valuation-key-dates-and-brokerage-views/articleshow/136641097.cms"
         },
         {
+          "date": "2026-12-11",
+          "source": "Economic Times",
           "title": "Oyo IPO: Should investors bet on its improving profitability?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-ipo-should-investors-bet-on-its-improving-profitability/articleshow/136639322.cms",
-          "source": "Economic Times",
-          "date": "2026-12-11"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-ipo-should-investors-bet-on-its-improving-profitability/articleshow/136639322.cms"
         },
         {
+          "date": "2026-12-11",
+          "source": "Economic Times",
           "title": "OYO IPO Live Updates: OYO's Rs 3,350 crore IPO booked 40% on Day 1. Check price band, valuation and other key details",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-allotment-status-live-updates-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136641894.cms",
-          "source": "Economic Times",
-          "date": "2026-12-11"
+          "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/oyo-ipo-allotment-status-live-updates-prism-oyo-ipo-subscription-price-band-listing-date-etmarkets-latest-news/liveblog/136641894.cms"
         },
         {
-          "title": "OYO parent PRISM's IPO gets subscribed 40% on day 1",
-          "url": "https://www.cnbctv18.com/market/oyo-parent-prisms-ipo-gets-subscribed-40-on-day-1-20053078.htm",
+          "date": "2026-12-11",
           "source": "cnbctv18.com",
-          "date": "2026-12-11"
+          "title": "OYO parent PRISM's IPO gets subscribed 40% on day 1",
+          "url": "https://www.cnbctv18.com/market/oyo-parent-prisms-ipo-gets-subscribed-40-on-day-1-20053078.htm"
         },
         {
+          "date": "2026-12-11",
+          "source": "BusinessLine",
           "title": "OYO IPO opens: Should investors subscribe to PRISM’s ₹3,350 crore issue?",
-          "url": "https://www.thehindubusinessline.com/markets/stock-markets/oyo-ipo-opens-should-investors-subscribe-to-prisms-3350-crore-issue/article71802752.ece",
-          "source": "BusinessLine",
-          "date": "2026-12-11"
+          "url": "https://www.thehindubusinessline.com/markets/stock-markets/oyo-ipo-opens-should-investors-subscribe-to-prisms-3350-crore-issue/article71802752.ece"
         },
         {
-          "title": "SoftBank-backed Oyo's parent draws LIC, Singapore government in $162-million IPO anchor book",
-          "url": "https://www.thehindubusinessline.com/markets/softbank-backed-oyos-parent-draws-lic-singapore-government-in-162-million-ipo-anchor-book/article71802595.ece",
+          "date": "2026-12-11",
           "source": "BusinessLine",
-          "date": "2026-12-11"
+          "title": "SoftBank-backed Oyo's parent draws LIC, Singapore government in $162-million IPO anchor book",
+          "url": "https://www.thehindubusinessline.com/markets/softbank-backed-oyos-parent-draws-lic-singapore-government-in-162-million-ipo-anchor-book/article71802595.ece"
         }
       ],
       "unconfirmed": true
@@ -15090,7 +15098,7 @@
       "sector": "Paper and Paper Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-12T06:15"
+        "at": "2026-12-12T06:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -15146,12 +15154,16 @@
         {
           "source": "Tracker C",
           "gmp": 10,
-          "at": "2026-12-11T23:37"
+          "at": "2026-12-12T06:02"
         }
       ],
       "gmp_history": [
         {
           "date": "2026-12-11",
+          "gmp": 10
+        },
+        {
+          "date": "2026-12-12",
           "gmp": 10
         }
       ],
@@ -15159,16 +15171,22 @@
       "gmp_low": 6,
       "gmp_high": 10,
       "gmp": 10,
-      "gmp_asof": "2026-12-11T23:37",
+      "gmp_asof": "2026-12-12T06:02",
       "gmp_source_latest": "Tracker C",
       "gmp_pct": 13.89,
+      "gmp_trend": {
+        "dir": "steady",
+        "change": 0,
+        "days": 2,
+        "since": "2026-12-11"
+      },
       "status": "upcoming",
       "news": [
         {
-          "title": "Sillverton Industries announces price band for Rs 425 crore IPO. Check all details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sillverton-industries-announces-price-band-for-rs-425-crore-ipo-check-all-details/articleshow/136650902.cms",
+          "date": "2026-12-11",
           "source": "Economic Times",
-          "date": "2026-12-11"
+          "title": "Sillverton Industries announces price band for Rs 425 crore IPO. Check all details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sillverton-industries-announces-price-band-for-rs-425-crore-ipo-check-all-details/articleshow/136650902.cms"
         }
       ],
       "unconfirmed": true
@@ -15226,7 +15244,7 @@
         {
           "source": "Tracker C",
           "gmp": 1,
-          "at": "2026-12-11T23:37"
+          "at": "2026-12-12T06:02"
         },
         {
           "source": "Tracker D",
@@ -15275,10 +15293,10 @@
       "status": "closed",
       "news": [
         {
-          "title": "Sobo Films Holdings IPO opens for subscription. Check price band, other details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sobo-films-holdings-ipo-opens-today-check-issue-size-price-lot-size-investment-amount-and-other-details/articleshow/136578021.cms",
+          "date": "2026-12-09",
           "source": "Economic Times",
-          "date": "2026-12-09"
+          "title": "Sobo Films Holdings IPO opens for subscription. Check price band, other details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sobo-films-holdings-ipo-opens-today-check-issue-size-price-lot-size-investment-amount-and-other-details/articleshow/136578021.cms"
         }
       ],
       "unconfirmed": false
@@ -15300,12 +15318,16 @@
         {
           "source": "Tracker C",
           "gmp": 6,
-          "at": "2026-12-11T23:37"
+          "at": "2026-12-12T06:02"
         }
       ],
       "gmp_history": [
         {
           "date": "2026-12-11",
+          "gmp": 6
+        },
+        {
+          "date": "2026-12-12",
           "gmp": 6
         }
       ],
@@ -15313,34 +15335,40 @@
       "gmp_low": 6,
       "gmp_high": 6,
       "gmp": 6,
-      "gmp_asof": "2026-12-11T23:37",
+      "gmp_asof": "2026-12-12T06:02",
       "gmp_source_latest": "Tracker C",
       "gmp_pct": 5.45,
+      "gmp_trend": {
+        "dir": "steady",
+        "change": 0,
+        "days": 2,
+        "since": "2026-12-11"
+      },
       "status": "upcoming",
       "news": [
         {
-          "title": "Ananya Birla’s Svatantra Microfin fixes IPO price band for Rs 2,115 crore offer. Check all important details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ananya-birlas-svatantra-microfin-fixes-ipo-price-band-for-rs-2115-crore-offer-check-all-important-details/articleshow/136640744.cms",
+          "date": "2026-12-11",
           "source": "Economic Times",
-          "date": "2026-12-11"
+          "title": "Ananya Birla’s Svatantra Microfin fixes IPO price band for Rs 2,115 crore offer. Check all important details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ananya-birlas-svatantra-microfin-fixes-ipo-price-band-for-rs-2115-crore-offer-check-all-important-details/articleshow/136640744.cms"
         },
         {
-          "title": "Norges, IFC and others queue up for Svatantra Microfin’s ₹650-crore anchor book",
-          "url": "https://www.livemint.com/market/ipo/norges-ifc-and-others-queue-up-for-svatantra-microfin-s-650-crore-anchor-book-11796975555973.html",
+          "date": "2026-12-11",
           "source": "Mint",
-          "date": "2026-12-11"
+          "title": "Norges, IFC and others queue up for Svatantra Microfin’s ₹650-crore anchor book",
+          "url": "https://www.livemint.com/market/ipo/norges-ifc-and-others-queue-up-for-svatantra-microfin-s-650-crore-anchor-book-11796975555973.html"
         },
         {
+          "date": "2026-12-11",
+          "source": "BusinessLine",
           "title": "Ananya Birla’s Svatantra Microfinance set to raise ₹2,115 crore via IPO",
-          "url": "https://www.thehindubusinessline.com/markets/ananya-birlas-svatantra-microfinance-set-to-raise-2115-crore-via-ipo/article71804447.ece",
-          "source": "BusinessLine",
-          "date": "2026-12-11"
+          "url": "https://www.thehindubusinessline.com/markets/ananya-birlas-svatantra-microfinance-set-to-raise-2115-crore-via-ipo/article71804447.ece"
         },
         {
-          "title": "Ananya Birla-led Svatantra Microfin's ₹2,115-cr IPO to open on Dec 16",
-          "url": "https://www.thehindubusinessline.com/markets/ananya-birla-led-svatantra-microfins-2115-cr-ipo-to-open-on-dec-16/article71802756.ece",
+          "date": "2026-12-11",
           "source": "BusinessLine",
-          "date": "2026-12-11"
+          "title": "Ananya Birla-led Svatantra Microfin's ₹2,115-cr IPO to open on Dec 16",
+          "url": "https://www.thehindubusinessline.com/markets/ananya-birla-led-svatantra-microfins-2115-cr-ipo-to-open-on-dec-16/article71802756.ece"
         }
       ],
       "unconfirmed": true
