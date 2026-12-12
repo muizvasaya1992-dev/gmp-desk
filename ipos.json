@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:45+05:30",
+  "generated_at": "2026-12-12T12:01+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-12T11:45+05:30",
+    "nse_ok_at": "2026-12-12T12:01+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -9315,8 +9315,8 @@
       "gmp_sources": [
         {
           "source": "Tracker B",
-          "gmp": 23,
-          "at": "2026-12-12T10:56"
+          "gmp": 24,
+          "at": "2026-12-12T11:56"
         },
         {
           "source": "Tracker D",
@@ -9359,27 +9359,27 @@
         },
         {
           "date": "2026-12-12",
-          "gmp": 23
+          "gmp": 24
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 20,
       "gmp_high": 30,
       "exchange": "SME",
-      "gmp": 23,
-      "gmp_asof": "2026-12-12T10:56",
+      "gmp": 24,
+      "gmp_asof": "2026-12-12T11:56",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 9.58,
+      "gmp_pct": 10.0,
       "gmp_spread": {
         "min": 23,
-        "max": 23,
-        "diff": 0,
+        "max": 24,
+        "diff": 1,
         "n": 2,
-        "diff_pct_of_price": 0.0
+        "diff_pct_of_price": 0.42
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": 1,
+        "change": 2,
         "days": 3,
         "since": "2026-12-10"
       },
@@ -13958,7 +13958,7 @@
       "sector": "Consumer Electronics",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-12T11:45"
+        "at": "2026-12-12T12:01"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -14696,14 +14696,14 @@
       "sub_asof": null,
       "gmp_sources": [
         {
-          "source": "Tracker C",
-          "gmp": 12.75,
-          "at": "2026-12-09T07:02"
-        },
-        {
           "source": "Tracker D",
           "gmp": 20,
           "at": "2026-12-05T06:15"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": 12.75,
+          "at": "2026-12-09T07:02"
         },
         {
           "source": "Tracker B",
@@ -14834,7 +14834,7 @@
       "sub_asof": "2026-12-10T19:05",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-12T11:41"
+        "at": "2026-12-12T11:56"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -14866,17 +14866,17 @@
       "tracker_rating": 1,
       "uses": [
         {
-          "cr": 2512.5,
-          "use": "Investment"
+          "use": "Investment",
+          "cr": 2512.5
         }
       ],
       "sector": "Hotels & Resorts",
       "sub": {
-        "employee": 3.33,
-        "nii": 0.15,
+        "total": 0.24,
         "qib": 0.22,
+        "nii": 0.15,
         "retail": 0.52,
-        "total": 0.24
+        "employee": 3.33
       },
       "sub_basis": "Tracker D",
       "sub_asof": "2026-12-11T17:09",
@@ -15042,7 +15042,7 @@
       "sector": "Paper and Paper Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-12T11:45"
+        "at": "2026-12-12T12:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
