@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T17:31+05:30",
+  "generated_at": "2026-12-13T17:45+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-13T17:31+05:30",
+    "nse_ok_at": "2026-12-13T17:45+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -12378,7 +12378,7 @@
         {
           "source": "Tracker B",
           "gmp": 4,
-          "at": "2026-12-13T14:31"
+          "at": "2026-12-13T17:41"
         },
         {
           "source": "Tracker D",
@@ -12405,25 +12405,25 @@
         },
         {
           "date": "2026-12-11",
-          "gmp": 4
+          "gmp": 3
         },
         {
           "date": "2026-12-12",
-          "gmp": 4.5
+          "gmp": 3.75
         },
         {
           "date": "2026-12-13",
-          "gmp": 5
+          "gmp": 4
         }
       ],
-      "history_source": "Tracker C",
+      "history_source": "Tracker B",
       "gmp_low": 2,
       "gmp_high": 9.5,
       "exchange": "SME",
-      "gmp": 5,
-      "gmp_asof": "2026-12-13T17:02",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 2.79,
+      "gmp": 4,
+      "gmp_asof": "2026-12-13T17:41",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 2.23,
       "gmp_spread": {
         "min": 2,
         "max": 5,
@@ -13759,7 +13759,7 @@
       "sector": "Consumer Electronics",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-13T17:31"
+        "at": "2026-12-13T17:45"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -13872,11 +13872,6 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 1,
-          "at": "2026-12-08T09:15"
-        },
-        {
           "source": "Tracker B",
           "gmp": 2.5,
           "at": "2026-12-10T15:25"
@@ -13885,6 +13880,11 @@
           "source": "Tracker C",
           "gmp": 2.5,
           "at": "2026-12-10T09:02"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 1,
+          "at": "2026-12-08T09:15"
         }
       ],
       "gmp_history": [
@@ -14181,7 +14181,7 @@
         "total": 0.3
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-13T17:27",
+      "sub_asof": "2026-12-13T17:43",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -14531,7 +14531,7 @@
       "sub_asof": "2026-12-10T19:05",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-13T17:26"
+        "at": "2026-12-13T17:41"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -14743,7 +14743,7 @@
       "sector": "Paper and Paper Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-13T17:31"
+        "at": "2026-12-13T17:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
