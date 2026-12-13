@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-14T02:46+05:30",
+  "fetched_at": "2026-12-14T03:01+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -91,7 +91,7 @@
     "gmp_at": "2026-12-13T23:56",
     "sub_total": 1.53,
     "sub_retail": 1.86,
-    "sub_at": "2026-12-14T02:41",
+    "sub_at": "2026-12-14T02:57",
     "sub_cats": {
      "retail": 1.86,
      "nii": 2.68,
@@ -162,7 +162,7 @@
     "gmp_at": "2026-12-13T23:56",
     "sub_total": 0.4,
     "sub_retail": 0.47,
-    "sub_at": "2026-12-14T02:13",
+    "sub_at": "2026-12-14T02:56",
     "sub_cats": {
      "retail": 0.47,
      "nii": 0.14,
@@ -235,7 +235,7 @@
     "gmp_at": "2026-12-13T23:56",
     "sub_total": 2.0,
     "sub_retail": 4.92,
-    "sub_at": "2026-12-14T02:41",
+    "sub_at": "2026-12-14T02:57",
     "sub_cats": {
      "retail": 4.92,
      "nii": 2.74,
@@ -1138,7 +1138,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-14T02:46+05:30",
+  "fetched_at": "2026-12-14T03:01+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -2023,7 +2023,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-14T02:46+05:30",
+  "fetched_at": "2026-12-14T03:01+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -2773,43 +2773,43 @@
     "live": true,
     "detail": {
      "reservation": {
-      "bnii": {
-       "pct": 28.47,
-       "shares": 1137600
-      },
-      "market_maker": {
-       "pct": 5.11,
-       "shares": 204000
-      },
-      "nii": {
-       "pct": 42.7,
-       "shares": 1706400
-      },
       "qib": {
-       "pct": 9.49,
-       "shares": 379200
+       "shares": 379200,
+       "pct": 9.49
       },
       "qib_ex_anchor": {
-       "pct": 9.49,
-       "shares": 379200
+       "shares": 379200,
+       "pct": 9.49
       },
-      "retail": {
-       "pct": 42.7,
-       "shares": 1706400
+      "nii": {
+       "shares": 1706400,
+       "pct": 42.7
+      },
+      "bnii": {
+       "shares": 1137600,
+       "pct": 28.47
       },
       "snii": {
-       "pct": 14.23,
-       "shares": 568800
+       "shares": 568800,
+       "pct": 14.23
+      },
+      "retail": {
+       "shares": 1706400,
+       "pct": 42.7
+      },
+      "market_maker": {
+       "shares": 204000,
+       "pct": 5.11
       }
      },
      "uses": [
       {
-       "cr": 16.0,
-       "use": "Debt"
+       "use": "Debt",
+       "cr": 16.0
       },
       {
-       "cr": 15.5,
-       "use": "Operations"
+       "use": "Operations",
+       "cr": 15.5
       }
      ]
     }
