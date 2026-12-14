@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:31+05:30",
+  "generated_at": "2026-12-14T15:45+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-14T15:31+05:30",
+    "nse_ok_at": "2026-12-14T15:45+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -3716,14 +3716,14 @@
       "tracker_rating": 3,
       "gmp_sources": [
         {
-          "source": "Tracker C",
-          "gmp": 12.75,
-          "at": "2026-12-09T09:37"
-        },
-        {
           "source": "Tracker B",
           "gmp": 12.75,
           "at": "2026-12-09T16:31"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": 12.75,
+          "at": "2026-12-09T09:37"
         }
       ],
       "gmp_history": [
@@ -5552,11 +5552,6 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 6,
-          "at": "2026-12-09T09:15"
-        },
-        {
           "source": "Tracker B",
           "gmp": 14,
           "at": "2026-12-11T15:30"
@@ -5565,6 +5560,11 @@
           "source": "Tracker C",
           "gmp": 14,
           "at": "2026-12-11T09:37"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 6,
+          "at": "2026-12-09T09:15"
         }
       ],
       "gmp_history": [
@@ -6110,11 +6110,6 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 3,
-          "at": "2026-12-07T13:45"
-        },
-        {
           "source": "Tracker B",
           "gmp": 1,
           "at": "2026-12-08T06:11"
@@ -6123,6 +6118,11 @@
           "source": "Tracker C",
           "gmp": 2.5,
           "at": "2026-12-07T12:02"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 3,
+          "at": "2026-12-07T13:45"
         }
       ],
       "gmp_history": [
@@ -6773,11 +6773,6 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 12,
-          "at": "2026-12-11T15:30"
-        },
-        {
           "source": "Tracker D",
           "gmp": 4,
           "at": "2026-12-09T09:15"
@@ -6786,6 +6781,11 @@
           "source": "Tracker C",
           "gmp": 12,
           "at": "2026-12-11T09:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 12,
+          "at": "2026-12-11T15:30"
         }
       ],
       "gmp_history": [
@@ -7998,14 +7998,14 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 1,
-          "at": "2026-12-10T09:01"
-        },
-        {
           "source": "Tracker C",
           "gmp": 1,
           "at": "2026-12-14T09:37"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 1,
+          "at": "2026-12-10T09:01"
         },
         {
           "source": "Tracker B",
@@ -11350,15 +11350,15 @@
       "segment": "SME",
       "sub": {
         "qib": 0.71,
-        "nii": 0.33,
-        "bnii": 0.26,
-        "snii": 0.47,
-        "retail": 1.22,
-        "employee": 7.12,
-        "total": 0.7
+        "nii": 0.34,
+        "bnii": 0.27,
+        "snii": 0.48,
+        "retail": 1.23,
+        "employee": 7.19,
+        "total": 0.71
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-14T15:24",
+      "sub_asof": "2026-12-14T15:42",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Axis Capital Limited, Citigroup Global Markets India Private Limited, Goldman Sachs (India) Securities Private Limited, ICICI Securities Limited, InCred Capital Financial Services Limited, Intensive Fiscal Services Private Limited, JM Financial Limited and SBI Capital Markets Limited"
@@ -11867,12 +11867,22 @@
           "retail": 1.22,
           "employee": 7.12,
           "total": 0.7
+        },
+        {
+          "at": "2026-12-14T15:45+05:30",
+          "qib": 0.71,
+          "nii": 0.34,
+          "bnii": 0.27,
+          "snii": 0.48,
+          "retail": 1.23,
+          "employee": 7.19,
+          "total": 0.71
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 1535867422.0,
-      "updated_on": "2026-12-14T15:31+05:30",
+      "updated_on": "2026-12-14T15:45+05:30",
       "drhp_url": "https://www.sebi.gov.in/filings/public-issues/jun-2026/oravel-stays-limited-udrhp-i_102455.html",
       "sector": "Hospitality and Travel Technology",
       "issue_split": {
@@ -11953,16 +11963,16 @@
       "price": 179,
       "segment": "SME",
       "sub": {
-        "qib": 6.17,
-        "nii": 1.94,
-        "bnii": 2.39,
-        "snii": 1.03,
-        "retail": 0.32,
-        "employee": 1.75,
-        "total": 2.29
+        "qib": 6.52,
+        "nii": 2.06,
+        "bnii": 2.53,
+        "snii": 1.11,
+        "retail": 0.37,
+        "employee": 1.77,
+        "total": 2.44
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-14T15:24",
+      "sub_asof": "2026-12-14T15:42",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Kotak Mahindra Capital Company Limited, Axis Capital Limited, DAM Capital Advisors Limited and JM Financial Limited"
@@ -12611,12 +12621,22 @@
           "retail": 0.32,
           "employee": 1.75,
           "total": 2.29
+        },
+        {
+          "at": "2026-12-14T15:45+05:30",
+          "qib": 6.52,
+          "nii": 2.06,
+          "bnii": 2.53,
+          "snii": 1.11,
+          "retail": 0.37,
+          "employee": 1.77,
+          "total": 2.44
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 56524311.0,
-      "updated_on": "2026-12-14T15:31+05:30",
+      "updated_on": "2026-12-14T15:45+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/379463/IPO%20Prior/SWTLDRHPandAbridgedProspectus_20260630023006.zip",
       "sector": "NBFC",
       "issue_split": {
@@ -12673,8 +12693,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 3.5,
-          "at": "2026-12-14T13:56"
+          "gmp": 3.63,
+          "at": "2026-12-14T15:41"
         },
         {
           "source": "Tracker D",
@@ -12685,11 +12705,11 @@
       "gmp_history": [
         {
           "date": "2026-12-07",
-          "gmp": 9
+          "gmp": 8
         },
         {
           "date": "2026-12-08",
-          "gmp": 8
+          "gmp": 7
         },
         {
           "date": "2026-12-09",
@@ -12701,39 +12721,39 @@
         },
         {
           "date": "2026-12-11",
-          "gmp": 2
+          "gmp": 3
         },
         {
           "date": "2026-12-12",
-          "gmp": 2
+          "gmp": 3.75
         },
         {
           "date": "2026-12-13",
-          "gmp": 2
+          "gmp": 4.5
         },
         {
           "date": "2026-12-14",
-          "gmp": 2.25
+          "gmp": 3.63
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker B",
       "gmp_low": 2,
       "gmp_high": 9.5,
       "exchange": "SME",
-      "gmp": 2.25,
-      "gmp_asof": "2026-12-14T15:15",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 1.26,
+      "gmp": 3.63,
+      "gmp_asof": "2026-12-14T15:41",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 2.03,
       "gmp_spread": {
         "min": 2.25,
-        "max": 3.5,
-        "diff": 1.25,
+        "max": 3.63,
+        "diff": 1.38,
         "n": 3,
-        "diff_pct_of_price": 0.7
+        "diff_pct_of_price": 0.77
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": 0.25,
+        "change": -0.12,
         "days": 3,
         "since": "2026-12-12"
       },
@@ -12824,15 +12844,15 @@
       "price": 422,
       "segment": "SME",
       "sub": {
-        "qib": 66.54,
-        "nii": 63.53,
-        "bnii": 70.35,
-        "snii": 49.9,
-        "retail": 13.32,
-        "total": 39.28
+        "qib": 125.11,
+        "nii": 65.36,
+        "bnii": 72.21,
+        "snii": 51.66,
+        "retail": 13.91,
+        "total": 56.7
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-14T15:24",
+      "sub_asof": "2026-12-14T15:42",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "IIFL Capital Services Limited, Motilal Oswal Investment Advisors Limited, Nuvama Wealth Management Limited"
@@ -13560,12 +13580,21 @@
           "snii": 49.9,
           "retail": 13.32,
           "total": 39.28
+        },
+        {
+          "at": "2026-12-14T15:45+05:30",
+          "qib": 125.11,
+          "nii": 65.36,
+          "bnii": 72.21,
+          "snii": 51.66,
+          "retail": 13.91,
+          "total": 56.7
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 16922502.0,
-      "updated_on": "2026-12-14T15:31+05:30",
+      "updated_on": "2026-12-14T15:45+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_29092025224924_LalbabaEngineeringLimitedDRHP.pdf",
       "sector": "Engineering and Industrial Products",
       "issue_split": {
@@ -13623,62 +13652,62 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 85,
-          "at": "2026-12-14T14:56"
+          "gmp": 86,
+          "at": "2026-12-14T15:41"
         }
       ],
       "gmp_history": [
         {
           "date": "2026-12-07",
-          "gmp": 25
+          "gmp": 29
         },
         {
           "date": "2026-12-08",
-          "gmp": 34
+          "gmp": 50
         },
         {
           "date": "2026-12-09",
-          "gmp": 58.5
+          "gmp": 65
         },
         {
           "date": "2026-12-10",
-          "gmp": 72
+          "gmp": 77
         },
         {
           "date": "2026-12-11",
-          "gmp": 85
+          "gmp": 82.5
         },
         {
           "date": "2026-12-12",
-          "gmp": 85
+          "gmp": 83
         },
         {
           "date": "2026-12-13",
-          "gmp": 85
+          "gmp": 82
         },
         {
           "date": "2026-12-14",
-          "gmp": 90
+          "gmp": 86
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker B",
       "gmp_low": 22,
       "gmp_high": 90,
       "exchange": "SME",
-      "gmp": 90,
-      "gmp_asof": "2026-12-14T15:15",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 21.33,
+      "gmp": 86,
+      "gmp_asof": "2026-12-14T15:41",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 20.38,
       "gmp_spread": {
-        "min": 85,
+        "min": 86,
         "max": 90,
-        "diff": 5,
+        "diff": 4,
         "n": 3,
-        "diff_pct_of_price": 1.18
+        "diff_pct_of_price": 0.95
       },
       "gmp_trend": {
-        "dir": "rising",
-        "change": 5,
+        "dir": "steady",
+        "change": 3,
         "days": 3,
         "since": "2026-12-12"
       },
@@ -13721,16 +13750,16 @@
       "price": 127,
       "segment": "SME",
       "sub": {
-        "qib": 0.92,
-        "nii": 33.98,
-        "bnii": 33.79,
-        "snii": 34.37,
-        "retail": 27.33,
-        "employee": 6.63,
-        "total": 14.69
+        "qib": 1.02,
+        "nii": 34.61,
+        "bnii": 34.36,
+        "snii": 35.12,
+        "retail": 27.91,
+        "employee": 6.74,
+        "total": 15.03
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-14T15:24",
+      "sub_asof": "2026-12-14T15:42",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "ICICI Securities Limited, Avendus Capital Private Limited and IIFL Capital Services Limited"
@@ -14239,12 +14268,22 @@
           "retail": 27.33,
           "employee": 6.63,
           "total": 14.69
+        },
+        {
+          "at": "2026-12-14T15:45+05:30",
+          "qib": 1.02,
+          "nii": 34.61,
+          "bnii": 34.36,
+          "snii": 35.12,
+          "retail": 27.91,
+          "employee": 6.74,
+          "total": 15.03
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 57736392.0,
-      "updated_on": "2026-12-14T15:31+05:30",
+      "updated_on": "2026-12-14T15:45+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_21082026022516_2DRHP.pdf",
       "sector": "Consumer Appliances and Electronics",
       "issue_split": {
@@ -14279,8 +14318,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 59.5,
-          "at": "2026-12-14T14:56"
+          "gmp": 60,
+          "at": "2026-12-14T15:41"
         }
       ],
       "gmp_history": [
@@ -14294,43 +14333,43 @@
         },
         {
           "date": "2026-12-10",
-          "gmp": 40
+          "gmp": 38.5
         },
         {
           "date": "2026-12-11",
-          "gmp": 50
+          "gmp": 46.5
         },
         {
           "date": "2026-12-12",
-          "gmp": 60
+          "gmp": 52.5
         },
         {
           "date": "2026-12-13",
-          "gmp": 65
+          "gmp": 55
         },
         {
           "date": "2026-12-14",
-          "gmp": 58
+          "gmp": 60
         }
       ],
-      "history_source": "Tracker C",
+      "history_source": "Tracker B",
       "gmp_low": 15,
       "gmp_high": 65,
       "exchange": "SME",
-      "gmp": 58,
-      "gmp_asof": "2026-12-14T15:02",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 45.67,
+      "gmp": 60,
+      "gmp_asof": "2026-12-14T15:41",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 47.24,
       "gmp_spread": {
         "min": 58,
-        "max": 59.5,
-        "diff": 1.5,
+        "max": 60,
+        "diff": 2,
         "n": 3,
-        "diff_pct_of_price": 1.18
+        "diff_pct_of_price": 1.57
       },
       "gmp_trend": {
-        "dir": "falling",
-        "change": -2,
+        "dir": "rising",
+        "change": 7.5,
         "days": 3,
         "since": "2026-12-12"
       },
@@ -14395,7 +14434,7 @@
       "series": "SME",
       "nse_status": "Forthcoming",
       "shares_offered": 3750000.0,
-      "updated_on": "2026-12-14T15:31+05:30",
+      "updated_on": "2026-12-14T15:45+05:30",
       "tracker_rating": 1,
       "reservation_detail": {
         "market_maker": {
@@ -14442,7 +14481,7 @@
       "sector": "Healthcare",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-14T15:31"
+        "at": "2026-12-14T15:45"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -14479,7 +14518,7 @@
       "series": "SME",
       "nse_status": "Forthcoming",
       "shares_offered": 4809600.0,
-      "updated_on": "2026-12-14T15:31+05:30",
+      "updated_on": "2026-12-14T15:45+05:30",
       "tracker_rating": 1,
       "uses": [
         {
@@ -14490,7 +14529,7 @@
       "sector": "Consumer Electronics",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-14T15:31"
+        "at": "2026-12-14T15:45"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -14499,6 +14538,128 @@
       "gmp": null,
       "gmp_pct": null,
       "status": "upcoming",
+      "unconfirmed": false
+    },
+    {
+      "id": "svatantra",
+      "name": "Svatantra Microfin",
+      "lot": 136,
+      "size_cr": 2116.21,
+      "boa": "2026-12-21",
+      "listing": "2026-12-23",
+      "anchor": null,
+      "rating": null,
+      "symbol": "SVATANTRA",
+      "official": true,
+      "open": "2026-12-16",
+      "close": "2026-12-18",
+      "price": 110,
+      "segment": "SME",
+      "registrar": "MUFG Intime India Private Limited",
+      "lead_managers": [
+        "Axis Capital Limited, Avendus Capital Private Limited, IIFL Capital Services Limited, Kotak Mahindra Capital Company Limited, SBI Capital Markets Limited"
+      ],
+      "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_SVATANTRA.zip",
+      "retail_max": 200000,
+      "cutoff_time": "5:00 PM",
+      "price_low": 104,
+      "sub_history": null,
+      "series": "Equity",
+      "nse_status": "Forthcoming",
+      "shares_offered": 203489154.0,
+      "updated_on": "2026-12-14T15:45+05:30",
+      "tracker_rating": 2,
+      "sector": "Microfinance Institutions",
+      "gmp_sources": [
+        {
+          "source": "Tracker C",
+          "gmp": 9,
+          "at": "2026-12-14T15:02"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 9,
+          "at": "2026-12-14T15:45"
+        }
+      ],
+      "gmp_history": [
+        {
+          "date": "2026-12-11",
+          "gmp": 6
+        },
+        {
+          "date": "2026-12-12",
+          "gmp": 5
+        },
+        {
+          "date": "2026-12-13",
+          "gmp": 9
+        },
+        {
+          "date": "2026-12-14",
+          "gmp": 9
+        }
+      ],
+      "history_source": "Tracker C",
+      "gmp_low": 5,
+      "gmp_high": 9,
+      "exchange": "SME",
+      "gmp": 9,
+      "gmp_asof": "2026-12-14T15:45",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 8.18,
+      "gmp_spread": {
+        "min": 9,
+        "max": 9,
+        "diff": 0,
+        "n": 2,
+        "diff_pct_of_price": 0.0
+      },
+      "gmp_trend": {
+        "dir": "rising",
+        "change": 4,
+        "days": 3,
+        "since": "2026-12-12"
+      },
+      "status": "upcoming",
+      "news": [
+        {
+          "date": "2026-12-14",
+          "source": "cnbctv18.com",
+          "title": "Svatantra Microfin eyes acquisitions post-IPO; Ananya Birla says focus will be on performance first",
+          "url": "https://www.cnbctv18.com/market/svatantra-microfin-eyes-acquisitions-post-ipo-ananya-birla-focus-on-performance-ipo-growth-20054041.htm"
+        },
+        {
+          "date": "2026-12-14",
+          "source": "cnbctv18.com",
+          "title": "Svatantra Microfin eyes stronger secured loan book, affordable housing expansion after IPO",
+          "url": "https://www.cnbctv18.com/market/svatantra-microfin-ipo-secured-loan-book-affordable-housing-expansion-20053953.htm"
+        },
+        {
+          "date": "2026-12-14",
+          "source": "cnbctv18.com",
+          "title": "Svatantra Microfin IPO: 4 priorities that will shape the company's future",
+          "url": "https://www.cnbctv18.com/videos/market/svatantra-microfin-ipo-growth-strategy-investor-outlook-ananya-birla-20053956.htm"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "Economic Times",
+          "title": "IPO Calendar: Carlsberg, Svatantra Microfin to lead Rs 5,000 crore-plus fundraising week",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-calendar-carlsberg-svatantra-microfin-to-lead-rs-5000-crore-plus-fundraising-week/articleshow/136695430.cms"
+        },
+        {
+          "date": "2026-12-13",
+          "source": "BusinessLine",
+          "title": "8 IPOs to hit primary market next week; Carlsberg India, SvatantraMicrofin among key issues",
+          "url": "https://www.thehindubusinessline.com/markets/8-ipos-to-hit-primary-market-next-week-carlsberg-india-svatantramicrofin-among-key-issues/article71810397.ece"
+        },
+        {
+          "date": "2026-12-12",
+          "source": "Economic Times",
+          "title": "Ananya Birla-led Svatantra Microfin announces price band for Rs 2,115-crore IPO. Check details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ananya-birla-led-svatantra-microfin-announces-price-band-for-rs-2115-crore-ipo-check-details/articleshow/136671939.cms"
+        }
+      ],
       "unconfirmed": false
     },
     {
@@ -14988,13 +15149,13 @@
         }
       ],
       "sub": {
-        "retail": 0.23,
+        "retail": 0.17,
         "nii": 1.0,
         "qib": 2.88,
-        "total": 0.47
+        "total": 0.4
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-14T15:28",
+      "sub_asof": "2026-12-14T15:41",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -15009,7 +15170,7 @@
         {
           "source": "Tracker D",
           "gmp": 34,
-          "at": "2026-12-14T12:45"
+          "at": "2026-12-14T15:45"
         }
       ],
       "gmp_history": [
@@ -15038,8 +15199,8 @@
       "gmp_low": 10,
       "gmp_high": 34,
       "gmp": 34,
-      "gmp_asof": "2026-12-14T13:56",
-      "gmp_source_latest": "Tracker B",
+      "gmp_asof": "2026-12-14T15:45",
+      "gmp_source_latest": "Tracker D",
       "gmp_pct": 19.1,
       "gmp_spread": {
         "min": 34,
@@ -15183,7 +15344,7 @@
       "sector": "Textiles / Home Furnishings",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-14T15:31"
+        "at": "2026-12-14T15:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -15379,7 +15540,7 @@
       "sector": "Other Telecom Services",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-14T15:31"
+        "at": "2026-12-14T15:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -15434,7 +15595,7 @@
       "sub_asof": "2026-12-10T19:05",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-14T15:26"
+        "at": "2026-12-14T15:41"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -15650,7 +15811,7 @@
       "sector": "Paper and Paper Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-14T15:31"
+        "at": "2026-12-14T15:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -15893,111 +16054,6 @@
         }
       ],
       "unconfirmed": false
-    },
-    {
-      "boa": "2026-12-21",
-      "close": "2026-12-18",
-      "from_peers": true,
-      "id": "svatantra-microfin",
-      "listing": "2026-12-23",
-      "lot": 136,
-      "name": "Svatantra Microfin",
-      "open": "2026-12-16",
-      "price": 110,
-      "segment": "MAIN",
-      "size_cr": 2116.21,
-      "tracker_rating": 2,
-      "sector": "Microfinance Institutions",
-      "gmp_sources": [
-        {
-          "source": "Tracker C",
-          "gmp": 9,
-          "at": "2026-12-14T13:02"
-        },
-        {
-          "source": "Tracker D",
-          "gmp": 9,
-          "at": "2026-12-14T12:45"
-        }
-      ],
-      "gmp_history": [
-        {
-          "date": "2026-12-11",
-          "gmp": 6
-        },
-        {
-          "date": "2026-12-12",
-          "gmp": 5
-        },
-        {
-          "date": "2026-12-13",
-          "gmp": 9
-        },
-        {
-          "date": "2026-12-14",
-          "gmp": 9
-        }
-      ],
-      "history_source": "Tracker C",
-      "gmp_low": 5,
-      "gmp_high": 9,
-      "gmp": 9,
-      "gmp_asof": "2026-12-14T13:02",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 8.18,
-      "gmp_spread": {
-        "min": 9,
-        "max": 9,
-        "diff": 0,
-        "n": 2,
-        "diff_pct_of_price": 0.0
-      },
-      "gmp_trend": {
-        "dir": "rising",
-        "change": 4,
-        "days": 3,
-        "since": "2026-12-12"
-      },
-      "status": "upcoming",
-      "news": [
-        {
-          "date": "2026-12-14",
-          "source": "cnbctv18.com",
-          "title": "Svatantra Microfin eyes acquisitions post-IPO; Ananya Birla says focus will be on performance first",
-          "url": "https://www.cnbctv18.com/market/svatantra-microfin-eyes-acquisitions-post-ipo-ananya-birla-focus-on-performance-ipo-growth-20054041.htm"
-        },
-        {
-          "date": "2026-12-14",
-          "source": "cnbctv18.com",
-          "title": "Svatantra Microfin eyes stronger secured loan book, affordable housing expansion after IPO",
-          "url": "https://www.cnbctv18.com/market/svatantra-microfin-ipo-secured-loan-book-affordable-housing-expansion-20053953.htm"
-        },
-        {
-          "date": "2026-12-14",
-          "source": "cnbctv18.com",
-          "title": "Svatantra Microfin IPO: 4 priorities that will shape the company's future",
-          "url": "https://www.cnbctv18.com/videos/market/svatantra-microfin-ipo-growth-strategy-investor-outlook-ananya-birla-20053956.htm"
-        },
-        {
-          "date": "2026-12-13",
-          "source": "Economic Times",
-          "title": "IPO Calendar: Carlsberg, Svatantra Microfin to lead Rs 5,000 crore-plus fundraising week",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ipo-calendar-carlsberg-svatantra-microfin-to-lead-rs-5000-crore-plus-fundraising-week/articleshow/136695430.cms"
-        },
-        {
-          "date": "2026-12-13",
-          "source": "BusinessLine",
-          "title": "8 IPOs to hit primary market next week; Carlsberg India, SvatantraMicrofin among key issues",
-          "url": "https://www.thehindubusinessline.com/markets/8-ipos-to-hit-primary-market-next-week-carlsberg-india-svatantramicrofin-among-key-issues/article71810397.ece"
-        },
-        {
-          "date": "2026-12-12",
-          "source": "Economic Times",
-          "title": "Ananya Birla-led Svatantra Microfin announces price band for Rs 2,115-crore IPO. Check details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ananya-birla-led-svatantra-microfin-announces-price-band-for-rs-2115-crore-ipo-check-details/articleshow/136671939.cms"
-        }
-      ],
-      "unconfirmed": true
     },
     {
       "boa": "2026-12-22",
