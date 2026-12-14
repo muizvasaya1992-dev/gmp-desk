@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T08:45+05:30",
+  "generated_at": "2026-12-14T09:00+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-14T08:45+05:30",
+    "nse_ok_at": "2026-12-14T09:00+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -5557,14 +5557,14 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 6,
-          "at": "2026-12-09T09:15"
-        },
-        {
           "source": "Tracker C",
           "gmp": 14,
           "at": "2026-12-11T09:37"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 6,
+          "at": "2026-12-09T09:15"
         },
         {
           "source": "Tracker B",
@@ -6115,14 +6115,14 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 3,
-          "at": "2026-12-07T13:45"
-        },
-        {
           "source": "Tracker C",
           "gmp": 2.5,
           "at": "2026-12-07T12:02"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 3,
+          "at": "2026-12-07T13:45"
         },
         {
           "source": "Tracker B",
@@ -7811,14 +7811,14 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 3,
-          "at": "2026-12-10T09:01"
-        },
-        {
           "source": "Tracker C",
           "gmp": 3,
           "at": "2026-12-14T06:02"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 3,
+          "at": "2026-12-10T09:01"
         },
         {
           "source": "Tracker B",
@@ -9027,8 +9027,8 @@
       "gmp_sources": [
         {
           "source": "Tracker B",
-          "gmp": 24,
-          "at": "2026-12-14T06:11"
+          "gmp": 25,
+          "at": "2026-12-14T08:56"
         },
         {
           "source": "Tracker D",
@@ -9079,27 +9079,27 @@
         },
         {
           "date": "2026-12-14",
-          "gmp": 24
+          "gmp": 25
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 20,
       "gmp_high": 30,
       "exchange": "SME",
-      "gmp": 24,
-      "gmp_asof": "2026-12-14T06:11",
+      "gmp": 25,
+      "gmp_asof": "2026-12-14T08:56",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 10.0,
+      "gmp_pct": 10.42,
       "gmp_spread": {
         "min": 23,
-        "max": 24,
-        "diff": 1,
+        "max": 25,
+        "diff": 2,
         "n": 2,
-        "diff_pct_of_price": 0.42
+        "diff_pct_of_price": 0.83
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": 0,
+        "change": 1,
         "days": 3,
         "since": "2026-12-12"
       },
@@ -9653,8 +9653,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 4.25,
-          "at": "2026-12-14T06:11"
+          "gmp": 8,
+          "at": "2026-12-14T08:56"
         }
       ],
       "gmp_history": [
@@ -9704,17 +9704,17 @@
         },
         {
           "date": "2026-12-14",
-          "gmp": 4.25
+          "gmp": 8
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 0.5,
       "gmp_high": 20,
       "exchange": "SME",
-      "gmp": 4.25,
-      "gmp_asof": "2026-12-14T06:11",
+      "gmp": 8,
+      "gmp_asof": "2026-12-14T08:56",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 1.91,
+      "gmp_pct": 3.6,
       "gmp_spread": {
         "min": 1.5,
         "max": 8,
@@ -9724,7 +9724,7 @@
       },
       "gmp_trend": {
         "dir": "rising",
-        "change": 3.0,
+        "change": 6.75,
         "days": 3,
         "since": "2026-12-12"
       },
@@ -9811,33 +9811,6 @@
         "ofs_cr": 0.0
       },
       "tracker_rating": 1,
-      "reservation_detail": {
-        "qib": {
-          "pct": 20.0,
-          "shares": 986400
-        }
-      },
-      "reservation": {
-        "qib": 20.0
-      },
-      "uses": [
-        {
-          "cr": 26.25,
-          "use": "Operations"
-        },
-        {
-          "cr": 4.22,
-          "use": "Machinery"
-        },
-        {
-          "cr": 2.1,
-          "use": "Expansion"
-        },
-        {
-          "cr": 0.62,
-          "use": "Technology"
-        }
-      ],
       "lot_basis": "tracker",
       "gmp_sources": [
         {
@@ -9944,9 +9917,9 @@
         "ICICI Securities Limited, IIFL Capital Services Limited, JM Financial Limited and SBI Capital Markets Limited"
       ],
       "reservation": {
-        "qib": 50.0,
-        "nii": 15.0,
-        "retail": 35.0
+        "qib": 28.19,
+        "nii": 21.54,
+        "retail": 50.27
       },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_VERITASFIN.zip",
       "retail_max": 200000,
@@ -10374,43 +10347,6 @@
         "ofs_cr": 283.6
       },
       "tracker_rating": 1,
-      "reservation_detail": {
-        "anchor": {
-          "pct": 30.0,
-          "shares": 10115997
-        },
-        "bnii": {
-          "pct": 10.0,
-          "shares": 3371999
-        },
-        "nii": {
-          "pct": 15.0,
-          "shares": 5057998
-        },
-        "qib": {
-          "pct": 50.0,
-          "shares": 16859995
-        },
-        "qib_ex_anchor": {
-          "pct": 20.0,
-          "shares": 6743998
-        },
-        "retail": {
-          "pct": 35.0,
-          "shares": 11801996
-        },
-        "snii": {
-          "pct": 5.0,
-          "shares": 1685999
-        }
-      },
-      "anchor_shares": 10115997,
-      "uses": [
-        {
-          "cr": 900.0,
-          "use": "Capital"
-        }
-      ],
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -11271,12 +11207,6 @@
         "ofs_cr": 744.05
       },
       "tracker_rating": 1,
-      "uses": [
-        {
-          "cr": 1250.0,
-          "use": "Subsidiary"
-        }
-      ],
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -12342,8 +12272,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 4.5,
-          "at": "2026-12-14T06:11"
+          "gmp": 5,
+          "at": "2026-12-14T08:56"
         },
         {
           "source": "Tracker D",
@@ -12354,11 +12284,11 @@
       "gmp_history": [
         {
           "date": "2026-12-07",
-          "gmp": 9
+          "gmp": 8
         },
         {
           "date": "2026-12-08",
-          "gmp": 8
+          "gmp": 7
         },
         {
           "date": "2026-12-09",
@@ -12370,29 +12300,29 @@
         },
         {
           "date": "2026-12-11",
-          "gmp": 2
+          "gmp": 3
         },
         {
           "date": "2026-12-12",
-          "gmp": 2
+          "gmp": 3.75
         },
         {
           "date": "2026-12-13",
-          "gmp": 2
+          "gmp": 4.5
         },
         {
           "date": "2026-12-14",
-          "gmp": 2
+          "gmp": 5
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker B",
       "gmp_low": 2,
       "gmp_high": 9.5,
       "exchange": "SME",
-      "gmp": 2,
-      "gmp_asof": "2026-12-14T06:15",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 1.12,
+      "gmp": 5,
+      "gmp_asof": "2026-12-14T08:56",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 2.79,
       "gmp_spread": {
         "min": 2,
         "max": 6,
@@ -12402,7 +12332,7 @@
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": 0,
+        "change": 1.25,
         "days": 3,
         "since": "2026-12-12"
       },
@@ -13568,48 +13498,48 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 55,
-          "at": "2026-12-14T06:11"
+          "gmp": 60,
+          "at": "2026-12-14T08:56"
         }
       ],
       "gmp_history": [
         {
           "date": "2026-12-08",
-          "gmp": 20
+          "gmp": 25.5
         },
         {
           "date": "2026-12-09",
-          "gmp": 26
+          "gmp": 29
         },
         {
           "date": "2026-12-10",
-          "gmp": 34
+          "gmp": 38.5
         },
         {
           "date": "2026-12-11",
-          "gmp": 49
+          "gmp": 46.5
         },
         {
           "date": "2026-12-12",
-          "gmp": 49
+          "gmp": 52.5
         },
         {
           "date": "2026-12-13",
-          "gmp": 49
+          "gmp": 55
         },
         {
           "date": "2026-12-14",
-          "gmp": 49
+          "gmp": 60
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker B",
       "gmp_low": 15,
       "gmp_high": 65,
       "exchange": "SME",
-      "gmp": 49,
-      "gmp_asof": "2026-12-14T06:15",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 38.58,
+      "gmp": 60,
+      "gmp_asof": "2026-12-14T08:56",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 47.24,
       "gmp_spread": {
         "min": 49,
         "max": 65,
@@ -13618,8 +13548,8 @@
         "diff_pct_of_price": 12.6
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": 0,
+        "dir": "rising",
+        "change": 7.5,
         "days": 3,
         "since": "2026-12-12"
       },
@@ -13692,9 +13622,52 @@
       "shares_offered": 3750000.0,
       "updated_on": "2026-12-14T00:00+05:30",
       "tracker_rating": 1,
+      "reservation_detail": {
+        "qib": {
+          "shares": 37800,
+          "pct": 1.01
+        },
+        "nii": {
+          "shares": 943200,
+          "pct": 25.15
+        },
+        "retail": {
+          "shares": 2580000,
+          "pct": 68.8
+        },
+        "market_maker": {
+          "shares": 189000,
+          "pct": 5.04
+        }
+      },
+      "reservation": {
+        "qib": 1.01,
+        "nii": 25.15,
+        "retail": 68.8,
+        "market_maker": 5.04
+      },
+      "uses": [
+        {
+          "use": "Loans",
+          "cr": 21.0
+        },
+        {
+          "use": "Equipment",
+          "cr": 10.9
+        },
+        {
+          "use": "Renovation",
+          "cr": 7.15
+        },
+        {
+          "use": "Working Capital",
+          "cr": 6.0
+        }
+      ],
+      "sector": "Healthcare",
       "gmp_watch": {
-        "sources": 1,
-        "at": "2026-12-14T07:36"
+        "sources": 2,
+        "at": "2026-12-14T09:00"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -13742,7 +13715,7 @@
       "sector": "Consumer Electronics",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-14T08:45"
+        "at": "2026-12-14T09:00"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -14152,7 +14125,7 @@
         "total": 0.3
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-14T08:39",
+      "sub_asof": "2026-12-14T08:55",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -14243,14 +14216,14 @@
       "sub_asof": null,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 1,
-          "at": "2026-12-10T09:01"
-        },
-        {
           "source": "Tracker C",
           "gmp": 0.5,
           "at": "2026-12-14T06:02"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 1,
+          "at": "2026-12-10T09:01"
         }
       ],
       "gmp_history": [
@@ -14297,7 +14270,7 @@
       ],
       "history_source": "Tracker C",
       "gmp_low": 0.5,
-      "gmp_high": 21,
+      "gmp_high": 18.5,
       "gmp": 0.5,
       "gmp_asof": "2026-12-14T06:02",
       "gmp_source_latest": "Tracker C",
@@ -14435,9 +14408,39 @@
       "segment": "SME",
       "size_cr": 16.18,
       "tracker_rating": 1,
+      "reservation_detail": {
+        "nii": {
+          "shares": 996800,
+          "pct": 47.45
+        },
+        "retail": {
+          "shares": 998400,
+          "pct": 47.52
+        },
+        "market_maker": {
+          "shares": 105600,
+          "pct": 5.03
+        }
+      },
+      "reservation": {
+        "nii": 47.45,
+        "retail": 47.52,
+        "market_maker": 5.03
+      },
+      "uses": [
+        {
+          "use": "Capital",
+          "cr": 9.95
+        },
+        {
+          "use": "Corporate",
+          "cr": 1.39
+        }
+      ],
+      "sector": "Other Telecom Services",
       "gmp_watch": {
-        "sources": 1,
-        "at": "2026-12-14T07:29"
+        "sources": 2,
+        "at": "2026-12-14T09:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -14492,7 +14495,7 @@
       "sub_asof": "2026-12-10T19:05",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-14T08:41"
+        "at": "2026-12-14T08:56"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -14660,33 +14663,33 @@
       "size_cr": 39.96,
       "tracker_rating": 1,
       "reservation_detail": {
-        "bnii": {
-          "pct": 28.47,
-          "shares": 1137600
-        },
-        "market_maker": {
-          "pct": 5.11,
-          "shares": 204000
-        },
-        "nii": {
-          "pct": 42.7,
-          "shares": 1706400
-        },
         "qib": {
-          "pct": 9.49,
-          "shares": 379200
+          "shares": 379200,
+          "pct": 9.49
         },
         "qib_ex_anchor": {
-          "pct": 9.49,
-          "shares": 379200
+          "shares": 379200,
+          "pct": 9.49
         },
-        "retail": {
-          "pct": 42.7,
-          "shares": 1706400
+        "nii": {
+          "shares": 1706400,
+          "pct": 42.7
+        },
+        "bnii": {
+          "shares": 1137600,
+          "pct": 28.47
         },
         "snii": {
-          "pct": 14.23,
-          "shares": 568800
+          "shares": 568800,
+          "pct": 14.23
+        },
+        "retail": {
+          "shares": 1706400,
+          "pct": 42.7
+        },
+        "market_maker": {
+          "shares": 204000,
+          "pct": 5.11
         }
       },
       "reservation": {
@@ -14697,18 +14700,18 @@
       },
       "uses": [
         {
-          "cr": 16.0,
-          "use": "Debt"
+          "use": "Debt",
+          "cr": 16.0
         },
         {
-          "cr": 15.5,
-          "use": "Operations"
+          "use": "Operations",
+          "cr": 15.5
         }
       ],
       "sector": "Paper and Paper Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-14T08:45"
+        "at": "2026-12-14T09:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -14760,11 +14763,39 @@
       "segment": "MAIN",
       "size_cr": 425.0,
       "tracker_rating": 2,
+      "uses": [
+        {
+          "use": "Power",
+          "cr": 107.55
+        },
+        {
+          "use": "CBG",
+          "cr": 8.3
+        },
+        {
+          "use": "Capacity",
+          "cr": 10.53
+        },
+        {
+          "use": "Warehouses",
+          "cr": 6.54
+        },
+        {
+          "use": "Debt",
+          "cr": 60.0
+        }
+      ],
+      "sector": "Paper & Packaging Products",
       "gmp_sources": [
         {
           "source": "Tracker C",
           "gmp": 7,
           "at": "2026-12-14T06:02"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 9,
+          "at": "2026-12-14T09:00"
         }
       ],
       "gmp_history": [
@@ -14788,10 +14819,17 @@
       "history_source": "Tracker C",
       "gmp_low": 6,
       "gmp_high": 10,
-      "gmp": 7,
-      "gmp_asof": "2026-12-14T06:02",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 9.72,
+      "gmp": 9,
+      "gmp_asof": "2026-12-14T09:00",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 12.5,
+      "gmp_spread": {
+        "min": 7,
+        "max": 9,
+        "diff": 2,
+        "n": 2,
+        "diff_pct_of_price": 2.78
+      },
       "gmp_trend": {
         "dir": "steady",
         "change": 0,
@@ -14836,16 +14874,6 @@
         "ofs_cr": 0.0
       },
       "tracker_rating": 1,
-      "uses": [
-        {
-          "cr": 20.0,
-          "use": "Capital"
-        },
-        {
-          "cr": 4.0,
-          "use": "Other"
-        }
-      ],
       "sub": {
         "retail": 2.3,
         "nii": 1.0,
@@ -14940,6 +14968,7 @@
       "segment": "MAIN",
       "size_cr": 2116.21,
       "tracker_rating": 2,
+      "sector": "Microfinance Institutions",
       "gmp_sources": [
         {
           "source": "Tracker C",
