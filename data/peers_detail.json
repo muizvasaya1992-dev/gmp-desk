@@ -64,8 +64,14 @@
   }
  },
  "dasra-healthcare": {
-  "at": "2026-12-14T15:01+05:30",
+  "at": "2026-12-14T21:01+05:30",
   "detail": {
+   "gmp_history": [
+    [
+     "2026-12-14",
+     11.0
+    ]
+   ],
    "reservation": {
     "market_maker": {
      "pct": 5.04,
@@ -86,15 +92,15 @@
    },
    "uses": [
     {
-     "cr": 21.0,
+     "cr": 26.0,
      "use": "Loans"
     },
     {
-     "cr": 10.9,
+     "cr": 11.8,
      "use": "Equipment"
     },
     {
-     "cr": 7.15,
+     "cr": 10.28,
      "use": "Renovation"
     },
     {
@@ -248,7 +254,7 @@
   }
  },
  "meta-tech-ventures": {
-  "at": "2026-12-14T15:01+05:30",
+  "at": "2026-12-14T21:01+05:30",
   "detail": {
    "reservation": {
     "market_maker": {
@@ -322,7 +328,7 @@
   }
  },
  "paptech-corp": {
-  "at": "2026-12-14T15:01+05:30",
+  "at": "2026-12-14T21:01+05:30",
   "detail": {
    "reservation": {
     "bnii": {
@@ -367,12 +373,12 @@
   }
  },
  "sillverton-industries": {
-  "at": "2026-12-14T15:01+05:30",
+  "at": "2026-12-14T21:01+05:30",
   "detail": {
    "gmp_history": [
     [
      "2026-12-14",
-     7.0
+     5.0
     ]
    ],
    "uses": [
@@ -475,13 +481,19 @@
   }
  },
  "svatantra-microfin": {
-  "at": "2026-12-14T15:01+05:30",
+  "at": "2026-12-14T21:01+05:30",
   "detail": {
    "gmp_history": [
     [
      "2026-12-14",
      9.0
     ]
+   ],
+   "uses": [
+    {
+     "cr": 1365.0,
+     "use": "Tier I capital base"
+    }
    ]
   }
  }
