@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-16T02:45+05:30",
+  "fetched_at": "2026-12-16T03:01+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -819,7 +819,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-16T02:45+05:30",
+  "fetched_at": "2026-12-16T03:01+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1704,7 +1704,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-16T02:45+05:30",
+  "fetched_at": "2026-12-16T03:01+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -2019,51 +2019,51 @@
        0.0
       ]
      ],
-     "reservation": {
-      "bnii": {
-       "pct": 28.47,
-       "shares": 1137600
-      },
-      "market_maker": {
-       "pct": 5.11,
-       "shares": 204000
-      },
-      "nii": {
-       "pct": 42.7,
-       "shares": 1706400
-      },
-      "qib": {
-       "pct": 9.49,
-       "shares": 379200
-      },
-      "qib_ex_anchor": {
-       "pct": 9.49,
-       "shares": 379200
-      },
-      "retail": {
-       "pct": 42.7,
-       "shares": 1706400
-      },
-      "snii": {
-       "pct": 14.23,
-       "shares": 568800
-      }
-     },
      "sub": {
-      "nii": 1.13,
+      "total": 0.68,
       "qib": 1.06,
-      "retail": 0.14,
-      "total": 0.68
+      "nii": 1.13,
+      "retail": 0.14
      },
      "sub_at": "2026-12-15T17:05",
+     "reservation": {
+      "qib": {
+       "shares": 379200,
+       "pct": 9.49
+      },
+      "qib_ex_anchor": {
+       "shares": 379200,
+       "pct": 9.49
+      },
+      "nii": {
+       "shares": 1706400,
+       "pct": 42.7
+      },
+      "bnii": {
+       "shares": 1137600,
+       "pct": 28.47
+      },
+      "snii": {
+       "shares": 568800,
+       "pct": 14.23
+      },
+      "retail": {
+       "shares": 1706400,
+       "pct": 42.7
+      },
+      "market_maker": {
+       "shares": 204000,
+       "pct": 5.11
+      }
+     },
      "uses": [
       {
-       "cr": 16.0,
-       "use": "Debt"
+       "use": "Debt",
+       "cr": 16.0
       },
       {
-       "cr": 15.5,
-       "use": "Operations"
+       "use": "Operations",
+       "cr": 15.5
       }
      ]
     }
@@ -2165,47 +2165,47 @@
        11.0
       ]
      ],
-     "reservation": {
-      "market_maker": {
-       "pct": 5.04,
-       "shares": 189000
-      },
-      "nii": {
-       "pct": 25.15,
-       "shares": 943200
-      },
-      "qib": {
-       "pct": 1.01,
-       "shares": 37800
-      },
-      "retail": {
-       "pct": 68.8,
-       "shares": 2580000
-      }
-     },
      "sub": {
-      "nii": 0.95,
+      "total": 0.35,
       "qib": 3.76,
-      "retail": 0.08,
-      "total": 0.35
+      "nii": 0.95,
+      "retail": 0.08
      },
      "sub_at": "2026-12-15T17:29",
+     "reservation": {
+      "qib": {
+       "shares": 37800,
+       "pct": 1.01
+      },
+      "nii": {
+       "shares": 943200,
+       "pct": 25.15
+      },
+      "retail": {
+       "shares": 2580000,
+       "pct": 68.8
+      },
+      "market_maker": {
+       "shares": 189000,
+       "pct": 5.04
+      }
+     },
      "uses": [
       {
-       "cr": 26.0,
-       "use": "Loans"
+       "use": "Loans",
+       "cr": 26.0
       },
       {
-       "cr": 11.8,
-       "use": "Equipment"
+       "use": "Equipment",
+       "cr": 11.8
       },
       {
-       "cr": 10.28,
-       "use": "Renovation"
+       "use": "Renovation",
+       "cr": 10.28
       },
       {
-       "cr": 6.0,
-       "use": "Working Capital"
+       "use": "Working Capital",
+       "cr": 6.0
       }
      ]
     }
@@ -2239,34 +2239,34 @@
        8.0
       ]
      ],
-     "reservation": {
-      "market_maker": {
-       "pct": 5.03,
-       "shares": 105600
-      },
-      "nii": {
-       "pct": 47.45,
-       "shares": 996800
-      },
-      "retail": {
-       "pct": 47.52,
-       "shares": 998400
-      }
-     },
      "sub": {
+      "total": 1.12,
       "nii": 1.45,
-      "retail": 0.78,
-      "total": 1.12
+      "retail": 0.78
      },
      "sub_at": "2026-12-15T17:05",
+     "reservation": {
+      "nii": {
+       "shares": 996800,
+       "pct": 47.45
+      },
+      "retail": {
+       "shares": 998400,
+       "pct": 47.52
+      },
+      "market_maker": {
+       "shares": 105600,
+       "pct": 5.03
+      }
+     },
      "uses": [
       {
-       "cr": 9.95,
-       "use": "Capital"
+       "use": "Capital",
+       "cr": 9.95
       },
       {
-       "cr": 1.39,
-       "use": "Corporate"
+       "use": "Corporate",
+       "cr": 1.39
       }
      ]
     }
@@ -2341,24 +2341,24 @@
      ],
      "uses": [
       {
-       "cr": 107.55,
-       "use": "Power"
+       "use": "Power",
+       "cr": 107.55
       },
       {
-       "cr": 8.3,
-       "use": "CBG"
+       "use": "CBG",
+       "cr": 8.3
       },
       {
-       "cr": 10.53,
-       "use": "Capacity"
+       "use": "Capacity",
+       "cr": 10.53
       },
       {
-       "cr": 6.54,
-       "use": "Warehouses"
+       "use": "Warehouses",
+       "cr": 6.54
       },
       {
-       "cr": 60.0,
-       "use": "Debt"
+       "use": "Debt",
+       "cr": 60.0
       }
      ]
     }
