@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:45+05:30",
+  "generated_at": "2026-12-15T18:01+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -7607,10 +7607,6 @@
       ],
       "gmp_history": [
         {
-          "date": "2026-12-03",
-          "gmp": 19
-        },
-        {
           "date": "2026-12-04",
           "gmp": 16
         },
@@ -7657,7 +7653,7 @@
       ],
       "history_source": "Tracker B",
       "gmp_low": 0.5,
-      "gmp_high": 19,
+      "gmp_high": 17,
       "exchange": "SME",
       "gmp": 0.5,
       "gmp_asof": "2026-12-14T09:11",
@@ -7735,14 +7731,14 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 3,
-          "at": "2026-12-10T09:01"
-        },
-        {
           "source": "Tracker B",
           "gmp": 3,
           "at": "2026-12-14T09:11"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 3,
+          "at": "2026-12-10T09:01"
         },
         {
           "source": "Tracker C",
@@ -13890,8 +13886,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 92,
-          "at": "2026-12-15T16:11"
+          "gmp": 91,
+          "at": "2026-12-15T17:56"
         }
       ],
       "gmp_history": [
@@ -13901,7 +13897,7 @@
         },
         {
           "date": "2026-12-08",
-          "gmp": 50.5
+          "gmp": 50
         },
         {
           "date": "2026-12-09",
@@ -13909,11 +13905,11 @@
         },
         {
           "date": "2026-12-10",
-          "gmp": 83
+          "gmp": 77
         },
         {
           "date": "2026-12-11",
-          "gmp": 80
+          "gmp": 82.5
         },
         {
           "date": "2026-12-12",
@@ -13925,21 +13921,21 @@
         },
         {
           "date": "2026-12-14",
-          "gmp": 97
+          "gmp": 89.5
         },
         {
           "date": "2026-12-15",
-          "gmp": 90
+          "gmp": 91
         }
       ],
-      "history_source": "Tracker C",
+      "history_source": "Tracker B",
       "gmp_low": 22,
       "gmp_high": 100,
       "exchange": "SME",
-      "gmp": 90,
-      "gmp_asof": "2026-12-15T17:02",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 21.33,
+      "gmp": 91,
+      "gmp_asof": "2026-12-15T17:56",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 21.56,
       "gmp_spread": {
         "min": 90,
         "max": 94,
@@ -13949,7 +13945,7 @@
       },
       "gmp_trend": {
         "dir": "rising",
-        "change": 8,
+        "change": 9,
         "days": 3,
         "since": "2026-12-13"
       },
@@ -14928,67 +14924,67 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 58,
-          "at": "2026-12-15T15:00"
+          "gmp": 48,
+          "at": "2026-12-15T18:01"
         },
         {
           "source": "Tracker B",
-          "gmp": 50,
-          "at": "2026-12-15T16:26"
+          "gmp": 50.5,
+          "at": "2026-12-15T17:56"
         }
       ],
       "gmp_history": [
         {
           "date": "2026-12-08",
-          "gmp": 25.5
+          "gmp": 20
         },
         {
           "date": "2026-12-09",
-          "gmp": 29
+          "gmp": 26
         },
         {
           "date": "2026-12-10",
-          "gmp": 38.5
+          "gmp": 34
         },
         {
           "date": "2026-12-11",
-          "gmp": 46.5
+          "gmp": 49
         },
         {
           "date": "2026-12-12",
-          "gmp": 52.5
+          "gmp": 49
         },
         {
           "date": "2026-12-13",
-          "gmp": 55
+          "gmp": 49
         },
         {
           "date": "2026-12-14",
-          "gmp": 57
+          "gmp": 58
         },
         {
           "date": "2026-12-15",
-          "gmp": 50
+          "gmp": 48
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 15,
       "gmp_high": 65,
       "exchange": "SME",
-      "gmp": 50,
-      "gmp_asof": "2026-12-15T16:26",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 39.37,
+      "gmp": 48,
+      "gmp_asof": "2026-12-15T18:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 37.8,
       "gmp_spread": {
         "min": 48,
-        "max": 58,
-        "diff": 10,
+        "max": 50.5,
+        "diff": 2.5,
         "n": 3,
-        "diff_pct_of_price": 7.87
+        "diff_pct_of_price": 1.97
       },
       "gmp_trend": {
-        "dir": "falling",
-        "change": -5,
+        "dir": "steady",
+        "change": -1,
         "days": 3,
         "since": "2026-12-13"
       },
@@ -15262,7 +15258,7 @@
       "sector": "Consumer Electronics",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T17:45"
+        "at": "2026-12-15T18:01"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -15325,8 +15321,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 6,
-          "at": "2026-12-15T17:15"
+          "gmp": 3,
+          "at": "2026-12-15T18:01"
         }
       ],
       "gmp_history": [
@@ -15355,16 +15351,16 @@
       "gmp_low": 3,
       "gmp_high": 9,
       "exchange": "SME",
-      "gmp": 6,
-      "gmp_asof": "2026-12-15T17:15",
+      "gmp": 3,
+      "gmp_asof": "2026-12-15T18:01",
       "gmp_source_latest": "Tracker D",
-      "gmp_pct": 5.45,
+      "gmp_pct": 2.73,
       "gmp_spread": {
         "min": 3,
-        "max": 6,
-        "diff": 3,
+        "max": 3,
+        "diff": 0,
         "n": 2,
-        "diff_pct_of_price": 2.73
+        "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
         "dir": "falling",
@@ -15813,7 +15809,7 @@
       "sector": "Hotels & Resorts",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T17:45"
+        "at": "2026-12-15T18:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -16206,7 +16202,7 @@
         "total": 2.18
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-15T17:42",
+      "sub_asof": "2026-12-15T17:56",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -16391,7 +16387,7 @@
       "sector": "Textiles / Home Furnishings",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T17:45"
+        "at": "2026-12-15T18:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -16492,6 +16488,20 @@
       "price": 77,
       "segment": "SME",
       "size_cr": 16.18,
+      "registrar": "KFin Technologies Limited",
+      "lead_managers": [
+        "Finshore Management Services Limited"
+      ],
+      "reservation": {
+        "nii": 47.45,
+        "retail": 47.52,
+        "market_maker": 5.03
+      },
+      "sector": "EdTech and SaaS",
+      "issue_split": {
+        "fresh_cr": 12.95,
+        "ofs_cr": 3.23
+      },
       "tracker_rating": 3,
       "reservation_detail": {
         "market_maker": {
@@ -16507,11 +16517,6 @@
           "shares": 998400
         }
       },
-      "reservation": {
-        "nii": 47.45,
-        "retail": 47.52,
-        "market_maker": 5.03
-      },
       "uses": [
         {
           "cr": 9.95,
@@ -16522,14 +16527,13 @@
           "use": "Corporate"
         }
       ],
-      "sector": "Other Telecom Services",
       "sub": {
-        "nii": 0.71,
-        "retail": 0.45,
-        "total": 0.58
+        "retail": 0.78,
+        "nii": 1.0,
+        "total": 1.12
       },
-      "sub_basis": "Tracker D",
-      "sub_asof": "2026-12-15T14:57",
+      "sub_basis": "Tracker B",
+      "sub_asof": "2026-12-15T17:56",
       "gmp_sources": [
         {
           "source": "Tracker D",
@@ -16540,6 +16544,11 @@
           "source": "Tracker C",
           "gmp": 8,
           "at": "2026-12-15T17:02"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 8,
+          "at": "2026-12-15T17:56"
         }
       ],
       "gmp_history": [
@@ -16548,18 +16557,18 @@
           "gmp": 8
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker B",
       "gmp_low": 8,
       "gmp_high": 8,
       "gmp": 8,
-      "gmp_asof": "2026-12-15T17:15",
-      "gmp_source_latest": "Tracker D",
+      "gmp_asof": "2026-12-15T17:56",
+      "gmp_source_latest": "Tracker B",
       "gmp_pct": 10.39,
       "gmp_spread": {
         "min": 8,
         "max": 8,
         "diff": 0,
-        "n": 2,
+        "n": 3,
         "diff_pct_of_price": 0.0
       },
       "status": "open",
@@ -16649,37 +16658,37 @@
       "size_cr": 3350.0,
       "tracker_rating": 1,
       "reservation_detail": {
-        "anchor": {
-          "pct": 44.99,
-          "shares": 1159269231
-        },
-        "bnii": {
-          "pct": 10.0,
-          "shares": 257615384
-        },
-        "employee": {
-          "pct": 0.03,
-          "shares": 833333
-        },
-        "nii": {
-          "pct": 15.0,
-          "shares": 386423076
-        },
         "qib": {
-          "pct": 74.98,
-          "shares": 1932115384
+          "shares": 1932115384,
+          "pct": 74.98
+        },
+        "anchor": {
+          "shares": 1159269231,
+          "pct": 44.99
         },
         "qib_ex_anchor": {
-          "pct": 29.99,
-          "shares": 772846153
+          "shares": 772846153,
+          "pct": 29.99
         },
-        "retail": {
-          "pct": 10.0,
-          "shares": 257615384
+        "nii": {
+          "shares": 386423076,
+          "pct": 15.0
+        },
+        "bnii": {
+          "shares": 257615384,
+          "pct": 10.0
         },
         "snii": {
-          "pct": 5.0,
-          "shares": 128807692
+          "shares": 128807692,
+          "pct": 5.0
+        },
+        "retail": {
+          "shares": 257615384,
+          "pct": 10.0
+        },
+        "employee": {
+          "shares": 833333,
+          "pct": 0.03
         }
       },
       "reservation": {
@@ -16691,20 +16700,20 @@
       "anchor_shares": 1159269231,
       "uses": [
         {
-          "cr": 2512.5,
-          "use": "Investment"
+          "use": "Investment",
+          "cr": 2512.5
         }
       ],
       "sector": "Hotels & Resorts",
       "sub": {
-        "employee": 10.05,
-        "nii": 0.65,
-        "qib": 1.16,
-        "retail": 1.87,
-        "total": 1.16
+        "total": 1.89,
+        "qib": 1.71,
+        "nii": 1.58,
+        "retail": 2.85,
+        "employee": 14.26
       },
       "sub_basis": "Tracker D",
-      "sub_asof": "2026-12-15T11:48",
+      "sub_asof": "2026-12-15T17:06",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -16887,7 +16896,7 @@
       "sub_asof": "2026-12-15T14:51",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T17:45"
+        "at": "2026-12-15T18:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
