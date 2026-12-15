@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T11:00+05:30",
+  "generated_at": "2026-12-15T11:15+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-15T11:00+05:30",
+    "nse_ok_at": "2026-12-15T11:15+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -4231,14 +4231,14 @@
           "at": "2026-11-23T14:00"
         },
         {
-          "source": "Tracker C",
-          "gmp": 13,
-          "at": "2026-12-08T09:41"
-        },
-        {
           "source": "Tracker B",
           "gmp": 13,
           "at": "2026-12-08T15:26"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": 13,
+          "at": "2026-12-08T09:41"
         }
       ],
       "gmp_history": [
@@ -4811,11 +4811,6 @@
       "tracker_rating": 4,
       "gmp_sources": [
         {
-          "source": "Tracker C",
-          "gmp": 213,
-          "at": "2026-12-10T09:02"
-        },
-        {
           "source": "Tracker B",
           "gmp": 213,
           "at": "2026-12-10T15:25"
@@ -4824,6 +4819,11 @@
           "source": "Tracker D",
           "gmp": 235,
           "at": "2026-12-08T09:15"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": 213,
+          "at": "2026-12-10T09:02"
         }
       ],
       "gmp_history": [
@@ -11254,15 +11254,15 @@
       "segment": "SME",
       "sub": {
         "qib": 1.07,
-        "nii": 0.53,
-        "bnii": 0.41,
-        "snii": 0.77,
-        "retail": 1.6,
-        "employee": 8.71,
-        "total": 1.02
+        "nii": 0.56,
+        "bnii": 0.44,
+        "snii": 0.81,
+        "retail": 1.64,
+        "employee": 8.86,
+        "total": 1.04
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-15T10:57",
+      "sub_asof": "2026-12-15T11:12",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Axis Capital Limited, Citigroup Global Markets India Private Limited, Goldman Sachs (India) Securities Private Limited, ICICI Securities Limited, InCred Capital Financial Services Limited, Intensive Fiscal Services Private Limited, JM Financial Limited and SBI Capital Markets Limited"
@@ -11871,12 +11871,22 @@
           "retail": 1.6,
           "employee": 8.71,
           "total": 1.02
+        },
+        {
+          "at": "2026-12-15T11:15+05:30",
+          "qib": 1.07,
+          "nii": 0.56,
+          "bnii": 0.44,
+          "snii": 0.81,
+          "retail": 1.64,
+          "employee": 8.86,
+          "total": 1.04
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 1535867422.0,
-      "updated_on": "2026-12-15T11:00+05:30",
+      "updated_on": "2026-12-15T11:15+05:30",
       "drhp_url": "https://www.sebi.gov.in/filings/public-issues/jun-2026/oravel-stays-limited-udrhp-i_102455.html",
       "sector": "Hospitality and Travel Technology",
       "issue_split": {
@@ -13684,8 +13694,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 97,
-          "at": "2026-12-15T09:11"
+          "gmp": 93.5,
+          "at": "2026-12-15T11:11"
         }
       ],
       "gmp_history": [
@@ -13695,7 +13705,7 @@
         },
         {
           "date": "2026-12-08",
-          "gmp": 50.5
+          "gmp": 50
         },
         {
           "date": "2026-12-09",
@@ -13703,11 +13713,11 @@
         },
         {
           "date": "2026-12-10",
-          "gmp": 83
+          "gmp": 77
         },
         {
           "date": "2026-12-11",
-          "gmp": 80
+          "gmp": 82.5
         },
         {
           "date": "2026-12-12",
@@ -13719,31 +13729,31 @@
         },
         {
           "date": "2026-12-14",
-          "gmp": 97
+          "gmp": 89.5
         },
         {
           "date": "2026-12-15",
-          "gmp": 97
+          "gmp": 93.5
         }
       ],
-      "history_source": "Tracker C",
+      "history_source": "Tracker B",
       "gmp_low": 22,
       "gmp_high": 100,
       "exchange": "SME",
-      "gmp": 97,
-      "gmp_asof": "2026-12-15T10:02",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 22.99,
+      "gmp": 93.5,
+      "gmp_asof": "2026-12-15T11:11",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 22.16,
       "gmp_spread": {
-        "min": 94,
+        "min": 93.5,
         "max": 97,
-        "diff": 3,
+        "diff": 3.5,
         "n": 3,
-        "diff_pct_of_price": 0.71
+        "diff_pct_of_price": 0.83
       },
       "gmp_trend": {
         "dir": "rising",
-        "change": 15,
+        "change": 11.5,
         "days": 3,
         "since": "2026-12-13"
       },
@@ -13804,16 +13814,16 @@
       "price": 127,
       "segment": "SME",
       "sub": {
-        "qib": 1.17,
-        "nii": 62.82,
-        "bnii": 66.45,
-        "snii": 55.55,
-        "retail": 39.87,
-        "employee": 9.74,
-        "total": 24.93
+        "qib": 1.24,
+        "nii": 65.49,
+        "bnii": 69.27,
+        "snii": 57.92,
+        "retail": 41.59,
+        "employee": 10.35,
+        "total": 26.01
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-15T10:57",
+      "sub_asof": "2026-12-15T11:12",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "ICICI Securities Limited, Avendus Capital Private Limited and IIFL Capital Services Limited"
@@ -14420,12 +14430,22 @@
           "retail": 39.87,
           "employee": 9.74,
           "total": 24.93
+        },
+        {
+          "at": "2026-12-15T11:15+05:30",
+          "qib": 1.24,
+          "nii": 65.49,
+          "bnii": 69.27,
+          "snii": 57.92,
+          "retail": 41.59,
+          "employee": 10.35,
+          "total": 26.01
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 57736392.0,
-      "updated_on": "2026-12-15T11:00+05:30",
+      "updated_on": "2026-12-15T11:15+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_21082026022516_2DRHP.pdf",
       "sector": "Consumer Appliances and Electronics",
       "issue_split": {
@@ -14478,8 +14498,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 52,
-          "at": "2026-12-15T10:00"
+          "gmp": 55,
+          "at": "2026-12-15T11:15"
         },
         {
           "source": "Tracker B",
@@ -14490,55 +14510,55 @@
       "gmp_history": [
         {
           "date": "2026-12-08",
-          "gmp": 25.5
+          "gmp": 20
         },
         {
           "date": "2026-12-09",
-          "gmp": 29
+          "gmp": 26
         },
         {
           "date": "2026-12-10",
-          "gmp": 38.5
+          "gmp": 34
         },
         {
           "date": "2026-12-11",
-          "gmp": 46.5
+          "gmp": 49
         },
         {
           "date": "2026-12-12",
-          "gmp": 52.5
+          "gmp": 49
         },
         {
           "date": "2026-12-13",
-          "gmp": 55
+          "gmp": 49
         },
         {
           "date": "2026-12-14",
-          "gmp": 57
+          "gmp": 58
         },
         {
           "date": "2026-12-15",
-          "gmp": 53
+          "gmp": 55
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 15,
       "gmp_high": 65,
       "exchange": "SME",
-      "gmp": 53,
-      "gmp_asof": "2026-12-15T10:56",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 41.73,
+      "gmp": 55,
+      "gmp_asof": "2026-12-15T11:15",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 43.31,
       "gmp_spread": {
         "min": 52,
-        "max": 53,
-        "diff": 1,
+        "max": 55,
+        "diff": 3,
         "n": 3,
-        "diff_pct_of_price": 0.79
+        "diff_pct_of_price": 2.36
       },
       "gmp_trend": {
-        "dir": "falling",
-        "change": -2,
+        "dir": "rising",
+        "change": 6,
         "days": 3,
         "since": "2026-12-13"
       },
@@ -14600,7 +14620,7 @@
         "total": 0.0
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-15T10:57",
+      "sub_asof": "2026-12-15T11:12",
       "registrar": "Bigshare Services Private Limited",
       "lead_managers": [
         "Mark Corporate Advisors Private Limited"
@@ -14625,7 +14645,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 3750000.0,
-      "updated_on": "2026-12-15T11:00+05:30",
+      "updated_on": "2026-12-15T11:15+05:30",
       "tracker_rating": 3,
       "reservation_detail": {
         "market_maker": {
@@ -14761,7 +14781,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 3445200.0,
-      "updated_on": "2026-12-15T11:00+05:30",
+      "updated_on": "2026-12-15T11:15+05:30",
       "tracker_rating": 1,
       "uses": [
         {
@@ -14772,7 +14792,7 @@
       "sector": "Consumer Electronics",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T11:00"
+        "at": "2026-12-15T11:15"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -14824,7 +14844,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 203489154.0,
-      "updated_on": "2026-12-15T11:00+05:30",
+      "updated_on": "2026-12-15T11:15+05:30",
       "tracker_rating": 1,
       "uses": [
         {
@@ -14841,8 +14861,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 5,
-          "at": "2026-12-15T10:00"
+          "gmp": 6,
+          "at": "2026-12-15T11:15"
         }
       ],
       "gmp_history": [
@@ -14871,16 +14891,16 @@
       "gmp_low": 5,
       "gmp_high": 9,
       "exchange": "SME",
-      "gmp": 5,
-      "gmp_asof": "2026-12-15T10:02",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 4.55,
+      "gmp": 6,
+      "gmp_asof": "2026-12-15T11:15",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 5.45,
       "gmp_spread": {
         "min": 5,
-        "max": 5,
-        "diff": 0,
+        "max": 6,
+        "diff": 1,
         "n": 2,
-        "diff_pct_of_price": 0.0
+        "diff_pct_of_price": 0.91
       },
       "gmp_trend": {
         "dir": "falling",
@@ -14956,7 +14976,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 61117647.0,
-      "updated_on": "2026-12-15T11:00+05:30",
+      "updated_on": "2026-12-15T11:15+05:30",
       "tracker_rating": 3,
       "uses": [
         {
@@ -14989,8 +15009,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 9,
-          "at": "2026-12-15T10:00"
+          "gmp": 8.5,
+          "at": "2026-12-15T11:15"
         }
       ],
       "gmp_history": [
@@ -15019,16 +15039,16 @@
       "gmp_low": 5,
       "gmp_high": 10,
       "exchange": "SME",
-      "gmp": 9,
-      "gmp_asof": "2026-12-15T10:02",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 12.5,
+      "gmp": 8.5,
+      "gmp_asof": "2026-12-15T11:15",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 11.81,
       "gmp_spread": {
-        "min": 9,
+        "min": 8.5,
         "max": 9,
-        "diff": 0,
+        "diff": 0.5,
         "n": 2,
-        "diff_pct_of_price": 0.0
+        "diff_pct_of_price": 0.69
       },
       "gmp_trend": {
         "dir": "rising",
@@ -15295,6 +15315,62 @@
     {
       "boa": "2026-12-23",
       "close": "2026-12-22",
+      "from_peers": true,
+      "id": "anjali-labtech",
+      "listing": "2026-12-28",
+      "lot": 27,
+      "name": "Anjali Labtech",
+      "open": "2026-12-18",
+      "price": 539,
+      "segment": "MAIN",
+      "size_cr": 1100.0,
+      "tracker_rating": 4,
+      "gmp_sources": [
+        {
+          "source": "Tracker C",
+          "gmp": 210,
+          "at": "2026-12-15T10:02"
+        }
+      ],
+      "gmp_history": [
+        {
+          "date": "2026-12-15",
+          "gmp": 210
+        }
+      ],
+      "history_source": "Tracker C",
+      "gmp_low": 210,
+      "gmp_high": 210,
+      "gmp": 210,
+      "gmp_asof": "2026-12-15T10:02",
+      "gmp_source_latest": "Tracker C",
+      "gmp_pct": 38.96,
+      "status": "upcoming",
+      "news": [
+        {
+          "date": "2026-12-15",
+          "source": "cnbctv18.com",
+          "title": "Anjali LabTech announces IPO price band; issue to open on December 18",
+          "url": "https://www.cnbctv18.com/market/anjali-labtech-announces-ipo-price-band-subscription-to-open-on-december-18-20054542.htm"
+        },
+        {
+          "date": "2026-12-15",
+          "source": "freepressjournal.in",
+          "title": "Anjali Labtech Set For ₹1,100 Crore IPO Debut, Diamond Maker Eyes Over ₹9,000 Crore Valuation",
+          "url": "https://www.freepressjournal.in/business/anjali-labtech-set-for-1100-crore-ipo-debut-diamond-maker-eyes-over-9000-crore-valuation"
+        },
+        {
+          "date": "2026-12-15",
+          "source": "BusinessLine",
+          "title": "Anjali Labtech to launch ₹1,100-cr IPO on Dec 18; valuation pegged at ₹9,000 crore",
+          "url": "https://www.thehindubusinessline.com/markets/anjali-labtech-to-launch-1100-cr-ipo-on-dec-18-valuation-pegged-at-9000-crore/article71816556.ece"
+        }
+      ],
+      "unconfirmed": true
+    },
+    {
+      "boa": "2026-12-23",
+      "close": "2026-12-22",
       "exchange": "BSE SME",
       "from_peers": true,
       "id": "apar-advertisers",
@@ -15557,7 +15633,7 @@
         "total": 0.66
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-15T11:00",
+      "sub_asof": "2026-12-15T11:13",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -15571,8 +15647,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 25,
-          "at": "2026-12-15T10:00"
+          "gmp": 1,
+          "at": "2026-12-15T11:15"
         }
       ],
       "gmp_history": [
@@ -15602,18 +15678,18 @@
         }
       ],
       "history_source": "Tracker C",
-      "gmp_low": 10,
+      "gmp_low": 1,
       "gmp_high": 34,
-      "gmp": 17.5,
-      "gmp_asof": "2026-12-15T10:56",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 9.83,
+      "gmp": 1,
+      "gmp_asof": "2026-12-15T11:15",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 0.56,
       "gmp_spread": {
-        "min": 17.5,
+        "min": 1,
         "max": 25,
-        "diff": 7.5,
+        "diff": 24,
         "n": 3,
-        "diff_pct_of_price": 4.21
+        "diff_pct_of_price": 13.48
       },
       "gmp_trend": {
         "dir": "falling",
@@ -15746,7 +15822,7 @@
       "sector": "Textiles / Home Furnishings",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T11:00"
+        "at": "2026-12-15T11:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -15793,7 +15869,7 @@
       "sector": "Hotels & Resorts",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T11:00"
+        "at": "2026-12-15T11:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -15942,14 +16018,26 @@
       },
       "sub_basis": "Tracker C",
       "sub_asof": null,
-      "gmp_watch": {
-        "sources": 2,
-        "at": "2026-12-15T11:00"
-      },
-      "gmp_sources": [],
-      "gmp_history": [],
-      "gmp": null,
-      "gmp_pct": null,
+      "gmp_sources": [
+        {
+          "source": "Tracker D",
+          "gmp": 8,
+          "at": "2026-12-15T11:15"
+        }
+      ],
+      "gmp_history": [
+        {
+          "date": "2026-12-15",
+          "gmp": 8
+        }
+      ],
+      "history_source": "Tracker D",
+      "gmp_low": 8,
+      "gmp_high": 8,
+      "gmp": 8,
+      "gmp_asof": "2026-12-15T11:15",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 10.39,
       "status": "open",
       "news": [
         {
@@ -15999,7 +16087,7 @@
       "sub_asof": "2026-12-10T19:05",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T10:56"
+        "at": "2026-12-15T11:06"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -16234,13 +16322,13 @@
       ],
       "sector": "Paper and Paper Products",
       "sub": {
-        "total": 0.08
+        "total": 0.09
       },
       "sub_basis": "Tracker D",
       "sub_asof": null,
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T11:00"
+        "at": "2026-12-15T11:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -16419,68 +16507,6 @@
           "source": "freepressjournal.in",
           "title": "Ujin Pharma Set To Tap Primary Market With ₹293 Crore IPO, Eyes ₹1,172 Crore Valuation",
           "url": "https://www.freepressjournal.in/business/ujin-pharma-set-to-tap-primary-market-with-293-crore-ipo-eyes-1172-crore-valuation"
-        }
-      ],
-      "unconfirmed": true
-    },
-    {
-      "id": "anjali-labtech",
-      "name": "Anjali Labtech",
-      "segment": "MAIN",
-      "price": 539,
-      "price_low": null,
-      "lot": 27,
-      "size_cr": 1100.0,
-      "open": "2026-12-18",
-      "close": "2026-12-22",
-      "boa": "2026-12-23",
-      "listing": "2026-12-28",
-      "anchor": null,
-      "rating": null,
-      "sub": null,
-      "updated_on": "2026-12-15T11:00+05:30",
-      "from_peers": true,
-      "tracker_rating": 4,
-      "lot_basis": "tracker",
-      "gmp_sources": [
-        {
-          "source": "Tracker C",
-          "gmp": 210,
-          "at": "2026-12-15T10:02"
-        }
-      ],
-      "gmp_history": [
-        {
-          "date": "2026-12-15",
-          "gmp": 210
-        }
-      ],
-      "history_source": "Tracker C",
-      "gmp_low": 210,
-      "gmp_high": 210,
-      "gmp": 210,
-      "gmp_asof": "2026-12-15T10:02",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 38.96,
-      "status": "upcoming",
-      "news": [
-        {
-          "date": "2026-12-15",
-          "source": "cnbctv18.com",
-          "title": "Anjali LabTech announces IPO price band; issue to open on December 18",
-          "url": "https://www.cnbctv18.com/market/anjali-labtech-announces-ipo-price-band-subscription-to-open-on-december-18-20054542.htm"
-        },
-        {
-          "date": "2026-12-15",
-          "source": "freepressjournal.in",
-          "title": "Anjali Labtech Set For ₹1,100 Crore IPO Debut, Diamond Maker Eyes Over ₹9,000 Crore Valuation",
-          "url": "https://www.freepressjournal.in/business/anjali-labtech-set-for-1100-crore-ipo-debut-diamond-maker-eyes-over-9000-crore-valuation"
-        },
-        {
-          "date": "2026-12-15",
-          "source": "BusinessLine",
-          "title": "Anjali Labtech to launch ₹1,100-cr IPO on Dec 18; valuation pegged at ₹9,000 crore",
-          "url": "https://www.thehindubusinessline.com/markets/anjali-labtech-to-launch-1100-cr-ipo-on-dec-18-valuation-pegged-at-9000-crore/article71816556.ece"
         }
       ],
       "unconfirmed": true
