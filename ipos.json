@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T16:15+05:30",
+  "generated_at": "2026-12-15T16:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-15T16:15+05:30",
+    "nse_ok_at": "2026-12-15T16:31+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -3447,34 +3447,22 @@
           "source": "Public trackers",
           "gmp": 12,
           "at": "2026-11-23T14:15"
-        },
-        {
-          "source": "Tracker C",
-          "gmp": 1.5,
-          "at": "2026-12-03T09:37"
         }
       ],
       "gmp_history": [
         {
-          "date": "2026-12-03",
-          "gmp": 1.5
+          "date": "2026-11-23",
+          "gmp": 12
         }
       ],
-      "history_source": "Tracker C",
-      "gmp_low": 1.5,
+      "history_source": "Public trackers",
+      "gmp_low": 12,
       "gmp_high": 12,
       "exchange": "SME",
-      "gmp": 1.5,
-      "gmp_asof": "2026-12-03T09:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 0.79,
-      "gmp_spread": {
-        "min": 1.5,
-        "max": 12,
-        "diff": 10.5,
-        "n": 2,
-        "diff_pct_of_price": 5.5
-      },
+      "gmp": 12,
+      "gmp_asof": "2026-11-23T14:15",
+      "gmp_source_latest": "Public trackers",
+      "gmp_pct": 6.28,
       "status": "closed",
       "unconfirmed": false
     },
@@ -4803,14 +4791,14 @@
       "tracker_rating": 4,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 235,
-          "at": "2026-12-08T09:15"
-        },
-        {
           "source": "Tracker B",
           "gmp": 213,
           "at": "2026-12-10T15:25"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 235,
+          "at": "2026-12-08T09:15"
         },
         {
           "source": "Tracker C",
@@ -6078,14 +6066,14 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 3,
-          "at": "2026-12-07T13:45"
-        },
-        {
           "source": "Tracker B",
           "gmp": 1,
           "at": "2026-12-08T06:11"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 3,
+          "at": "2026-12-07T13:45"
         },
         {
           "source": "Tracker C",
@@ -6737,14 +6725,14 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 4,
-          "at": "2026-12-09T09:15"
-        },
-        {
           "source": "Tracker B",
           "gmp": 12,
           "at": "2026-12-11T15:30"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 4,
+          "at": "2026-12-09T09:15"
         },
         {
           "source": "Tracker C",
@@ -11248,13 +11236,13 @@
         "qib": 1.58,
         "nii": 1.45,
         "bnii": 1.25,
-        "snii": 1.84,
-        "retail": 2.51,
-        "employee": 12.89,
-        "total": 1.72
+        "snii": 1.85,
+        "retail": 2.55,
+        "employee": 12.96,
+        "total": 1.73
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-15T16:12",
+      "sub_asof": "2026-12-15T16:27",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Axis Capital Limited, Citigroup Global Markets India Private Limited, Goldman Sachs (India) Securities Private Limited, ICICI Securities Limited, InCred Capital Financial Services Limited, Intensive Fiscal Services Private Limited, JM Financial Limited and SBI Capital Markets Limited"
@@ -12073,12 +12061,22 @@
           "retail": 2.51,
           "employee": 12.89,
           "total": 1.72
+        },
+        {
+          "at": "2026-12-15T16:31+05:30",
+          "qib": 1.58,
+          "nii": 1.45,
+          "bnii": 1.25,
+          "snii": 1.85,
+          "retail": 2.55,
+          "employee": 12.96,
+          "total": 1.73
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 1535867422.0,
-      "updated_on": "2026-12-15T16:15+05:30",
+      "updated_on": "2026-12-15T16:31+05:30",
       "drhp_url": "https://www.sebi.gov.in/filings/public-issues/jun-2026/oravel-stays-limited-udrhp-i_102455.html",
       "sector": "Hospitality and Travel Technology",
       "issue_split": {
@@ -12088,8 +12086,8 @@
       "gmp_sources": [
         {
           "source": "Tracker B",
-          "gmp": 0.05,
-          "at": "2026-12-15T15:11"
+          "gmp": 0.3,
+          "at": "2026-12-15T16:26"
         }
       ],
       "gmp_history": [
@@ -12127,20 +12125,20 @@
         },
         {
           "date": "2026-12-15",
-          "gmp": 0.05
+          "gmp": 0.3
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 0.05,
       "gmp_high": 0.75,
       "exchange": "SME",
-      "gmp": 0.05,
-      "gmp_asof": "2026-12-15T15:11",
+      "gmp": 0.3,
+      "gmp_asof": "2026-12-15T16:26",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 0.38,
+      "gmp_pct": 2.31,
       "gmp_trend": {
         "dir": "falling",
-        "change": -0.45,
+        "change": -0.2,
         "days": 3,
         "since": "2026-12-13"
       },
@@ -14007,15 +14005,15 @@
       "segment": "SME",
       "sub": {
         "qib": 143.61,
-        "nii": 146.11,
+        "nii": 146.22,
         "bnii": 160.68,
-        "snii": 116.96,
-        "retail": 78.99,
-        "employee": 22.11,
-        "total": 131.89
+        "snii": 117.31,
+        "retail": 80.05,
+        "employee": 22.31,
+        "total": 132.12
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-15T16:12",
+      "sub_asof": "2026-12-15T16:27",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "ICICI Securities Limited, Avendus Capital Private Limited and IIFL Capital Services Limited"
@@ -14832,12 +14830,22 @@
           "retail": 78.99,
           "employee": 22.11,
           "total": 131.89
+        },
+        {
+          "at": "2026-12-15T16:31+05:30",
+          "qib": 143.61,
+          "nii": 146.22,
+          "bnii": 160.68,
+          "snii": 117.31,
+          "retail": 80.05,
+          "employee": 22.31,
+          "total": 132.12
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 57736392.0,
-      "updated_on": "2026-12-15T16:15+05:30",
+      "updated_on": "2026-12-15T16:31+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_21082026022516_2DRHP.pdf",
       "sector": "Consumer Appliances and Electronics",
       "issue_split": {
@@ -14895,8 +14903,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 49.5,
-          "at": "2026-12-15T16:11"
+          "gmp": 50,
+          "at": "2026-12-15T16:26"
         }
       ],
       "gmp_history": [
@@ -14930,17 +14938,17 @@
         },
         {
           "date": "2026-12-15",
-          "gmp": 49.5
+          "gmp": 50
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 15,
       "gmp_high": 65,
       "exchange": "SME",
-      "gmp": 49.5,
-      "gmp_asof": "2026-12-15T16:11",
+      "gmp": 50,
+      "gmp_asof": "2026-12-15T16:26",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 38.98,
+      "gmp_pct": 39.37,
       "gmp_spread": {
         "min": 47,
         "max": 58,
@@ -14950,7 +14958,7 @@
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -5.5,
+        "change": -5,
         "days": 3,
         "since": "2026-12-13"
       },
@@ -15042,7 +15050,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 3750000.0,
-      "updated_on": "2026-12-15T16:15+05:30",
+      "updated_on": "2026-12-15T16:31+05:30",
       "tracker_rating": 3,
       "reservation_detail": {
         "market_maker": {
@@ -15181,7 +15189,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 3445200.0,
-      "updated_on": "2026-12-15T16:15+05:30",
+      "updated_on": "2026-12-15T16:31+05:30",
       "tracker_rating": 1,
       "reservation_detail": {
         "bnii": {
@@ -15224,7 +15232,7 @@
       "sector": "Consumer Electronics",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T16:15"
+        "at": "2026-12-15T16:31"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -15276,7 +15284,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 203489154.0,
-      "updated_on": "2026-12-15T16:15+05:30",
+      "updated_on": "2026-12-15T16:31+05:30",
       "tracker_rating": 2,
       "sector": "Microfinance Institutions",
       "gmp_sources": [
@@ -15390,7 +15398,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 61117647.0,
-      "updated_on": "2026-12-15T16:15+05:30",
+      "updated_on": "2026-12-15T16:31+05:30",
       "tracker_rating": 3,
       "uses": [
         {
@@ -15508,7 +15516,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 86418887.0,
-      "updated_on": "2026-12-15T16:15+05:30",
+      "updated_on": "2026-12-15T16:31+05:30",
       "tracker_rating": 4,
       "gmp_sources": [
         {
@@ -15568,6 +15576,100 @@
           "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/carlsberg-india-ipo-to-open-on-december-17-check-key-details/articleshow/136694650.cms"
         }
       ],
+      "unconfirmed": false
+    },
+    {
+      "id": "applcontnr",
+      "name": "APPL Containers",
+      "lot": 18,
+      "size_cr": 306.72,
+      "boa": "2026-12-22",
+      "listing": "2026-12-24",
+      "anchor": null,
+      "rating": null,
+      "symbol": "APPLCONTNR",
+      "official": true,
+      "open": "2026-12-17",
+      "close": "2026-12-21",
+      "price": 819,
+      "segment": "SME",
+      "registrar": "Bigshare Services Private Limited",
+      "lead_managers": [
+        "Cumulative Capital Private Limited and Shannon Advisors Private Limited"
+      ],
+      "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_APPLCONTNR.zip",
+      "retail_max": 200000,
+      "cutoff_time": "5:00 PM",
+      "price_low": 774,
+      "sub_history": null,
+      "series": "Equity",
+      "nse_status": "Forthcoming",
+      "shares_offered": 3745000.0,
+      "updated_on": "2026-12-15T16:31+05:30",
+      "tracker_rating": 1,
+      "uses": [
+        {
+          "cr": 55.0,
+          "use": "Capital"
+        },
+        {
+          "cr": 16.0,
+          "use": "Debt"
+        }
+      ],
+      "sector": "Industrial Products",
+      "gmp_sources": [
+        {
+          "source": "Tracker C",
+          "gmp": 24,
+          "at": "2026-12-15T15:37"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 24,
+          "at": "2026-12-15T16:31"
+        }
+      ],
+      "gmp_history": [
+        {
+          "date": "2026-12-12",
+          "gmp": 18
+        },
+        {
+          "date": "2026-12-13",
+          "gmp": 18
+        },
+        {
+          "date": "2026-12-14",
+          "gmp": 24
+        },
+        {
+          "date": "2026-12-15",
+          "gmp": 24
+        }
+      ],
+      "history_source": "Tracker C",
+      "gmp_low": 18,
+      "gmp_high": 24,
+      "exchange": "SME",
+      "gmp": 24,
+      "gmp_asof": "2026-12-15T16:31",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 2.93,
+      "gmp_spread": {
+        "min": 24,
+        "max": 24,
+        "diff": 0,
+        "n": 2,
+        "diff_pct_of_price": 0.0
+      },
+      "gmp_trend": {
+        "dir": "steady",
+        "change": 6,
+        "days": 3,
+        "since": "2026-12-13"
+      },
+      "status": "upcoming",
       "unconfirmed": false
     },
     {
@@ -15672,14 +15774,14 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 1,
-          "at": "2026-12-08T09:15"
-        },
-        {
           "source": "Tracker B",
           "gmp": 2.5,
           "at": "2026-12-10T15:25"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 1,
+          "at": "2026-12-08T09:15"
         },
         {
           "source": "Tracker C",
@@ -15887,91 +15989,6 @@
       "unconfirmed": true
     },
     {
-      "boa": "2026-12-22",
-      "close": "2026-12-21",
-      "from_peers": true,
-      "id": "appl-containers",
-      "listing": "2026-12-24",
-      "lot": 18,
-      "name": "Appl Containers",
-      "open": "2026-12-17",
-      "price": 819,
-      "segment": "MAIN",
-      "size_cr": 306.72,
-      "tracker_rating": 1,
-      "uses": [
-        {
-          "cr": 55.0,
-          "use": "Capital"
-        },
-        {
-          "cr": 16.0,
-          "use": "Debt"
-        }
-      ],
-      "sector": "Industrial Products",
-      "gmp_sources": [
-        {
-          "source": "Tracker C",
-          "gmp": 24,
-          "at": "2026-12-15T13:02"
-        },
-        {
-          "source": "Tracker D",
-          "gmp": 24,
-          "at": "2026-12-15T16:01"
-        }
-      ],
-      "gmp_history": [
-        {
-          "date": "2026-12-12",
-          "gmp": 18
-        },
-        {
-          "date": "2026-12-13",
-          "gmp": 18
-        },
-        {
-          "date": "2026-12-14",
-          "gmp": 24
-        },
-        {
-          "date": "2026-12-15",
-          "gmp": 24
-        }
-      ],
-      "history_source": "Tracker C",
-      "gmp_low": 18,
-      "gmp_high": 24,
-      "gmp": 24,
-      "gmp_asof": "2026-12-15T16:01",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 2.93,
-      "gmp_spread": {
-        "min": 24,
-        "max": 24,
-        "diff": 0,
-        "n": 2,
-        "diff_pct_of_price": 0.0
-      },
-      "gmp_trend": {
-        "dir": "steady",
-        "change": 6,
-        "days": 3,
-        "since": "2026-12-13"
-      },
-      "status": "upcoming",
-      "news": [
-        {
-          "date": "2026-12-11",
-          "source": "BusinessLine",
-          "title": "APPL Containers' ₹307-cr IPO to open on Dec 17",
-          "url": "https://www.thehindubusinessline.com/markets/appl-containers-307-cr-ipo-to-open-on-dec-17/article71802759.ece"
-        }
-      ],
-      "unconfirmed": true
-    },
-    {
       "boa": "2026-12-16",
       "close": "2026-12-15",
       "exchange": "BSE SME",
@@ -16036,13 +16053,13 @@
         }
       ],
       "sub": {
-        "retail": 2.14,
+        "retail": 1.95,
         "nii": 1.0,
         "qib": 3.88,
-        "total": 2.15
+        "total": 2.0
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-15T16:12",
+      "sub_asof": "2026-12-15T16:18",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -16227,7 +16244,7 @@
       "sector": "Textiles / Home Furnishings",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T16:15"
+        "at": "2026-12-15T16:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -16274,7 +16291,7 @@
       "sector": "Hotels & Resorts",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T16:15"
+        "at": "2026-12-15T16:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -16778,7 +16795,7 @@
       "sub_asof": "2026-12-15T14:51",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T16:15"
+        "at": "2026-12-15T16:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
