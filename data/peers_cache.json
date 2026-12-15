@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-16T00:02+05:30",
+  "fetched_at": "2026-12-16T00:15+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -819,7 +819,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-16T00:02+05:30",
+  "fetched_at": "2026-12-16T00:15+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1704,7 +1704,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-16T00:02+05:30",
+  "fetched_at": "2026-12-16T00:15+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1940,52 +1940,52 @@
        1.0
       ]
      ],
-     "sub": {
-      "total": 1.89,
-      "qib": 1.71,
-      "nii": 1.58,
-      "retail": 2.85,
-      "employee": 14.26
-     },
-     "sub_at": "2026-12-15T17:06",
      "reservation": {
-      "qib": {
-       "shares": 1932115384,
-       "pct": 74.98
-      },
       "anchor": {
-       "shares": 1159269231,
-       "pct": 44.99
-      },
-      "qib_ex_anchor": {
-       "shares": 772846153,
-       "pct": 29.99
-      },
-      "nii": {
-       "shares": 386423076,
-       "pct": 15.0
+       "pct": 44.99,
+       "shares": 1159269231
       },
       "bnii": {
-       "shares": 257615384,
-       "pct": 10.0
-      },
-      "snii": {
-       "shares": 128807692,
-       "pct": 5.0
-      },
-      "retail": {
-       "shares": 257615384,
-       "pct": 10.0
+       "pct": 10.0,
+       "shares": 257615384
       },
       "employee": {
-       "shares": 833333,
-       "pct": 0.03
+       "pct": 0.03,
+       "shares": 833333
+      },
+      "nii": {
+       "pct": 15.0,
+       "shares": 386423076
+      },
+      "qib": {
+       "pct": 74.98,
+       "shares": 1932115384
+      },
+      "qib_ex_anchor": {
+       "pct": 29.99,
+       "shares": 772846153
+      },
+      "retail": {
+       "pct": 10.0,
+       "shares": 257615384
+      },
+      "snii": {
+       "pct": 5.0,
+       "shares": 128807692
       }
      },
+     "sub": {
+      "employee": 14.26,
+      "nii": 1.58,
+      "qib": 1.71,
+      "retail": 2.85,
+      "total": 1.89
+     },
+     "sub_at": "2026-12-15T17:06",
      "uses": [
       {
-       "use": "Investment",
-       "cr": 2512.5
+       "cr": 2512.5,
+       "use": "Investment"
       }
      ]
     }
