@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:31+05:30",
+  "generated_at": "2026-12-15T09:45+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-15T09:31+05:30",
+    "nse_ok_at": "2026-12-15T09:45+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -5532,11 +5532,6 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 6,
-          "at": "2026-12-09T09:15"
-        },
-        {
           "source": "Tracker C",
           "gmp": 14,
           "at": "2026-12-11T09:37"
@@ -5545,6 +5540,11 @@
           "source": "Tracker B",
           "gmp": 14,
           "at": "2026-12-11T15:30"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 6,
+          "at": "2026-12-09T09:15"
         }
       ],
       "gmp_history": [
@@ -6086,11 +6086,6 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 3,
-          "at": "2026-12-07T13:45"
-        },
-        {
           "source": "Tracker B",
           "gmp": 1,
           "at": "2026-12-08T06:11"
@@ -6099,6 +6094,11 @@
           "source": "Tracker C",
           "gmp": 2.5,
           "at": "2026-12-07T12:02"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 3,
+          "at": "2026-12-07T13:45"
         }
       ],
       "gmp_history": [
@@ -11936,10 +11936,10 @@
         "Kotak Mahindra Capital Company Limited, Axis Capital Limited, DAM Capital Advisors Limited and JM Financial Limited"
       ],
       "reservation": {
-        "qib": 49.75,
-        "nii": 14.98,
-        "retail": 34.96,
-        "employee": 0.31
+        "qib": 27.69,
+        "nii": 21.55,
+        "retail": 50.29,
+        "employee": 0.46
       },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_FIBE.zip",
       "retail_max": 200000,
@@ -12652,47 +12652,6 @@
         "ofs_cr": 668.39
       },
       "tracker_rating": 1,
-      "reservation_detail": {
-        "anchor": {
-          "pct": 29.96,
-          "shares": 23704912
-        },
-        "bnii": {
-          "pct": 9.99,
-          "shares": 7901638
-        },
-        "employee": {
-          "pct": 0.31,
-          "shares": 246914
-        },
-        "nii": {
-          "pct": 14.98,
-          "shares": 11852457
-        },
-        "qib": {
-          "pct": 49.75,
-          "shares": 39356409
-        },
-        "qib_ex_anchor": {
-          "pct": 19.78,
-          "shares": 15651497
-        },
-        "retail": {
-          "pct": 34.96,
-          "shares": 27655732
-        },
-        "snii": {
-          "pct": 4.99,
-          "shares": 3950819
-        }
-      },
-      "anchor_shares": 23704912,
-      "uses": [
-        {
-          "cr": 562.6,
-          "use": "Onward Lending"
-        }
-      ],
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -12882,8 +12841,9 @@
         "IIFL Capital Services Limited, Motilal Oswal Investment Advisors Limited, Nuvama Wealth Management Limited"
       ],
       "reservation": {
-        "qib": 50.54,
-        "nii": 14.84
+        "qib": 28.57,
+        "nii": 21.43,
+        "retail": 50.0
       },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_LALBABA.zip",
       "retail_max": 200000,
@@ -13671,43 +13631,6 @@
         "ofs_cr": 287.0
       },
       "tracker_rating": 4,
-      "reservation_detail": {
-        "anchor": {
-          "pct": 29.67,
-          "shares": 6874405
-        },
-        "bnii": {
-          "pct": 9.89,
-          "shares": 2291469
-        },
-        "nii": {
-          "pct": 14.84,
-          "shares": 3437203
-        },
-        "qib": {
-          "pct": 50.54,
-          "shares": 11709407
-        },
-        "qib_ex_anchor": {
-          "pct": 20.87,
-          "shares": 4835002
-        },
-        "snii": {
-          "pct": 4.95,
-          "shares": 1145734
-        }
-      },
-      "anchor_shares": 6874405,
-      "uses": [
-        {
-          "cr": 265.03,
-          "use": "Expansion"
-        },
-        {
-          "cr": 250.0,
-          "use": "Debt"
-        }
-      ],
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -14728,7 +14651,7 @@
       "sector": "Consumer Electronics",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T09:31"
+        "at": "2026-12-15T09:45"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -15286,6 +15209,17 @@
       "segment": "MAIN",
       "size_cr": 306.72,
       "tracker_rating": 1,
+      "uses": [
+        {
+          "use": "Capital",
+          "cr": 55.0
+        },
+        {
+          "use": "Debt",
+          "cr": 16.0
+        }
+      ],
+      "sector": "Industrial Products",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -15295,7 +15229,7 @@
         {
           "source": "Tracker D",
           "gmp": 18,
-          "at": "2026-12-14T10:31"
+          "at": "2026-12-15T09:45"
         }
       ],
       "gmp_history": [
@@ -15319,10 +15253,10 @@
       "history_source": "Tracker C",
       "gmp_low": 18,
       "gmp_high": 24,
-      "gmp": 24,
-      "gmp_asof": "2026-12-15T06:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 2.93,
+      "gmp": 18,
+      "gmp_asof": "2026-12-15T09:45",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 2.2,
       "gmp_spread": {
         "min": 18,
         "max": 24,
@@ -15502,7 +15436,7 @@
         "total": 0.66
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-15T09:29",
+      "sub_asof": "2026-12-15T09:42",
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -15691,7 +15625,7 @@
       "sector": "Textiles / Home Furnishings",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T09:31"
+        "at": "2026-12-15T09:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -15713,9 +15647,32 @@
       "segment": "MAIN",
       "size_cr": 418.0,
       "tracker_rating": 1,
+      "uses": [
+        {
+          "use": "Expansion",
+          "cr": 62.88
+        },
+        {
+          "use": "Capital",
+          "cr": 28.41
+        },
+        {
+          "use": "Subsidiaries",
+          "cr": 21.7
+        },
+        {
+          "use": "Payment",
+          "cr": 29.3
+        },
+        {
+          "use": "Investment",
+          "cr": 12.1
+        }
+      ],
+      "sector": "Hotels & Resorts",
       "gmp_watch": {
-        "sources": 1,
-        "at": "2026-12-15T08:01"
+        "sources": 2,
+        "at": "2026-12-15T09:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -15861,7 +15818,7 @@
       "sector": "Other Telecom Services",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T09:31"
+        "at": "2026-12-15T09:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -15916,7 +15873,7 @@
       "sub_asof": "2026-12-10T19:05",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T09:26"
+        "at": "2026-12-15T09:41"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -16128,7 +16085,7 @@
       "sector": "Paper and Paper Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-15T09:31"
+        "at": "2026-12-15T09:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
