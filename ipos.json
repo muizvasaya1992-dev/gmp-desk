@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T23:15+05:30",
+  "generated_at": "2026-12-16T23:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-16T23:15+05:30",
+    "nse_ok_at": "2026-12-16T23:31+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -5520,7 +5520,7 @@
       ],
       "history_source": "Tracker B",
       "gmp_low": 4,
-      "gmp_high": 25,
+      "gmp_high": 15,
       "exchange": "SME",
       "gmp": 14,
       "gmp_asof": "2026-12-11T15:30",
@@ -6647,11 +6647,6 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 4,
-          "at": "2026-12-09T09:15"
-        },
-        {
           "source": "Tracker C",
           "gmp": 12,
           "at": "2026-12-11T09:37"
@@ -6660,6 +6655,11 @@
           "source": "Tracker B",
           "gmp": 12,
           "at": "2026-12-11T15:30"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 4,
+          "at": "2026-12-09T09:15"
         }
       ],
       "gmp_history": [
@@ -16041,31 +16041,31 @@
         {
           "source": "Tracker D",
           "gmp": 85,
-          "at": "2026-12-16T20:31"
+          "at": "2026-12-16T23:31"
         }
       ],
       "gmp_history": [
         {
           "date": "2026-12-14",
-          "gmp": 99
+          "gmp": 115
         },
         {
           "date": "2026-12-15",
-          "gmp": 101
+          "gmp": 90
         },
         {
           "date": "2026-12-16",
-          "gmp": 90
+          "gmp": 85
         }
       ],
-      "history_source": "Tracker C",
+      "history_source": "Tracker D",
       "gmp_low": 85,
       "gmp_high": 125,
       "exchange": "SME",
-      "gmp": 90,
-      "gmp_asof": "2026-12-16T22:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 21.18,
+      "gmp": 85,
+      "gmp_asof": "2026-12-16T23:31",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 20.0,
       "gmp_spread": {
         "min": 85,
         "max": 90,
@@ -16075,7 +16075,7 @@
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -9,
+        "change": -30,
         "days": 3,
         "since": "2026-12-14"
       },
@@ -16360,7 +16360,7 @@
       "sector": "Hotels & Resorts",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-16T23:15"
+        "at": "2026-12-16T23:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -16462,7 +16462,7 @@
       "sector": "Textiles / Home Furnishings",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-16T23:15"
+        "at": "2026-12-16T23:31"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -16820,7 +16820,7 @@
       "sector": "Outdoor Advertising",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-16T23:15"
+        "at": "2026-12-16T23:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -17198,8 +17198,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 12,
-          "at": "2026-12-16T23:01"
+          "gmp": 8,
+          "at": "2026-12-16T23:26"
         }
       ],
       "gmp_history": [
@@ -17209,26 +17209,26 @@
         },
         {
           "date": "2026-12-16",
-          "gmp": 12
+          "gmp": 8
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 8,
       "gmp_high": 12,
-      "gmp": 12,
-      "gmp_asof": "2026-12-16T23:01",
+      "gmp": 8,
+      "gmp_asof": "2026-12-16T23:26",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 15.58,
+      "gmp_pct": 10.39,
       "gmp_spread": {
         "min": 8,
-        "max": 12,
-        "diff": 4,
+        "max": 8,
+        "diff": 0,
         "n": 3,
-        "diff_pct_of_price": 5.19
+        "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
-        "dir": "rising",
-        "change": 4,
+        "dir": "steady",
+        "change": 0,
         "days": 2,
         "since": "2026-12-15"
       },
