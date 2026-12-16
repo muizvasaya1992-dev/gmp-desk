@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:45+05:30",
+  "generated_at": "2026-12-16T13:00+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-16T12:45+05:30",
+    "nse_ok_at": "2026-12-16T13:00+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -4799,11 +4799,6 @@
       "tracker_rating": 4,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 235,
-          "at": "2026-12-08T09:15"
-        },
-        {
           "source": "Tracker B",
           "gmp": 213,
           "at": "2026-12-10T15:25"
@@ -4812,6 +4807,11 @@
           "source": "Tracker C",
           "gmp": 213,
           "at": "2026-12-10T09:02"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 235,
+          "at": "2026-12-08T09:15"
         }
       ],
       "gmp_history": [
@@ -7712,11 +7712,6 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 3,
-          "at": "2026-12-10T09:01"
-        },
-        {
           "source": "Tracker B",
           "gmp": 3,
           "at": "2026-12-14T09:11"
@@ -7725,6 +7720,11 @@
           "source": "Tracker C",
           "gmp": 3,
           "at": "2026-12-14T09:37"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 3,
+          "at": "2026-12-10T09:01"
         }
       ],
       "gmp_history": [
@@ -14982,7 +14982,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 3750000.0,
-      "updated_on": "2026-12-16T12:45+05:30",
+      "updated_on": "2026-12-16T13:00+05:30",
       "tracker_rating": 3,
       "reservation_detail": {
         "market_maker": {
@@ -15094,13 +15094,13 @@
       "price": 118,
       "segment": "SME",
       "sub": {
-        "retail": 0.21,
+        "retail": 0.22,
         "nii": 1.0,
         "qib": 4.5,
-        "total": 1.43
+        "total": 1.44
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-16T12:43",
+      "sub_asof": "2026-12-16T12:56",
       "registrar": "Cameo Corporate Services Limited",
       "lead_managers": [
         "Indcap Advisors Private Limited and Hem Securities Limited"
@@ -15125,7 +15125,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 3445200.0,
-      "updated_on": "2026-12-16T12:45+05:30",
+      "updated_on": "2026-12-16T13:00+05:30",
       "reservation": {
         "qib": 47.38,
         "nii": 14.3,
@@ -15172,7 +15172,7 @@
       ],
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-16T12:45"
+        "at": "2026-12-16T13:00"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -15212,11 +15212,11 @@
         "bnii": 0.02,
         "snii": 0.05,
         "retail": 0.07,
-        "employee": 0.25,
-        "total": 0.04
+        "employee": 0.26,
+        "total": 0.05
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-16T12:42",
+      "sub_asof": "2026-12-16T12:57",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Axis Capital Limited, Avendus Capital Private Limited, IIFL Capital Services Limited, Kotak Mahindra Capital Company Limited, SBI Capital Markets Limited"
@@ -15339,12 +15339,22 @@
           "retail": 0.07,
           "employee": 0.25,
           "total": 0.04
+        },
+        {
+          "at": "2026-12-16T13:00+05:30",
+          "qib": 0.0,
+          "nii": 0.03,
+          "bnii": 0.02,
+          "snii": 0.05,
+          "retail": 0.07,
+          "employee": 0.26,
+          "total": 0.05
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 142828578.0,
-      "updated_on": "2026-12-16T12:45+05:30",
+      "updated_on": "2026-12-16T13:00+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_13082026231409_DRHP.pdf",
       "reservation": {
         "qib": 50.0,
@@ -15365,13 +15375,13 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 2,
-          "at": "2026-12-16T12:45"
+          "gmp": 1,
+          "at": "2026-12-16T13:00"
         },
         {
           "source": "Tracker B",
-          "gmp": 1,
-          "at": "2026-12-16T12:31"
+          "gmp": 1.5,
+          "at": "2026-12-16T12:56"
         }
       ],
       "gmp_history": [
@@ -15397,27 +15407,27 @@
         },
         {
           "date": "2026-12-16",
-          "gmp": 1
+          "gmp": 1.5
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 1,
       "gmp_high": 9,
       "exchange": "SME",
-      "gmp": 2,
-      "gmp_asof": "2026-12-16T12:45",
+      "gmp": 1,
+      "gmp_asof": "2026-12-16T13:00",
       "gmp_source_latest": "Tracker D",
-      "gmp_pct": 1.82,
+      "gmp_pct": 0.91,
       "gmp_spread": {
         "min": 1,
-        "max": 2,
-        "diff": 1,
+        "max": 1.5,
+        "diff": 0.5,
         "n": 3,
-        "diff_pct_of_price": 0.91
+        "diff_pct_of_price": 0.45
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -8,
+        "change": -7.5,
         "days": 3,
         "since": "2026-12-14"
       },
@@ -15479,14 +15489,14 @@
       "segment": "SME",
       "sub": {
         "qib": 0.41,
-        "nii": 0.96,
-        "bnii": 1.22,
-        "snii": 0.45,
-        "retail": 0.33,
-        "total": 0.49
+        "nii": 1.03,
+        "bnii": 1.31,
+        "snii": 0.48,
+        "retail": 0.35,
+        "total": 0.52
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-16T12:42",
+      "sub_asof": "2026-12-16T12:57",
       "registrar": "Bigshare Services Private Limited",
       "lead_managers": [
         "Pantomath Capital Advisors Private Limited"
@@ -15599,12 +15609,21 @@
           "snii": 0.45,
           "retail": 0.33,
           "total": 0.49
+        },
+        {
+          "at": "2026-12-16T13:00+05:30",
+          "qib": 0.41,
+          "nii": 1.03,
+          "bnii": 1.31,
+          "snii": 0.48,
+          "retail": 0.35,
+          "total": 0.52
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 42367648.0,
-      "updated_on": "2026-12-16T12:45+05:30",
+      "updated_on": "2026-12-16T13:00+05:30",
       "drhp_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/sillverton-industries-limited_95023.html",
       "reservation": {
         "qib": 50.0,
@@ -15759,7 +15778,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 86418887.0,
-      "updated_on": "2026-12-16T12:45+05:30",
+      "updated_on": "2026-12-16T13:00+05:30",
       "tracker_rating": 4,
       "uses": [
         {
@@ -15777,30 +15796,30 @@
         {
           "source": "Tracker D",
           "gmp": 101,
-          "at": "2026-12-16T10:00"
+          "at": "2026-12-16T13:00"
         }
       ],
       "gmp_history": [
         {
           "date": "2026-12-14",
-          "gmp": 99
+          "gmp": 115
         },
         {
           "date": "2026-12-15",
-          "gmp": 101
+          "gmp": 90
         },
         {
           "date": "2026-12-16",
           "gmp": 101
         }
       ],
-      "history_source": "Tracker C",
+      "history_source": "Tracker D",
       "gmp_low": 90,
       "gmp_high": 125,
       "exchange": "SME",
       "gmp": 101,
-      "gmp_asof": "2026-12-16T12:02",
-      "gmp_source_latest": "Tracker C",
+      "gmp_asof": "2026-12-16T13:00",
+      "gmp_source_latest": "Tracker D",
       "gmp_pct": 23.76,
       "gmp_spread": {
         "min": 101,
@@ -15810,8 +15829,8 @@
         "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": 2,
+        "dir": "falling",
+        "change": -14,
         "days": 3,
         "since": "2026-12-14"
       },
@@ -15865,7 +15884,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 3745000.0,
-      "updated_on": "2026-12-16T12:45+05:30",
+      "updated_on": "2026-12-16T13:00+05:30",
       "tracker_rating": 1,
       "uses": [
         {
@@ -15963,7 +15982,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 19151400.0,
-      "updated_on": "2026-12-16T12:45+05:30",
+      "updated_on": "2026-12-16T13:00+05:30",
       "tracker_rating": 1,
       "uses": [
         {
@@ -15989,7 +16008,7 @@
         {
           "source": "Tracker D",
           "gmp": 5,
-          "at": "2026-12-16T10:00"
+          "at": "2026-12-16T13:00"
         }
       ],
       "gmp_history": [
@@ -16011,8 +16030,8 @@
       "gmp_high": 5,
       "exchange": "SME",
       "gmp": 5,
-      "gmp_asof": "2026-12-16T12:02",
-      "gmp_source_latest": "Tracker C",
+      "gmp_asof": "2026-12-16T13:00",
+      "gmp_source_latest": "Tracker D",
       "gmp_pct": 3.27,
       "gmp_spread": {
         "min": 5,
@@ -16057,7 +16076,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 16072573.0,
-      "updated_on": "2026-12-16T12:45+05:30",
+      "updated_on": "2026-12-16T13:00+05:30",
       "tracker_rating": 1,
       "uses": [
         {
@@ -16084,7 +16103,7 @@
       "sector": "Hotels & Resorts",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-16T12:45"
+        "at": "2026-12-16T13:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -16454,7 +16473,7 @@
       "sector": "Outdoor Advertising",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-16T12:45"
+        "at": "2026-12-16T13:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -16622,14 +16641,14 @@
       "sub_asof": null,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 1,
-          "at": "2026-12-10T09:01"
-        },
-        {
           "source": "Tracker C",
           "gmp": 0.5,
           "at": "2026-12-14T09:37"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 1,
+          "at": "2026-12-10T09:01"
         }
       ],
       "gmp_history": [
@@ -16705,14 +16724,14 @@
       "tracker_rating": 1,
       "uses": [
         {
-          "cr": 48.78,
-          "use": "Borrowings"
+          "use": "Borrowings",
+          "cr": 48.78
         }
       ],
       "sector": "Textiles / Home Furnishings",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-16T12:45"
+        "at": "2026-12-16T13:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -16853,12 +16872,12 @@
         }
       ],
       "sub": {
-        "retail": 1.76,
+        "retail": 1.52,
         "nii": 1.0,
-        "total": 2.0
+        "total": 1.7
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-16T12:42",
+      "sub_asof": "2026-12-16T12:56",
       "gmp_sources": [
         {
           "source": "Tracker D",
@@ -17025,7 +17044,7 @@
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-16T12:45"
+        "at": "2026-12-16T13:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -17240,13 +17259,13 @@
         "retail": 0.15,
         "nii": 1.0,
         "qib": 1.06,
-        "total": 0.82
+        "total": 0.63
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-16T12:41",
+      "sub_asof": "2026-12-16T12:56",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-16T12:45"
+        "at": "2026-12-16T13:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
