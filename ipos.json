@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:45+05:30",
+  "generated_at": "2026-12-17T03:00+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-17T02:45+05:30",
+    "nse_ok_at": "2026-12-17T03:00+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -14782,10 +14782,10 @@
       "price": 194,
       "segment": "SME",
       "sub": {
-        "nii": 0.83,
+        "total": 0.43,
         "qib": 3.76,
-        "retail": 0.23,
-        "total": 0.43
+        "nii": 0.83,
+        "retail": 0.23
       },
       "sub_basis": "Tracker D",
       "sub_asof": "2026-12-16T17:18",
@@ -14816,21 +14816,21 @@
       "updated_on": "2026-12-17T00:01+05:30",
       "tracker_rating": 3,
       "reservation_detail": {
-        "market_maker": {
-          "pct": 5.04,
-          "shares": 189000
+        "qib": {
+          "shares": 37800,
+          "pct": 1.01
         },
         "nii": {
-          "pct": 25.15,
-          "shares": 943200
-        },
-        "qib": {
-          "pct": 1.01,
-          "shares": 37800
+          "shares": 943200,
+          "pct": 25.15
         },
         "retail": {
-          "pct": 68.8,
-          "shares": 2580000
+          "shares": 2580000,
+          "pct": 68.8
+        },
+        "market_maker": {
+          "shares": 189000,
+          "pct": 5.04
         }
       },
       "reservation": {
@@ -14841,20 +14841,20 @@
       },
       "uses": [
         {
-          "cr": 26.0,
-          "use": "Loans"
+          "use": "Loans",
+          "cr": 26.0
         },
         {
-          "cr": 11.8,
-          "use": "Equipment"
+          "use": "Equipment",
+          "cr": 11.8
         },
         {
-          "cr": 10.28,
-          "use": "Renovation"
+          "use": "Renovation",
+          "cr": 10.28
         },
         {
-          "cr": 6.0,
-          "use": "Working Capital"
+          "use": "Working Capital",
+          "cr": 6.0
         }
       ],
       "sector": "Healthcare",
@@ -15345,37 +15345,37 @@
       },
       "tracker_rating": 1,
       "reservation_detail": {
-        "anchor": {
-          "pct": 29.81,
-          "shares": 57351817
-        },
-        "bnii": {
-          "pct": 9.94,
-          "shares": 19117273
-        },
-        "employee": {
-          "pct": 0.63,
-          "shares": 1210000
-        },
-        "nii": {
-          "pct": 14.91,
-          "shares": 28675909
-        },
         "qib": {
-          "pct": 49.69,
-          "shares": 95586363
+          "shares": 95586363,
+          "pct": 49.69
+        },
+        "anchor": {
+          "shares": 57351817,
+          "pct": 29.81
         },
         "qib_ex_anchor": {
-          "pct": 19.87,
-          "shares": 38234546
+          "shares": 38234546,
+          "pct": 19.87
         },
-        "retail": {
-          "pct": 34.78,
-          "shares": 66910454
+        "nii": {
+          "shares": 28675909,
+          "pct": 14.91
+        },
+        "bnii": {
+          "shares": 19117273,
+          "pct": 9.94
         },
         "snii": {
-          "pct": 4.97,
-          "shares": 9558636
+          "shares": 9558636,
+          "pct": 4.97
+        },
+        "retail": {
+          "shares": 66910454,
+          "pct": 34.78
+        },
+        "employee": {
+          "shares": 1210000,
+          "pct": 0.63
         }
       },
       "anchor_shares": 57351817,
@@ -15810,55 +15810,55 @@
       },
       "tracker_rating": 2,
       "reservation_detail": {
-        "anchor": {
-          "pct": 30.0,
-          "shares": 17708332
-        },
-        "bnii": {
-          "pct": 10.0,
-          "shares": 5902778
-        },
-        "nii": {
-          "pct": 15.0,
-          "shares": 8854167
-        },
         "qib": {
-          "pct": 50.0,
-          "shares": 29513889
+          "shares": 29513889,
+          "pct": 50.0
+        },
+        "anchor": {
+          "shares": 17708332,
+          "pct": 30.0
         },
         "qib_ex_anchor": {
-          "pct": 20.0,
-          "shares": 11805557
+          "shares": 11805557,
+          "pct": 20.0
         },
-        "retail": {
-          "pct": 35.0,
-          "shares": 20659722
+        "nii": {
+          "shares": 8854167,
+          "pct": 15.0
+        },
+        "bnii": {
+          "shares": 5902778,
+          "pct": 10.0
         },
         "snii": {
-          "pct": 5.0,
-          "shares": 2951389
+          "shares": 2951389,
+          "pct": 5.0
+        },
+        "retail": {
+          "shares": 20659722,
+          "pct": 35.0
         }
       },
       "uses": [
         {
-          "cr": 107.55,
-          "use": "Power"
+          "use": "Power",
+          "cr": 107.55
         },
         {
-          "cr": 8.3,
-          "use": "CBG"
+          "use": "CBG",
+          "cr": 8.3
         },
         {
-          "cr": 10.53,
-          "use": "Capacity"
+          "use": "Capacity",
+          "cr": 10.53
         },
         {
-          "cr": 6.54,
-          "use": "Warehouses"
+          "use": "Warehouses",
+          "cr": 6.54
         },
         {
-          "cr": 60.0,
-          "use": "Debt"
+          "use": "Debt",
+          "cr": 60.0
         }
       ],
       "gmp_sources": [
@@ -16368,7 +16368,7 @@
       "sector": "Hotels & Resorts",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-17T02:45"
+        "at": "2026-12-17T03:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -16480,7 +16480,7 @@
       "sector": "Textiles / Home Furnishings",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-17T02:45"
+        "at": "2026-12-17T03:00"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -16846,7 +16846,7 @@
       "sector": "Outdoor Advertising",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-17T02:45"
+        "at": "2026-12-17T03:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -17181,27 +17181,27 @@
       },
       "tracker_rating": 3,
       "reservation_detail": {
-        "market_maker": {
-          "pct": 5.03,
-          "shares": 105600
-        },
         "nii": {
-          "pct": 47.45,
-          "shares": 996800
+          "shares": 996800,
+          "pct": 47.45
         },
         "retail": {
-          "pct": 47.52,
-          "shares": 998400
+          "shares": 998400,
+          "pct": 47.52
+        },
+        "market_maker": {
+          "shares": 105600,
+          "pct": 5.03
         }
       },
       "uses": [
         {
-          "cr": 9.95,
-          "use": "Capital"
+          "use": "Capital",
+          "cr": 9.95
         },
         {
-          "cr": 1.39,
-          "use": "Corporate"
+          "use": "Corporate",
+          "cr": 1.39
         }
       ],
       "sub": {
@@ -17531,43 +17531,43 @@
       },
       "tracker_rating": 1,
       "reservation_detail": {
-        "bnii": {
-          "pct": 28.47,
-          "shares": 1137600
-        },
-        "market_maker": {
-          "pct": 5.11,
-          "shares": 204000
-        },
-        "nii": {
-          "pct": 42.7,
-          "shares": 1706400
-        },
         "qib": {
-          "pct": 9.49,
-          "shares": 379200
+          "shares": 379200,
+          "pct": 9.49
         },
         "qib_ex_anchor": {
-          "pct": 9.49,
-          "shares": 379200
+          "shares": 379200,
+          "pct": 9.49
         },
-        "retail": {
-          "pct": 42.7,
-          "shares": 1706400
+        "nii": {
+          "shares": 1706400,
+          "pct": 42.7
+        },
+        "bnii": {
+          "shares": 1137600,
+          "pct": 28.47
         },
         "snii": {
-          "pct": 14.23,
-          "shares": 568800
+          "shares": 568800,
+          "pct": 14.23
+        },
+        "retail": {
+          "shares": 1706400,
+          "pct": 42.7
+        },
+        "market_maker": {
+          "shares": 204000,
+          "pct": 5.11
         }
       },
       "uses": [
         {
-          "cr": 16.0,
-          "use": "Debt"
+          "use": "Debt",
+          "cr": 16.0
         },
         {
-          "cr": 15.5,
-          "use": "Operations"
+          "use": "Operations",
+          "cr": 15.5
         }
       ],
       "sub": {
