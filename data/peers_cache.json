@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-17T04:01+05:30",
+  "fetched_at": "2026-12-17T04:16+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -19,7 +19,7 @@
     "gmp_at": "2026-12-16T23:56",
     "sub_total": 1.06,
     "sub_retail": 0.62,
-    "sub_at": "2026-12-17T03:58",
+    "sub_at": "2026-12-17T04:11",
     "sub_cats": {
      "retail": 0.62,
      "nii": 2.47,
@@ -78,7 +78,7 @@
     "gmp_at": "2026-12-16T23:56",
     "sub_total": 0.37,
     "sub_retail": 0.11,
-    "sub_at": "2026-12-17T03:58",
+    "sub_at": "2026-12-17T04:10",
     "sub_cats": {
      "retail": 0.11,
      "nii": 0.05,
@@ -496,7 +496,7 @@
     "gmp_at": "2026-12-16T23:56",
     "sub_total": 4.68,
     "sub_retail": 4.08,
-    "sub_at": "2026-12-17T03:24",
+    "sub_at": "2026-12-17T04:11",
     "sub_cats": {
      "retail": 4.08,
      "nii": 1.0,
@@ -631,7 +631,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-17T04:01+05:30",
+  "fetched_at": "2026-12-17T04:16+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1516,7 +1516,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-17T04:01+05:30",
+  "fetched_at": "2026-12-17T04:16+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1619,43 +1619,43 @@
     "detail_url": "https://ipoindex.in/ipo/alps-digital-devices-sme-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 1.5,
-      "qib": 4.5,
-      "nii": 0.24,
-      "retail": 0.32
-     },
-     "sub_at": "2026-12-16T17:18",
      "reservation": {
-      "qib": {
-       "shares": 2279200,
-       "pct": 47.38
-      },
-      "nii": {
-       "shares": 687600,
-       "pct": 14.3
-      },
       "bnii": {
-       "shares": 457200,
-       "pct": 9.51
-      },
-      "snii": {
-       "shares": 230400,
-       "pct": 4.79
-      },
-      "retail": {
-       "shares": 1598400,
-       "pct": 33.23
+       "pct": 9.51,
+       "shares": 457200
       },
       "market_maker": {
-       "shares": 244800,
-       "pct": 5.09
+       "pct": 5.09,
+       "shares": 244800
+      },
+      "nii": {
+       "pct": 14.3,
+       "shares": 687600
+      },
+      "qib": {
+       "pct": 47.38,
+       "shares": 2279200
+      },
+      "retail": {
+       "pct": 33.23,
+       "shares": 1598400
+      },
+      "snii": {
+       "pct": 4.79,
+       "shares": 230400
       }
      },
+     "sub": {
+      "nii": 0.24,
+      "qib": 4.5,
+      "retail": 0.32,
+      "total": 1.5
+     },
+     "sub_at": "2026-12-16T17:18",
      "uses": [
       {
-       "use": "Capital",
-       "cr": 43.5
+       "cr": 43.5,
+       "use": "Capital"
       }
      ]
     }
@@ -2048,12 +2048,12 @@
      ],
      "uses": [
       {
-       "use": "Capital",
-       "cr": 55.0
+       "cr": 55.0,
+       "use": "Capital"
       },
       {
-       "use": "Debt",
-       "cr": 16.0
+       "cr": 16.0,
+       "use": "Debt"
       }
      ]
     }
@@ -2083,24 +2083,24 @@
     "detail": {
      "uses": [
       {
-       "use": "Expansion",
-       "cr": 62.88
+       "cr": 62.88,
+       "use": "Expansion"
       },
       {
-       "use": "Capital",
-       "cr": 28.41
+       "cr": 28.41,
+       "use": "Capital"
       },
       {
-       "use": "Subsidiaries",
-       "cr": 21.7
+       "cr": 21.7,
+       "use": "Subsidiaries"
       },
       {
-       "use": "Payment",
-       "cr": 29.3
+       "cr": 29.3,
+       "use": "Payment"
       },
       {
-       "use": "Investment",
-       "cr": 12.1
+       "cr": 12.1,
+       "use": "Investment"
       }
      ]
     }
@@ -2136,16 +2136,16 @@
      ],
      "uses": [
       {
-       "use": "Subsidiary",
-       "cr": 61.72
+       "cr": 61.72,
+       "use": "Subsidiary"
       },
       {
-       "use": "Subsidiary",
-       "cr": 21.64
+       "cr": 21.64,
+       "use": "Subsidiary"
       },
       {
-       "use": "Debt",
-       "cr": 32.0
+       "cr": 32.0,
+       "use": "Debt"
       }
      ]
     }
@@ -2189,8 +2189,8 @@
      ],
      "uses": [
       {
-       "use": "OFS",
-       "cr": 3672.8
+       "cr": 3672.8,
+       "use": "OFS"
       }
      ]
     }
@@ -2219,43 +2219,43 @@
     "live": true,
     "detail": {
      "reservation": {
-      "qib": {
-       "shares": 1184000,
-       "pct": 47.38
-      },
       "anchor": {
-       "shares": 710400,
-       "pct": 28.43
-      },
-      "qib_ex_anchor": {
-       "shares": 473600,
-       "pct": 18.95
-      },
-      "nii": {
-       "shares": 360000,
-       "pct": 14.4
+       "pct": 28.43,
+       "shares": 710400
       },
       "bnii": {
-       "shares": 240000,
-       "pct": 9.6
+       "pct": 9.6,
+       "shares": 240000
       },
-      "snii": {
-       "shares": 120000,
-       "pct": 4.8
+      "nii": {
+       "pct": 14.4,
+       "shares": 360000
+      },
+      "qib": {
+       "pct": 47.38,
+       "shares": 1184000
+      },
+      "qib_ex_anchor": {
+       "pct": 18.95,
+       "shares": 473600
       },
       "retail": {
-       "shares": 835200,
-       "pct": 33.42
+       "pct": 33.42,
+       "shares": 835200
+      },
+      "snii": {
+       "pct": 4.8,
+       "shares": 120000
       }
      },
      "uses": [
       {
-       "use": "Digitization",
-       "cr": 10.2
+       "cr": 10.2,
+       "use": "Digitization"
       },
       {
-       "use": "Expansion",
-       "cr": 3.71
+       "cr": 3.71,
+       "use": "Expansion"
       }
      ]
     }
