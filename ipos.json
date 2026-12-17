@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T09:31+05:30",
+  "generated_at": "2026-12-17T09:45+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-17T09:31+05:30",
+    "nse_ok_at": "2026-12-17T09:45+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -5468,11 +5468,6 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 6,
-          "at": "2026-12-09T09:15"
-        },
-        {
           "source": "Tracker C",
           "gmp": 14,
           "at": "2026-12-11T09:37"
@@ -5481,6 +5476,11 @@
           "source": "Tracker B",
           "gmp": 14,
           "at": "2026-12-11T15:30"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 6,
+          "at": "2026-12-09T09:15"
         }
       ],
       "gmp_history": [
@@ -14846,8 +14846,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 25,
-          "at": "2026-12-17T09:15"
+          "gmp": 35,
+          "at": "2026-12-17T09:45"
         }
       ],
       "gmp_history": [
@@ -14865,27 +14865,27 @@
         },
         {
           "date": "2026-12-17",
-          "gmp": 25
+          "gmp": 35
         }
       ],
       "history_source": "Tracker D",
       "gmp_low": 11,
       "gmp_high": 35,
       "exchange": "SME",
-      "gmp": 25,
-      "gmp_asof": "2026-12-17T09:15",
+      "gmp": 35,
+      "gmp_asof": "2026-12-17T09:45",
       "gmp_source_latest": "Tracker D",
-      "gmp_pct": 12.89,
+      "gmp_pct": 18.04,
       "gmp_spread": {
-        "min": 25,
+        "min": 35,
         "max": 35,
-        "diff": 10,
+        "diff": 0,
         "n": 2,
-        "diff_pct_of_price": 5.15
+        "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": 0,
+        "dir": "rising",
+        "change": 10,
         "days": 3,
         "since": "2026-12-15"
       },
@@ -14908,13 +14908,13 @@
       "price": 118,
       "segment": "SME",
       "sub": {
-        "retail": 0.33,
+        "retail": 0.32,
         "nii": 1.0,
         "qib": 4.5,
-        "total": 1.51
+        "total": 1.5
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-17T09:26",
+      "sub_asof": "2026-12-17T09:41",
       "registrar": "Cameo Corporate Services Limited",
       "lead_managers": [
         "Indcap Advisors Private Limited and Hem Securities Limited"
@@ -16573,7 +16573,7 @@
       "sector": "Textiles / Home Furnishings",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-17T09:31"
+        "at": "2026-12-17T09:45"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -16943,7 +16943,7 @@
       "sector": "Outdoor Advertising",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-17T09:31"
+        "at": "2026-12-17T09:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -17311,7 +17311,7 @@
         "total": 4.68
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-17T09:26",
+      "sub_asof": "2026-12-17T09:42",
       "gmp_sources": [
         {
           "source": "Tracker D",
@@ -17678,7 +17678,7 @@
         "total": 0.9
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-17T09:26",
+      "sub_asof": "2026-12-17T09:41",
       "gmp_sources": [
         {
           "source": "Tracker B",
