@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:00+05:30",
+  "generated_at": "2026-12-17T15:02+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-17T15:00+05:30",
+    "nse_ok_at": "2026-12-17T15:02+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -14763,10 +14763,13 @@
       "price": 194,
       "segment": "SME",
       "sub": {
-        "total": 1.42
+        "total": 1.73,
+        "qib": 3.76,
+        "nii": 1.94,
+        "retail": 1.63
       },
-      "sub_basis": "Tracker C",
-      "sub_asof": null,
+      "sub_basis": "Tracker D",
+      "sub_asof": "2026-12-17T15:01",
       "registrar": "Bigshare Services Private Limited",
       "lead_managers": [
         "Mark Corporate Advisors Private Limited"
@@ -14791,8 +14794,51 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 3750000.0,
-      "updated_on": "2026-12-17T15:00+05:30",
+      "updated_on": "2026-12-17T15:02+05:30",
       "tracker_rating": 1,
+      "reservation_detail": {
+        "qib": {
+          "shares": 37800,
+          "pct": 1.01
+        },
+        "nii": {
+          "shares": 943200,
+          "pct": 25.15
+        },
+        "retail": {
+          "shares": 2580000,
+          "pct": 68.8
+        },
+        "market_maker": {
+          "shares": 189000,
+          "pct": 5.04
+        }
+      },
+      "reservation": {
+        "qib": 1.01,
+        "nii": 25.15,
+        "retail": 68.8,
+        "market_maker": 5.04
+      },
+      "uses": [
+        {
+          "use": "Loans",
+          "cr": 26.0
+        },
+        {
+          "use": "Equipment",
+          "cr": 11.8
+        },
+        {
+          "use": "Renovation",
+          "cr": 10.28
+        },
+        {
+          "use": "Working Capital",
+          "cr": 6.0
+        }
+      ],
+      "sector": "Healthcare",
       "lot_basis": "tracker",
       "gmp_sources": [
         {
@@ -14895,11 +14941,12 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 3445200.0,
-      "updated_on": "2026-12-17T15:00+05:30",
+      "updated_on": "2026-12-17T15:02+05:30",
       "reservation": {
-        "qib": 50.0,
-        "nii": 15.0,
-        "retail": 35.0
+        "qib": 47.38,
+        "nii": 14.3,
+        "retail": 33.23,
+        "market_maker": 5.09
       },
       "sector": "Consumer Electronics Distribution",
       "issue_split": {
@@ -14907,6 +14954,38 @@
         "ofs_cr": 0.0
       },
       "tracker_rating": 1,
+      "reservation_detail": {
+        "bnii": {
+          "pct": 9.51,
+          "shares": 457200
+        },
+        "market_maker": {
+          "pct": 5.09,
+          "shares": 244800
+        },
+        "nii": {
+          "pct": 14.3,
+          "shares": 687600
+        },
+        "qib": {
+          "pct": 47.38,
+          "shares": 2279200
+        },
+        "retail": {
+          "pct": 33.23,
+          "shares": 1598400
+        },
+        "snii": {
+          "pct": 4.79,
+          "shares": 230400
+        }
+      },
+      "uses": [
+        {
+          "cr": 43.5,
+          "use": "Capital"
+        }
+      ],
       "lot_basis": "tracker",
       "gmp_sources": [
         {
@@ -14971,10 +15050,10 @@
         "Axis Capital Limited, Avendus Capital Private Limited, IIFL Capital Services Limited, Kotak Mahindra Capital Company Limited, SBI Capital Markets Limited"
       ],
       "reservation": {
-        "qib": 28.31,
-        "nii": 21.24,
-        "retail": 49.55,
-        "employee": 0.9
+        "qib": 49.69,
+        "nii": 14.91,
+        "retail": 34.78,
+        "employee": 0.63
       },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_SVATANTRA.zip",
       "retail_max": 200000,
@@ -15419,13 +15498,48 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 142828578.0,
-      "updated_on": "2026-12-17T15:00+05:30",
+      "updated_on": "2026-12-17T15:02+05:30",
       "sector": "NBFC / Microfinance",
       "issue_split": {
         "fresh_cr": 1366.21,
         "ofs_cr": 750.0
       },
       "tracker_rating": 1,
+      "reservation_detail": {
+        "qib": {
+          "shares": 95586363,
+          "pct": 49.69
+        },
+        "anchor": {
+          "shares": 57351817,
+          "pct": 29.81
+        },
+        "qib_ex_anchor": {
+          "shares": 38234546,
+          "pct": 19.87
+        },
+        "nii": {
+          "shares": 28675909,
+          "pct": 14.91
+        },
+        "bnii": {
+          "shares": 19117273,
+          "pct": 9.94
+        },
+        "snii": {
+          "shares": 9558636,
+          "pct": 4.97
+        },
+        "retail": {
+          "shares": 66910454,
+          "pct": 34.78
+        },
+        "employee": {
+          "shares": 1210000,
+          "pct": 0.63
+        }
+      },
+      "anchor_shares": 57351817,
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -15552,22 +15666,22 @@
       "segment": "SME",
       "sub": {
         "qib": 0.93,
-        "nii": 3.27,
-        "bnii": 3.89,
-        "snii": 2.03,
+        "nii": 3.28,
+        "bnii": 3.9,
+        "snii": 2.04,
         "retail": 1.61,
         "total": 1.78
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-17T14:57",
+      "sub_asof": "2026-12-17T15:00",
       "registrar": "Bigshare Services Private Limited",
       "lead_managers": [
         "Pantomath Capital Advisors Private Limited"
       ],
       "reservation": {
-        "qib": 49.13,
-        "nii": 15.26,
-        "retail": 35.61
+        "qib": 50.0,
+        "nii": 15.0,
+        "retail": 35.0
       },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_SILLVERTON.zip",
       "retail_max": 200000,
@@ -16028,12 +16142,21 @@
           "snii": 2.03,
           "retail": 1.61,
           "total": 1.78
+        },
+        {
+          "at": "2026-12-17T15:02+05:30",
+          "qib": 0.93,
+          "nii": 3.28,
+          "bnii": 3.9,
+          "snii": 2.04,
+          "retail": 1.61,
+          "total": 1.78
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 42367648.0,
-      "updated_on": "2026-12-17T15:00+05:30",
+      "updated_on": "2026-12-17T15:02+05:30",
       "drhp_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/sillverton-industries-limited_95023.html",
       "sector": "Paper & Paper Products",
       "issue_split": {
@@ -16041,6 +16164,58 @@
         "ofs_cr": 169.2
       },
       "tracker_rating": 2,
+      "reservation_detail": {
+        "qib": {
+          "shares": 29513889,
+          "pct": 50.0
+        },
+        "anchor": {
+          "shares": 17708332,
+          "pct": 30.0
+        },
+        "qib_ex_anchor": {
+          "shares": 11805557,
+          "pct": 20.0
+        },
+        "nii": {
+          "shares": 8854167,
+          "pct": 15.0
+        },
+        "bnii": {
+          "shares": 5902778,
+          "pct": 10.0
+        },
+        "snii": {
+          "shares": 2951389,
+          "pct": 5.0
+        },
+        "retail": {
+          "shares": 20659722,
+          "pct": 35.0
+        }
+      },
+      "uses": [
+        {
+          "use": "Power",
+          "cr": 107.55
+        },
+        {
+          "use": "CBG",
+          "cr": 8.3
+        },
+        {
+          "use": "Capacity",
+          "cr": 10.53
+        },
+        {
+          "use": "Warehouses",
+          "cr": 6.54
+        },
+        {
+          "use": "Debt",
+          "cr": 60.0
+        }
+      ],
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -16348,7 +16523,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 60493222.0,
-      "updated_on": "2026-12-17T15:00+05:30",
+      "updated_on": "2026-12-17T15:02+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/304596/IPO%20Prior/CarlsbergIndiaLimited_UDRHP1_20261028123111.pdf",
       "reservation": {
         "qib": 50.0,
@@ -16361,6 +16536,12 @@
         "ofs_cr": 3672.8
       },
       "tracker_rating": 4,
+      "uses": [
+        {
+          "cr": 3672.8,
+          "use": "OFS"
+        }
+      ],
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -16475,14 +16656,14 @@
       "segment": "SME",
       "sub": {
         "qib": 10.71,
-        "nii": 0.09,
+        "nii": 0.1,
         "bnii": 0.07,
-        "snii": 0.14,
+        "snii": 0.15,
         "retail": 0.21,
         "total": 3.19
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-17T14:57",
+      "sub_asof": "2026-12-17T15:00",
       "registrar": "Bigshare Services Private Limited",
       "lead_managers": [
         "Cumulative Capital Private Limited and Shannon Advisors Private Limited"
@@ -16675,12 +16856,21 @@
           "snii": 0.14,
           "retail": 0.21,
           "total": 3.19
+        },
+        {
+          "at": "2026-12-17T15:02+05:30",
+          "qib": 10.71,
+          "nii": 0.1,
+          "bnii": 0.07,
+          "snii": 0.15,
+          "retail": 0.21,
+          "total": 3.19
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 2621500.0,
-      "updated_on": "2026-12-17T15:00+05:30",
+      "updated_on": "2026-12-17T15:02+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_26092025061806_DRHP_APPL_Containers_Limited.pdf",
       "reservation": {
         "qib": 50.0,
@@ -16693,6 +16883,16 @@
         "ofs_cr": 205.98
       },
       "tracker_rating": 1,
+      "uses": [
+        {
+          "cr": 55.0,
+          "use": "Capital"
+        },
+        {
+          "cr": 16.0,
+          "use": "Debt"
+        }
+      ],
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -16798,13 +16998,13 @@
       "sub": {
         "qib": 0.17,
         "nii": 1.02,
-        "bnii": 1.47,
+        "bnii": 1.48,
         "snii": 0.11,
         "retail": 0.16,
         "total": 0.35
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-17T14:57",
+      "sub_asof": "2026-12-17T15:00",
       "registrar": "KFin Technologies Limited",
       "lead_managers": [
         "SMC Capitals Limited and Marwadi Chandarana Intermediaries Brokers Private Limited"
@@ -16997,12 +17197,21 @@
           "snii": 0.11,
           "retail": 0.16,
           "total": 0.35
+        },
+        {
+          "at": "2026-12-17T15:02+05:30",
+          "qib": 0.17,
+          "nii": 1.02,
+          "bnii": 1.48,
+          "snii": 0.11,
+          "retail": 0.16,
+          "total": 0.35
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 13405980.0,
-      "updated_on": "2026-12-17T15:00+05:30",
+      "updated_on": "2026-12-17T15:02+05:30",
       "reservation": {
         "qib": 50.0,
         "nii": 15.0,
@@ -17014,6 +17223,20 @@
         "ofs_cr": 111.42
       },
       "tracker_rating": 1,
+      "uses": [
+        {
+          "cr": 61.72,
+          "use": "Subsidiary"
+        },
+        {
+          "cr": 21.64,
+          "use": "Subsidiary"
+        },
+        {
+          "cr": 32.0,
+          "use": "Debt"
+        }
+      ],
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -17117,7 +17340,7 @@
         "total": 0.05
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-17T14:57",
+      "sub_asof": "2026-12-17T15:00",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Equirus Capital Limited and Motilal Oswal Investment Advisors Limited"
@@ -17189,7 +17412,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 11154928.0,
-      "updated_on": "2026-12-17T15:00+05:30",
+      "updated_on": "2026-12-17T15:02+05:30",
       "reservation": {
         "qib": 50.0,
         "nii": 15.0,
@@ -17201,6 +17424,28 @@
         "ofs_cr": 168.0
       },
       "tracker_rating": 1,
+      "uses": [
+        {
+          "cr": 62.88,
+          "use": "Expansion"
+        },
+        {
+          "cr": 28.41,
+          "use": "Capital"
+        },
+        {
+          "cr": 21.7,
+          "use": "Subsidiaries"
+        },
+        {
+          "cr": 29.3,
+          "use": "Payment"
+        },
+        {
+          "cr": 12.1,
+          "use": "Investment"
+        }
+      ],
       "gmp_sources": [
         {
           "source": "Tracker B",
@@ -17275,7 +17520,7 @@
       "series": "InvIT",
       "nse_status": "Forthcoming",
       "shares_offered": 52083289.0,
-      "updated_on": "2026-12-17T15:00+05:30",
+      "updated_on": "2026-12-17T15:02+05:30",
       "gmp_sources": [],
       "gmp_history": [],
       "exchange": "SME",
@@ -17339,7 +17584,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 6139200.0,
-      "updated_on": "2026-12-17T15:00+05:30",
+      "updated_on": "2026-12-17T15:02+05:30",
       "reservation": {
         "qib": 1.0,
         "nii": 25.0,
@@ -17351,9 +17596,15 @@
         "ofs_cr": 0.0
       },
       "tracker_rating": 1,
+      "uses": [
+        {
+          "cr": 48.78,
+          "use": "Borrowings"
+        }
+      ],
       "gmp_watch": {
-        "sources": 2,
-        "at": "2026-12-17T14:31"
+        "sources": 3,
+        "at": "2026-12-17T15:02"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -17399,7 +17650,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 21484373.0,
-      "updated_on": "2026-12-17T15:00+05:30",
+      "updated_on": "2026-12-17T15:02+05:30",
       "tracker_rating": 5,
       "gmp_sources": [
         {
@@ -17674,9 +17925,56 @@
       "segment": "SME",
       "size_cr": 18.74,
       "tracker_rating": 1,
+      "reservation_detail": {
+        "anchor": {
+          "pct": 28.43,
+          "shares": 710400
+        },
+        "bnii": {
+          "pct": 9.6,
+          "shares": 240000
+        },
+        "nii": {
+          "pct": 14.4,
+          "shares": 360000
+        },
+        "qib": {
+          "pct": 47.38,
+          "shares": 1184000
+        },
+        "qib_ex_anchor": {
+          "pct": 18.95,
+          "shares": 473600
+        },
+        "retail": {
+          "pct": 33.42,
+          "shares": 835200
+        },
+        "snii": {
+          "pct": 4.8,
+          "shares": 120000
+        }
+      },
+      "reservation": {
+        "qib": 47.38,
+        "nii": 14.4,
+        "retail": 33.42
+      },
+      "anchor_shares": 710400,
+      "uses": [
+        {
+          "cr": 10.2,
+          "use": "Digitization"
+        },
+        {
+          "cr": 3.71,
+          "use": "Expansion"
+        }
+      ],
+      "sector": "Outdoor Advertising",
       "gmp_watch": {
-        "sources": 1,
-        "at": "2026-12-17T13:29"
+        "sources": 2,
+        "at": "2026-12-17T15:02"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -18067,8 +18365,9 @@
         "Finshore Management Services Limited"
       ],
       "reservation": {
-        "nii": 49.92,
-        "retail": 50.08
+        "nii": 47.45,
+        "retail": 47.52,
+        "market_maker": 5.03
       },
       "sector": "EdTech and SaaS",
       "issue_split": {
@@ -18076,13 +18375,37 @@
         "ofs_cr": 3.23
       },
       "tracker_rating": 3,
-      "sub": {
-        "retail": 36.57,
-        "nii": 1.0,
-        "total": 33.94
+      "reservation_detail": {
+        "nii": {
+          "shares": 996800,
+          "pct": 47.45
+        },
+        "retail": {
+          "shares": 998400,
+          "pct": 47.52
+        },
+        "market_maker": {
+          "shares": 105600,
+          "pct": 5.03
+        }
       },
-      "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-17T14:56",
+      "uses": [
+        {
+          "use": "Capital",
+          "cr": 9.95
+        },
+        {
+          "use": "Corporate",
+          "cr": 1.39
+        }
+      ],
+      "sub": {
+        "total": 42.0,
+        "nii": 38.53,
+        "retail": 45.46
+      },
+      "sub_basis": "Tracker D",
+      "sub_asof": "2026-12-17T15:01",
       "gmp_sources": [
         {
           "source": "Tracker D",
@@ -18385,9 +18708,10 @@
         "Aryaman Financial Services Ltd."
       ],
       "reservation": {
-        "qib": 10.0,
-        "nii": 45.0,
-        "retail": 45.0
+        "qib": 9.49,
+        "nii": 42.7,
+        "retail": 42.7,
+        "market_maker": 5.11
       },
       "sector": "Paper and Paper Products",
       "issue_split": {
@@ -18395,6 +18719,46 @@
         "ofs_cr": 0.0
       },
       "tracker_rating": 1,
+      "reservation_detail": {
+        "bnii": {
+          "pct": 28.47,
+          "shares": 1137600
+        },
+        "market_maker": {
+          "pct": 5.11,
+          "shares": 204000
+        },
+        "nii": {
+          "pct": 42.7,
+          "shares": 1706400
+        },
+        "qib": {
+          "pct": 9.49,
+          "shares": 379200
+        },
+        "qib_ex_anchor": {
+          "pct": 9.49,
+          "shares": 379200
+        },
+        "retail": {
+          "pct": 42.7,
+          "shares": 1706400
+        },
+        "snii": {
+          "pct": 14.23,
+          "shares": 568800
+        }
+      },
+      "uses": [
+        {
+          "cr": 16.0,
+          "use": "Debt"
+        },
+        {
+          "cr": 15.5,
+          "use": "Operations"
+        }
+      ],
       "sub": {
         "retail": 0.29,
         "nii": 1.0,
