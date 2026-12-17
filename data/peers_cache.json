@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-17T21:01+05:30",
+  "fetched_at": "2026-12-17T21:16+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -793,7 +793,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-17T21:01+05:30",
+  "fetched_at": "2026-12-17T21:16+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1678,7 +1678,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-17T21:01+05:30",
+  "fetched_at": "2026-12-17T21:16+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1839,47 +1839,47 @@
     "detail_url": "https://ipoindex.in/ipo/dasra-healthcare-sme-ipo/",
     "live": true,
     "detail": {
+     "sub": {
+      "total": 2.12,
+      "qib": 3.76,
+      "nii": 2.12,
+      "retail": 2.1
+     },
+     "sub_at": "2026-12-17T17:09",
      "reservation": {
-      "market_maker": {
-       "pct": 5.04,
-       "shares": 189000
+      "qib": {
+       "shares": 37800,
+       "pct": 1.01
       },
       "nii": {
-       "pct": 25.15,
-       "shares": 943200
-      },
-      "qib": {
-       "pct": 1.01,
-       "shares": 37800
+       "shares": 943200,
+       "pct": 25.15
       },
       "retail": {
-       "pct": 68.8,
-       "shares": 2580000
+       "shares": 2580000,
+       "pct": 68.8
+      },
+      "market_maker": {
+       "shares": 189000,
+       "pct": 5.04
       }
      },
-     "sub": {
-      "nii": 1.94,
-      "qib": 3.76,
-      "retail": 1.63,
-      "total": 1.73
-     },
-     "sub_at": "2026-12-17T15:01",
      "uses": [
       {
-       "cr": 26.0,
-       "use": "Loans"
+       "use": "Loans",
+       "cr": 26.0
       },
       {
-       "cr": 11.8,
-       "use": "Equipment"
+       "use": "Equipment",
+       "cr": 11.8
       },
       {
-       "cr": 10.28,
-       "use": "Renovation"
+       "use": "Renovation",
+       "cr": 10.28
       },
       {
-       "cr": 6.0,
-       "use": "Working Capital"
+       "use": "Working Capital",
+       "cr": 6.0
       }
      ]
     }
@@ -1907,34 +1907,34 @@
     "detail_url": "https://ipoindex.in/ipo/meta-tech-ventures-sme-ipo/",
     "live": true,
     "detail": {
+     "sub": {
+      "total": 64.52,
+      "nii": 58.6,
+      "retail": 70.44
+     },
+     "sub_at": "2026-12-17T17:23",
      "reservation": {
-      "market_maker": {
-       "pct": 5.03,
-       "shares": 105600
-      },
       "nii": {
-       "pct": 47.45,
-       "shares": 996800
+       "shares": 996800,
+       "pct": 47.45
       },
       "retail": {
-       "pct": 47.52,
-       "shares": 998400
+       "shares": 998400,
+       "pct": 47.52
+      },
+      "market_maker": {
+       "shares": 105600,
+       "pct": 5.03
       }
      },
-     "sub": {
-      "nii": 38.53,
-      "retail": 45.46,
-      "total": 42.0
-     },
-     "sub_at": "2026-12-17T15:01",
      "uses": [
       {
-       "cr": 9.95,
-       "use": "Capital"
+       "use": "Capital",
+       "cr": 9.95
       },
       {
-       "cr": 1.39,
-       "use": "Corporate"
+       "use": "Corporate",
+       "cr": 1.39
       }
      ]
     }
@@ -1962,48 +1962,48 @@
     "detail_url": "https://ipoindex.in/ipo/svatantra-microfin-ipo/",
     "live": true,
     "detail": {
+     "sub": {
+      "total": 0.5,
+      "qib": 1.14,
+      "nii": 0.16,
+      "retail": 0.27,
+      "employee": 0.72
+     },
+     "sub_at": "2026-12-17T17:21",
      "reservation": {
-      "anchor": {
-       "pct": 29.81,
-       "shares": 57351817
-      },
-      "bnii": {
-       "pct": 9.94,
-       "shares": 19117273
-      },
-      "employee": {
-       "pct": 0.63,
-       "shares": 1210000
-      },
-      "nii": {
-       "pct": 14.91,
-       "shares": 28675909
-      },
       "qib": {
-       "pct": 49.69,
-       "shares": 95586363
+       "shares": 95586363,
+       "pct": 49.69
+      },
+      "anchor": {
+       "shares": 57351817,
+       "pct": 29.81
       },
       "qib_ex_anchor": {
-       "pct": 19.87,
-       "shares": 38234546
+       "shares": 38234546,
+       "pct": 19.87
       },
-      "retail": {
-       "pct": 34.78,
-       "shares": 66910454
+      "nii": {
+       "shares": 28675909,
+       "pct": 14.91
+      },
+      "bnii": {
+       "shares": 19117273,
+       "pct": 9.94
       },
       "snii": {
-       "pct": 4.97,
-       "shares": 9558636
+       "shares": 9558636,
+       "pct": 4.97
+      },
+      "retail": {
+       "shares": 66910454,
+       "pct": 34.78
+      },
+      "employee": {
+       "shares": 1210000,
+       "pct": 0.63
       }
-     },
-     "sub": {
-      "employee": 0.66,
-      "nii": 0.12,
-      "qib": 1.14,
-      "retail": 0.25,
-      "total": 0.48
-     },
-     "sub_at": "2026-12-17T14:59"
+     }
     }
    },
    {
@@ -2029,63 +2029,63 @@
     "detail_url": "https://ipoindex.in/ipo/sillverton-industries-ipo/",
     "live": true,
     "detail": {
+     "sub": {
+      "total": 2.27,
+      "qib": 1.64,
+      "nii": 3.92,
+      "retail": 1.93
+     },
+     "sub_at": "2026-12-17T17:22",
      "reservation": {
-      "anchor": {
-       "pct": 30.0,
-       "shares": 17708332
-      },
-      "bnii": {
-       "pct": 10.0,
-       "shares": 5902778
-      },
-      "nii": {
-       "pct": 15.0,
-       "shares": 8854167
-      },
       "qib": {
-       "pct": 50.0,
-       "shares": 29513889
+       "shares": 29513889,
+       "pct": 50.0
+      },
+      "anchor": {
+       "shares": 17708332,
+       "pct": 30.0
       },
       "qib_ex_anchor": {
-       "pct": 20.0,
-       "shares": 11805557
+       "shares": 11805557,
+       "pct": 20.0
       },
-      "retail": {
-       "pct": 35.0,
-       "shares": 20659722
+      "nii": {
+       "shares": 8854167,
+       "pct": 15.0
+      },
+      "bnii": {
+       "shares": 5902778,
+       "pct": 10.0
       },
       "snii": {
-       "pct": 5.0,
-       "shares": 2951389
+       "shares": 2951389,
+       "pct": 5.0
+      },
+      "retail": {
+       "shares": 20659722,
+       "pct": 35.0
       }
      },
-     "sub": {
-      "nii": 3.38,
-      "qib": 0.93,
-      "retail": 1.66,
-      "total": 1.82
-     },
-     "sub_at": "2026-12-17T14:59",
      "uses": [
       {
-       "cr": 107.55,
-       "use": "Power"
+       "use": "Power",
+       "cr": 107.55
       },
       {
-       "cr": 8.3,
-       "use": "CBG"
+       "use": "CBG",
+       "cr": 8.3
       },
       {
-       "cr": 10.53,
-       "use": "Capacity"
+       "use": "Capacity",
+       "cr": 10.53
       },
       {
-       "cr": 6.54,
-       "use": "Warehouses"
+       "use": "Warehouses",
+       "cr": 6.54
       },
       {
-       "cr": 60.0,
-       "use": "Debt"
+       "use": "Debt",
+       "cr": 60.0
       }
      ]
     }
