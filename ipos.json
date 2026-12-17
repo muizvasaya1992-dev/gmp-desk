@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:45+05:30",
+  "generated_at": "2026-12-18T00:00+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-17T23:45+05:30",
+    "nse_ok_at": "2026-12-18T00:00+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -3667,14 +3667,14 @@
       "bse_ipo_no": "8102",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 12.75,
-          "at": "2026-12-09T16:31"
-        },
-        {
           "source": "Tracker C",
           "gmp": 12.75,
           "at": "2026-12-09T09:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 12.75,
+          "at": "2026-12-09T16:31"
         }
       ],
       "gmp_history": [
@@ -4724,14 +4724,14 @@
       "bse_ipo_no": "8113",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 213,
-          "at": "2026-12-10T15:25"
-        },
-        {
           "source": "Tracker C",
           "gmp": 213,
           "at": "2026-12-10T09:02"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 213,
+          "at": "2026-12-10T15:25"
         }
       ],
       "gmp_history": [
@@ -6602,14 +6602,14 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker C",
-          "gmp": 12,
-          "at": "2026-12-11T09:37"
-        },
-        {
           "source": "Tracker B",
           "gmp": 12,
           "at": "2026-12-11T15:30"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": 12,
+          "at": "2026-12-11T09:37"
         },
         {
           "source": "Tracker D",
@@ -6663,9 +6663,9 @@
       "id": "gujvictory",
       "name": "Gujarat Victory Forgings",
       "lot": 98,
-      "size_cr": null,
-      "boa": null,
-      "listing": null,
+      "size_cr": 281.2,
+      "boa": "2026-12-10",
+      "listing": "2026-12-14",
       "anchor": null,
       "rating": null,
       "symbol": "GUJVICTORY",
@@ -7491,21 +7491,32 @@
       "shares_offered": 12950000.0,
       "updated_on": "2026-12-09T23:31+05:30",
       "bse_ipo_no": "8117",
+      "tracker_rating": 1,
       "gmp_sources": [
+        {
+          "source": "Tracker D",
+          "gmp": 1,
+          "at": "2026-12-10T09:01"
+        },
         {
           "source": "Tracker B",
           "gmp": 0.5,
           "at": "2026-12-14T09:11"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": 0.5,
+          "at": "2026-12-14T09:37"
         }
       ],
       "gmp_history": [
         {
           "date": "2026-12-08",
-          "gmp": 6.25
+          "gmp": 5.5
         },
         {
           "date": "2026-12-09",
-          "gmp": 2.75
+          "gmp": 0.5
         },
         {
           "date": "2026-12-10",
@@ -7528,29 +7539,28 @@
           "gmp": 0.5
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker C",
       "gmp_low": 0.5,
       "gmp_high": 6.25,
       "exchange": "SME",
       "gmp": 0.5,
-      "gmp_asof": "2026-12-14T09:11",
-      "gmp_source_latest": "Tracker B",
+      "gmp_asof": "2026-12-14T09:37",
+      "gmp_source_latest": "Tracker C",
       "gmp_pct": 0.33,
+      "gmp_spread": {
+        "min": 0.5,
+        "max": 1,
+        "diff": 0.5,
+        "n": 3,
+        "diff_pct_of_price": 0.33
+      },
       "gmp_trend": {
         "dir": "steady",
         "change": 0.0,
         "days": 3,
         "since": "2026-12-12"
       },
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-14",
-          "source": "Economic Times",
-          "title": "Gujarat Victory Forging shares rally 6% after making a flat market debut",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/gujarat-victory-forging-ipo-shares-to-list-today-after-2-98-times-subscription/articleshow/136713687.cms"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -7602,11 +7612,6 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker C",
-          "gmp": 3,
-          "at": "2026-12-14T09:37"
-        },
-        {
           "source": "Tracker B",
           "gmp": 3,
           "at": "2026-12-14T09:11"
@@ -7615,6 +7620,11 @@
           "source": "Tracker D",
           "gmp": 3,
           "at": "2026-12-10T09:01"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": 3,
+          "at": "2026-12-14T09:37"
         }
       ],
       "gmp_history": [
@@ -7765,6 +7775,11 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
+          "source": "Tracker B",
+          "gmp": 1,
+          "at": "2026-12-13T00:01"
+        },
+        {
           "source": "Tracker C",
           "gmp": 1,
           "at": "2026-12-14T09:37"
@@ -7773,11 +7788,6 @@
           "source": "Tracker D",
           "gmp": 1,
           "at": "2026-12-10T09:01"
-        },
-        {
-          "source": "Tracker B",
-          "gmp": 1,
-          "at": "2026-12-13T00:01"
         }
       ],
       "gmp_history": [
@@ -11895,7 +11905,7 @@
         "days": 3,
         "since": "2026-12-15"
       },
-      "status": "closed",
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -14652,7 +14662,7 @@
         }
       ],
       "history_source": "Tracker B",
-      "gmp_low": 19,
+      "gmp_low": 20,
       "gmp_high": 65,
       "exchange": "SME",
       "gmp": 49,
@@ -14672,45 +14682,7 @@
         "days": 3,
         "since": "2026-12-15"
       },
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-17",
-          "source": "Mint",
-          "title": "Atomberg IPO allotment status check online by PAN number on NSE, BSE, MUFG Intime website; massive 132 times subscribed",
-          "url": "https://www.livemint.com/market/ipo/atomberg-ipo-allotment-status-check-online-by-pan-number-on-nse-bse-mufg-intime-website-massive-132-times-subscribed-11797504322119.html"
-        },
-        {
-          "date": "2026-12-16",
-          "source": "Economic Times",
-          "title": "Atomberg Technologies IPO subscribed 132 times: Check allotment status on NSE, BSE, MUFG Intime",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/atomberg-technologies-ipo-subscribed-132-times-check-allotment-status-on-nse-bse-mufg-intime/articleshow/136775807.cms"
-        },
-        {
-          "date": "2026-12-15",
-          "source": "Economic Times",
-          "title": "Premium fan-maker Atomberg Technologies IPO ends Day 3 with 133x subscription; retail portion booked 82 times",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/premium-fan-maker-atomberg-technologies-ipo-booked-nearly-33-times-by-day-3-niis-lead-demand/articleshow/136750561.cms"
-        },
-        {
-          "date": "2026-12-14",
-          "source": "Economic Times",
-          "title": "Atomberg Technologies IPO subscribed over 7x on Day 2; NIIs lead demand",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/atomberg-technologies-ipo-booked-over-400-on-day-2-niis-lead-demand/articleshow/136716937.cms"
-        },
-        {
-          "date": "2026-12-14",
-          "source": "Economic Times",
-          "title": "Can Atomberg Technologies IPO deliver long-term growth for high-risk investors?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-atomberg-technologies-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136712493.cms"
-        },
-        {
-          "date": "2026-12-11",
-          "source": "valueresearchonline.com",
-          "title": "Atomberg IPO: The fan premium is spent on selling them",
-          "url": "https://www.valueresearchonline.com/stories/230495/atomberg-ipo-review/"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -14857,7 +14829,7 @@
         "days": 3,
         "since": "2026-12-15"
       },
-      "status": "closing_today",
+      "status": "closed",
       "unconfirmed": false
     },
     {
@@ -14974,7 +14946,7 @@
       "gmp_asof": "2026-12-16T22:41",
       "gmp_source_latest": "Tracker B",
       "gmp_pct": 13.56,
-      "status": "closing_today",
+      "status": "closed",
       "news": [
         {
           "date": "2026-12-15",
@@ -15534,7 +15506,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 142828578.0,
-      "updated_on": "2026-12-17T23:31+05:30",
+      "updated_on": "2026-12-18T00:00+05:30",
       "sector": "NBFC / Microfinance",
       "issue_split": {
         "fresh_cr": 1366.21,
@@ -15644,7 +15616,7 @@
         "days": 3,
         "since": "2026-12-15"
       },
-      "status": "open",
+      "status": "closing_today",
       "news": [
         {
           "date": "2026-12-17",
@@ -16273,7 +16245,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 42367648.0,
-      "updated_on": "2026-12-17T23:31+05:30",
+      "updated_on": "2026-12-18T00:00+05:30",
       "drhp_url": "https://www.sebi.gov.in/filings/public-issues/jul-2025/sillverton-industries-limited_95023.html",
       "sector": "Paper & Paper Products",
       "issue_split": {
@@ -16401,7 +16373,7 @@
         "days": 3,
         "since": "2026-12-15"
       },
-      "status": "open",
+      "status": "closing_today",
       "news": [
         {
           "date": "2026-12-17",
@@ -16453,6 +16425,11 @@
       "lead_managers": [
         "Kotak Mahindra Capital Company Limited, Citigroup Global Markets India Private Limited and J.P. Morgan India Private Limited"
       ],
+      "reservation": {
+        "qib": 50.0,
+        "nii": 15.0,
+        "retail": 35.0
+      },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_CARLINDIA.zip",
       "retail_max": 200000,
       "cutoff_time": "5:00 PM",
@@ -16727,13 +16704,8 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 60493222.0,
-      "updated_on": "2026-12-17T23:31+05:30",
+      "updated_on": "2026-12-18T00:00+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/304596/IPO%20Prior/CarlsbergIndiaLimited_UDRHP1_20261028123111.pdf",
-      "reservation": {
-        "qib": 50.0,
-        "nii": 15.0,
-        "retail": 35.0
-      },
       "sector": "Consumer Goods",
       "issue_split": {
         "fresh_cr": 0.0,
@@ -16903,6 +16875,11 @@
       "lead_managers": [
         "Cumulative Capital Private Limited and Shannon Advisors Private Limited"
       ],
+      "reservation": {
+        "qib": 50.0,
+        "nii": 15.0,
+        "retail": 35.0
+      },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_APPLCONTNR.zip",
       "retail_max": 200000,
       "cutoff_time": "5:00 PM",
@@ -17177,13 +17154,8 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 2621500.0,
-      "updated_on": "2026-12-17T23:31+05:30",
+      "updated_on": "2026-12-18T00:00+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_26092025061806_DRHP_APPL_Containers_Limited.pdf",
-      "reservation": {
-        "qib": 50.0,
-        "nii": 15.0,
-        "retail": 35.0
-      },
       "sector": "Container Manufacturing",
       "issue_split": {
         "fresh_cr": 100.74,
@@ -17347,6 +17319,11 @@
       "lead_managers": [
         "SMC Capitals Limited and Marwadi Chandarana Intermediaries Brokers Private Limited"
       ],
+      "reservation": {
+        "qib": 50.0,
+        "nii": 15.0,
+        "retail": 35.0
+      },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_UJINPHARMA.zip",
       "retail_max": 200000,
       "cutoff_time": "5:00 PM",
@@ -17630,12 +17607,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 13405980.0,
-      "updated_on": "2026-12-17T23:31+05:30",
-      "reservation": {
-        "qib": 50.0,
-        "nii": 15.0,
-        "retail": 35.0
-      },
+      "updated_on": "2026-12-18T00:00+05:30",
       "sector": "Chemicals",
       "issue_split": {
         "fresh_cr": 181.6,
@@ -17795,6 +17767,11 @@
       "lead_managers": [
         "Equirus Capital Limited and Motilal Oswal Investment Advisors Limited"
       ],
+      "reservation": {
+        "qib": 50.0,
+        "nii": 15.0,
+        "retail": 35.0
+      },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_HOTELPOLO.zip",
       "retail_max": 200000,
       "cutoff_time": "5:00 PM",
@@ -17880,12 +17857,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 11154928.0,
-      "updated_on": "2026-12-17T23:31+05:30",
-      "reservation": {
-        "qib": 50.0,
-        "nii": 15.0,
-        "retail": 35.0
-      },
+      "updated_on": "2026-12-18T00:00+05:30",
       "sector": "Hospitality",
       "issue_split": {
         "fresh_cr": 250.0,
@@ -18010,22 +17982,32 @@
       "close": "2026-12-22",
       "price": 145,
       "segment": "SME",
+      "sub": {
+        "total": 0.0
+      },
+      "sub_basis": "NSE+BSE",
+      "sub_asof": null,
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "ICICI Securities Limited, Ambit Private Limited and Axis Capital Limited"
       ],
       "price_low": 144,
-      "sub_history": null,
-      "series": "InvIT",
-      "nse_status": "Forthcoming",
+      "sub_history": [
+        {
+          "at": "2026-12-18T00:00+05:30",
+          "total": 0.0
+        }
+      ],
+      "series": "IV",
+      "nse_status": "Active",
       "shares_offered": 28645845.0,
-      "updated_on": "2026-12-17T23:31+05:30",
+      "updated_on": "2026-12-18T00:00+05:30",
       "gmp_sources": [],
       "gmp_history": [],
       "exchange": "SME",
       "gmp": null,
       "gmp_pct": null,
-      "status": "upcoming",
+      "status": "open",
       "news": [
         {
           "date": "2026-12-15",
@@ -18083,7 +18065,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 6139200.0,
-      "updated_on": "2026-12-17T23:31+05:30",
+      "updated_on": "2026-12-18T00:00+05:30",
       "reservation": {
         "qib": 0.93,
         "nii": 23.74,
@@ -18130,7 +18112,7 @@
       ],
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-17T23:45"
+        "at": "2026-12-18T00:00"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -18164,6 +18146,11 @@
       "close": "2026-12-22",
       "price": 539,
       "segment": "SME",
+      "sub": {
+        "total": 0.0
+      },
+      "sub_basis": "NSE+BSE",
+      "sub_asof": null,
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "IIFL Capital Services Limited and Axis Capital Limited"
@@ -18172,11 +18159,16 @@
       "retail_max": 200000,
       "cutoff_time": "5:00 PM",
       "price_low": 512,
-      "sub_history": null,
-      "series": "Equity",
-      "nse_status": "Forthcoming",
+      "sub_history": [
+        {
+          "at": "2026-12-18T00:00+05:30",
+          "total": 0.0
+        }
+      ],
+      "series": "EQ",
+      "nse_status": "Active",
       "shares_offered": 15039062.0,
-      "updated_on": "2026-12-17T23:31+05:30",
+      "updated_on": "2026-12-18T00:00+05:30",
       "tracker_rating": 5,
       "gmp_sources": [
         {
@@ -18213,7 +18205,7 @@
         "days": 3,
         "since": "2026-12-15"
       },
-      "status": "upcoming",
+      "status": "open",
       "news": [
         {
           "date": "2026-12-17",
@@ -18325,14 +18317,14 @@
       "updated_on": "2026-12-04T10:42+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker C",
-          "gmp": 2.5,
-          "at": "2026-12-10T09:02"
-        },
-        {
           "source": "Tracker B",
           "gmp": 2.5,
           "at": "2026-12-10T15:25"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": 2.5,
+          "at": "2026-12-10T09:02"
         }
       ],
       "gmp_history": [
@@ -18514,13 +18506,13 @@
       "sector": "Outdoor Advertising",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-17T23:45"
+        "at": "2026-12-18T00:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
       "gmp": null,
       "gmp_pct": null,
-      "status": "upcoming",
+      "status": "open",
       "unconfirmed": true
     },
     {
@@ -18654,97 +18646,6 @@
         "change": 0,
         "days": 3,
         "since": "2026-12-15"
-      },
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-11",
-          "source": "Economic Times",
-          "title": "Govindah Nutrition IPO opens: Price band, lot size, key dates and other details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/govindah-nutrition-ipo-opens-today-price-band-lot-size-key-dates-and-other-details/articleshow/136642488.cms"
-        }
-      ],
-      "unconfirmed": false
-    },
-    {
-      "boa": "2026-12-10",
-      "close": "2026-12-09",
-      "from_peers": true,
-      "id": "gujarat-victory-forging",
-      "listing": "2026-12-14",
-      "lot": 98,
-      "name": "Gujarat Victory Forging",
-      "open": "2026-12-07",
-      "price": 152,
-      "segment": "MAIN",
-      "size_cr": 281.2,
-      "tracker_rating": 1,
-      "sub": {
-        "total": 2.98
-      },
-      "sub_basis": "Tracker C",
-      "sub_asof": null,
-      "gmp_sources": [
-        {
-          "source": "Tracker D",
-          "gmp": 1,
-          "at": "2026-12-10T09:01"
-        },
-        {
-          "source": "Tracker C",
-          "gmp": 0.5,
-          "at": "2026-12-14T09:37"
-        }
-      ],
-      "gmp_history": [
-        {
-          "date": "2026-12-08",
-          "gmp": 5.5
-        },
-        {
-          "date": "2026-12-09",
-          "gmp": 0.5
-        },
-        {
-          "date": "2026-12-10",
-          "gmp": 0.5
-        },
-        {
-          "date": "2026-12-11",
-          "gmp": 0.5
-        },
-        {
-          "date": "2026-12-12",
-          "gmp": 0.5
-        },
-        {
-          "date": "2026-12-13",
-          "gmp": 0.5
-        },
-        {
-          "date": "2026-12-14",
-          "gmp": 0.5
-        }
-      ],
-      "history_source": "Tracker C",
-      "gmp_low": 0.5,
-      "gmp_high": 6,
-      "gmp": 0.5,
-      "gmp_asof": "2026-12-14T09:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 0.33,
-      "gmp_spread": {
-        "min": 0.5,
-        "max": 1,
-        "diff": 0.5,
-        "n": 2,
-        "diff_pct_of_price": 0.33
-      },
-      "gmp_trend": {
-        "dir": "steady",
-        "change": 0.0,
-        "days": 3,
-        "since": "2026-12-12"
       },
       "status": "listed",
       "unconfirmed": false
@@ -18991,7 +18892,7 @@
         "days": 3,
         "since": "2026-12-15"
       },
-      "status": "closing_today",
+      "status": "closed",
       "news": [
         {
           "date": "2026-12-14",
@@ -19000,7 +18901,7 @@
           "url": "https://www.freepressjournal.in/tech/meta-says-technical-glitch-not-cyberattack-behind-global-facebook-instagram-outage"
         }
       ],
-      "unconfirmed": true
+      "unconfirmed": false
     },
     {
       "boa": "2026-12-11",
@@ -19053,7 +18954,7 @@
       "gmp_history": [],
       "gmp": null,
       "gmp_pct": null,
-      "status": "upcoming",
+      "status": "open",
       "news": [
         {
           "date": "2026-12-17",
@@ -19177,45 +19078,7 @@
         "days": 3,
         "since": "2026-12-14"
       },
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-17",
-          "source": "cnbctv18.com",
-          "title": "OYO's valuation takes a 75% hit: Former SoftBank CFO explains what went wrong",
-          "url": "https://www.cnbctv18.com/market/stocks/oyo-shift-to-capital-intensive-model-hurt-business-ex-softbank-cfo-alok-sama-says-20052780.htm"
-        },
-        {
-          "date": "2026-12-16",
-          "source": "Economic Times",
-          "title": "OYO IPO allotment today: Check status online, subscription details, listing date",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-ipo-allotment-today-check-status-online-subscription-details-listing-date/articleshow/136775404.cms"
-        },
-        {
-          "date": "2026-12-15",
-          "source": "Economic Times",
-          "title": "OYO IPO ends Day 3 with 1.74x subscription; retail investor portion booked over 2.6 times",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-ipo-gets-fully-subscribed-on-day-3-of-bidding-retail-investor-portion-booked-nearly-2x/articleshow/136749333.cms"
-        },
-        {
-          "date": "2026-12-14",
-          "source": "Economic Times",
-          "title": "Oyo parent PRISM's IPO retail portion oversubscribed on Day 2; employee quota sees over 7.5x demand",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-parent-prisms-ipo-retail-portion-oversubscribed-on-day-2-employee-quota-sees-over-7-5x-demand/articleshow/136732355.cms"
-        },
-        {
-          "date": "2026-12-14",
-          "source": "Economic Times",
-          "title": "After Marriott, Motel 6 franchise owners conglomerate invests in OYO parent Prism’s IPO: Sources",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/after-marriott-motel6-franchise-onwers-conglomerate-invests-in-oyo-parent-prisms-ipo-sources/articleshow/136721398.cms"
-        },
-        {
-          "date": "2026-12-14",
-          "source": "Economic Times",
-          "title": "OYO IPO gets 50% subscription on Day 2. Check expert views and key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oyo-ipo-gets-50-subscription-on-day-2-check-expert-views-and-key-details/articleshow/136719326.cms"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -19315,7 +19178,7 @@
       "gmp_asof": "2026-12-16T22:41",
       "gmp_source_latest": "Tracker B",
       "gmp_pct": 16.0,
-      "status": "closing_today",
+      "status": "closed",
       "news": [
         {
           "date": "2026-12-15",
@@ -19324,7 +19187,7 @@
           "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sme-ipo-rush-alps-digital-devices-paptech-corp-and-2-others-open-issues-today-check-price-bands-lot-sizes-and-other-details/articleshow/136744578.cms"
         }
       ],
-      "unconfirmed": true
+      "unconfirmed": false
     },
     {
       "boa": "2026-12-28",

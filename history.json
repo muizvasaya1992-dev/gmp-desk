@@ -1,7 +1,7 @@
 {
  "year": 2026,
  "bse_as_of": "2026-12-04T10:42+05:30",
- "nse_as_of": "2026-12-17T00:01+05:30",
+ "nse_as_of": "2026-12-18T00:00+05:30",
  "rows": [
   {
    "name": "NDR InvIT Trust InvIT",
@@ -11,7 +11,7 @@
    "exchange": "NSE · BSE",
    "live": true,
    "id": "ndr-invit-trust-invit",
-   "status": "upcoming",
+   "status": "open",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "price": 145,
@@ -116,7 +116,7 @@
    "exchange": "SME",
    "live": true,
    "id": "anjalilab",
-   "status": "upcoming",
+   "status": "open",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "price": 539,
@@ -130,7 +130,7 @@
    "exchange": "BSE SME",
    "live": true,
    "id": "apar-advertisers",
-   "status": "upcoming",
+   "status": "open",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "price": 75,
@@ -215,7 +215,7 @@
    "exchange": "SME",
    "live": true,
    "id": "svatantra",
-   "status": "open",
+   "status": "closing_today",
    "open": "2026-12-16",
    "close": "2026-12-18",
    "price": 110,
@@ -229,7 +229,7 @@
    "exchange": "SME",
    "live": true,
    "id": "sillverton",
-   "status": "open",
+   "status": "closing_today",
    "open": "2026-12-16",
    "close": "2026-12-18",
    "price": 72,
@@ -243,7 +243,7 @@
    "exchange": "SME",
    "live": true,
    "id": "dasra",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-15",
    "close": "2026-12-17",
    "price": 194,
@@ -257,7 +257,7 @@
    "exchange": "SME",
    "live": true,
    "id": "add",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-15",
    "close": "2026-12-17",
    "price": 118,
@@ -271,7 +271,7 @@
    "exchange": "SME",
    "live": true,
    "id": "ndrinvit",
-   "status": "upcoming",
+   "status": "open",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "price": 145,
@@ -285,12 +285,11 @@
    "exchange": "BSE SME",
    "live": true,
    "id": "meta-tech-ventures",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-15",
    "close": "2026-12-17",
    "price": 77,
-   "price_low": null,
-   "unconfirmed": true
+   "price_low": null
   },
   {
    "name": "Paptech Corp",
@@ -300,12 +299,11 @@
    "exchange": "BSE SME",
    "live": true,
    "id": "paptech-corp",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-15",
    "close": "2026-12-17",
    "price": 100,
-   "price_low": null,
-   "unconfirmed": true
+   "price_low": null
   },
   {
    "name": "Oravel Stays",
@@ -315,7 +313,7 @@
    "exchange": "SME",
    "live": true,
    "id": "prismoyo",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-11",
    "close": "2026-12-15",
    "price": 13,
@@ -329,7 +327,7 @@
    "exchange": "SME",
    "live": true,
    "id": "atomberg",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-11",
    "close": "2026-12-15",
    "price": 127,
@@ -343,7 +341,7 @@
    "exchange": "BSE SME",
    "live": true,
    "id": "govindah-nutrition",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-11",
    "close": "2026-12-15",
    "price": 178,
@@ -357,7 +355,7 @@
    "exchange": "NSE · BSE",
    "live": true,
    "id": "oyo",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-11",
    "close": "2026-12-15",
    "price": 13,
@@ -518,6 +516,20 @@
    "status": "listed"
   },
   {
+   "name": "Gujarat Victory Forgings",
+   "segment": "SME",
+   "symbol": "GUJVICTORY",
+   "listing": "2026-12-14",
+   "exchange": "SME",
+   "live": true,
+   "id": "gujvictory",
+   "status": "listed",
+   "open": "2026-12-07",
+   "close": "2026-12-09",
+   "price": 152,
+   "price_low": 142
+  },
+  {
    "name": "Cloud Interiors",
    "segment": "SME",
    "symbol": null,
@@ -530,20 +542,6 @@
    "close": "2026-12-09",
    "price": 66,
    "price_low": 64
-  },
-  {
-   "name": "Gujarat Victory Forging",
-   "segment": "MAIN",
-   "symbol": null,
-   "listing": "2026-12-14",
-   "exchange": "NSE · BSE",
-   "live": true,
-   "id": "gujarat-victory-forging",
-   "status": "listed",
-   "open": "2026-12-07",
-   "close": "2026-12-09",
-   "price": 152,
-   "price_low": null
   },
   {
    "name": "Shree Balajee Tapes and Packaging",
@@ -628,20 +626,6 @@
    "close": "2026-12-10",
    "price": 240,
    "price_low": 225
-  },
-  {
-   "name": "Gujarat Victory Forgings",
-   "segment": "SME",
-   "symbol": "GUJVICTORY",
-   "listing": null,
-   "exchange": "SME",
-   "live": true,
-   "id": "gujvictory",
-   "status": "closed",
-   "open": "2026-12-07",
-   "close": "2026-12-09",
-   "price": 152,
-   "price_low": 142
   },
   {
    "name": "A J Packaging",
@@ -907,20 +891,6 @@
    "status": "listed"
   },
   {
-   "name": "Maxwell Engineering Solutions",
-   "segment": "SME",
-   "symbol": "MAXENGS",
-   "open": "2026-10-30",
-   "close": "2026-11-03",
-   "listing": "2026-11-06",
-   "price": 158,
-   "price_low": 150,
-   "exchange": "NSE Emerge",
-   "live": true,
-   "id": "maxengs",
-   "status": "listed"
-  },
-  {
    "name": "HGS (India)",
    "segment": "SME",
    "symbol": "HGSINDIALT",
@@ -932,6 +902,20 @@
    "exchange": "NSE Emerge",
    "live": true,
    "id": "hgsindialt",
+   "status": "listed"
+  },
+  {
+   "name": "Maxwell Engineering Solutions",
+   "segment": "SME",
+   "symbol": "MAXENGS",
+   "open": "2026-10-30",
+   "close": "2026-11-03",
+   "listing": "2026-11-06",
+   "price": 158,
+   "price_low": 150,
+   "exchange": "NSE Emerge",
+   "live": true,
+   "id": "maxengs",
    "status": "listed"
   },
   {
@@ -2312,19 +2296,6 @@
    "status": "listed"
   },
   {
-   "name": "SpectraA Technology Solutions",
-   "segment": "SME",
-   "symbol": "SPECTRAA",
-   "open": "2026-09-17",
-   "close": "2026-09-21",
-   "listing": "2026-09-24",
-   "price": 118,
-   "price_low": 112,
-   "exchange": "NSE Emerge",
-   "id": "spectraa-technology-solutions",
-   "status": "listed"
-  },
-  {
    "name": "Kheria Autocomp",
    "segment": "SME",
    "symbol": "KHERIAAUTO",
@@ -2335,6 +2306,19 @@
    "price_low": 96,
    "exchange": "NSE Emerge",
    "id": "kheria-autocomp",
+   "status": "listed"
+  },
+  {
+   "name": "SpectraA Technology Solutions",
+   "segment": "SME",
+   "symbol": "SPECTRAA",
+   "open": "2026-09-17",
+   "close": "2026-09-21",
+   "listing": "2026-09-24",
+   "price": 118,
+   "price_low": 112,
+   "exchange": "NSE Emerge",
+   "id": "spectraa-technology-solutions",
    "status": "listed"
   },
   {
@@ -3024,19 +3008,6 @@
    "status": "listed"
   },
   {
-   "name": "Shanti Inorganics",
-   "segment": "SME",
-   "symbol": "SHANTIINOR",
-   "open": "2026-08-31",
-   "close": "2026-09-02",
-   "listing": "2026-09-07",
-   "price": 83,
-   "price_low": 79,
-   "exchange": "NSE Emerge",
-   "id": "shanti-inorganics",
-   "status": "listed"
-  },
-  {
    "name": "Ashutosh Fibre",
    "segment": "SME",
    "symbol": "ASHUTOSH",
@@ -3047,6 +3018,19 @@
    "price_low": 87,
    "exchange": "NSE Emerge",
    "id": "ashutosh-fibre",
+   "status": "listed"
+  },
+  {
+   "name": "Shanti Inorganics",
+   "segment": "SME",
+   "symbol": "SHANTIINOR",
+   "open": "2026-08-31",
+   "close": "2026-09-02",
+   "listing": "2026-09-07",
+   "price": 83,
+   "price_low": 79,
+   "exchange": "NSE Emerge",
+   "id": "shanti-inorganics",
    "status": "listed"
   },
   {
@@ -3243,19 +3227,6 @@
    "status": "listed"
   },
   {
-   "name": "ABH Healthcare",
-   "segment": "SME",
-   "symbol": "ABH",
-   "open": "2026-08-24",
-   "close": "2026-08-27",
-   "listing": "2026-09-01",
-   "price": 102,
-   "price_low": 96,
-   "exchange": "NSE Emerge",
-   "id": "abh-healthcare",
-   "status": "listed"
-  },
-  {
    "name": "Madhur Knit Crafts",
    "segment": "SME",
    "symbol": "MADHURKNIT",
@@ -3266,6 +3237,19 @@
    "price_low": 95,
    "exchange": "NSE Emerge",
    "id": "madhur-knit-crafts",
+   "status": "listed"
+  },
+  {
+   "name": "ABH Healthcare",
+   "segment": "SME",
+   "symbol": "ABH",
+   "open": "2026-08-24",
+   "close": "2026-08-27",
+   "listing": "2026-09-01",
+   "price": 102,
+   "price_low": 96,
+   "exchange": "NSE Emerge",
+   "id": "abh-healthcare",
    "status": "listed"
   },
   {
@@ -6488,5 +6472,5 @@
    "status": "listed"
   }
  ],
- "generated_at": "2026-12-17T11:00+05:30"
+ "generated_at": "2026-12-18T00:00+05:30"
 }
