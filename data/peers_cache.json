@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-17T22:01+05:30",
+  "fetched_at": "2026-12-17T22:16+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -16,7 +16,7 @@
     "price_low": 68.0,
     "size_cr": 425.0,
     "gmp": 3.0,
-    "gmp_at": "2026-12-17T21:31",
+    "gmp_at": "2026-12-17T22:01",
     "sub_total": 2.21,
     "sub_retail": 1.86,
     "sub_at": "2026-12-17T21:34",
@@ -205,11 +205,11 @@
     "price": 425.0,
     "price_low": 404.0,
     "size_cr": 3672.8,
-    "gmp": 100.0,
-    "gmp_at": "2026-12-17T21:31",
+    "gmp": 104.0,
+    "gmp_at": "2026-12-17T22:01",
     "sub_total": 0.8,
     "sub_retail": 0.86,
-    "sub_at": "2026-12-17T19:28",
+    "sub_at": "2026-12-17T22:10",
     "sub_cats": {
      "retail": 0.86,
      "nii": 1.46,
@@ -233,7 +233,7 @@
      ],
      [
       "2026-12-17",
-      100.0
+      104.0
      ]
     ],
     "rhp_url": "https://investmentbank.kotak.com//kib-cms/sites/default/files/offer-documets/Carlsberg%20India%20Limited%20-%20RHP.pdf",
@@ -265,7 +265,7 @@
     "price_low": 774.0,
     "size_cr": 306.72,
     "gmp": 24.0,
-    "gmp_at": "2026-12-17T21:31",
+    "gmp_at": "2026-12-17T22:01",
     "sub_total": 3.26,
     "sub_retail": 0.31,
     "sub_at": "2026-12-17T17:21",
@@ -328,7 +328,7 @@
     "price_low": 255.0,
     "size_cr": 418.0,
     "gmp": 0.0,
-    "gmp_at": "2026-12-17T21:31",
+    "gmp_at": "2026-12-17T22:01",
     "sub_total": 0.05,
     "sub_retail": 0.04,
     "sub_at": "2026-12-17T17:21",
@@ -549,7 +549,7 @@
     "price_low": 114.0,
     "size_cr": 70.0,
     "gmp": 0.0,
-    "gmp_at": "2026-12-17T21:31",
+    "gmp_at": "2026-12-17T22:01",
     "sub_total": 1.06,
     "sub_retail": 0.07,
     "sub_at": "2026-12-17T17:21",
@@ -793,7 +793,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-17T22:01+05:30",
+  "fetched_at": "2026-12-17T22:16+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1678,7 +1678,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-17T22:01+05:30",
+  "fetched_at": "2026-12-17T22:16+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1775,43 +1775,43 @@
     "detail_url": "https://ipoindex.in/ipo/alps-digital-devices-sme-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 21.92,
-      "qib": 24.7,
-      "nii": 33.96,
-      "retail": 15.15
-     },
-     "sub_at": "2026-12-17T17:08",
      "reservation": {
-      "qib": {
-       "shares": 2279200,
-       "pct": 47.38
-      },
-      "nii": {
-       "shares": 687600,
-       "pct": 14.3
-      },
       "bnii": {
-       "shares": 457200,
-       "pct": 9.51
-      },
-      "snii": {
-       "shares": 230400,
-       "pct": 4.79
-      },
-      "retail": {
-       "shares": 1598400,
-       "pct": 33.23
+       "pct": 9.51,
+       "shares": 457200
       },
       "market_maker": {
-       "shares": 244800,
-       "pct": 5.09
+       "pct": 5.09,
+       "shares": 244800
+      },
+      "nii": {
+       "pct": 14.3,
+       "shares": 687600
+      },
+      "qib": {
+       "pct": 47.38,
+       "shares": 2279200
+      },
+      "retail": {
+       "pct": 33.23,
+       "shares": 1598400
+      },
+      "snii": {
+       "pct": 4.79,
+       "shares": 230400
       }
      },
+     "sub": {
+      "nii": 33.96,
+      "qib": 24.7,
+      "retail": 15.15,
+      "total": 21.92
+     },
+     "sub_at": "2026-12-17T17:08",
      "uses": [
       {
-       "use": "Capital",
-       "cr": 43.5
+       "cr": 43.5,
+       "use": "Capital"
       }
      ]
     }
@@ -2177,51 +2177,51 @@
     "detail_url": "https://ipoindex.in/ipo/appl-containers-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 3.26,
-      "qib": 10.71,
-      "nii": 0.21,
-      "retail": 0.31
-     },
-     "sub_at": "2026-12-17T17:21",
      "reservation": {
-      "qib": {
-       "shares": 1872500,
-       "pct": 50.0
-      },
       "anchor": {
-       "shares": 1123500,
-       "pct": 30.0
-      },
-      "qib_ex_anchor": {
-       "shares": 749000,
-       "pct": 20.0
-      },
-      "nii": {
-       "shares": 561750,
-       "pct": 15.0
+       "pct": 30.0,
+       "shares": 1123500
       },
       "bnii": {
-       "shares": 374500,
-       "pct": 10.0
+       "pct": 10.0,
+       "shares": 374500
       },
-      "snii": {
-       "shares": 187250,
-       "pct": 5.0
+      "nii": {
+       "pct": 15.0,
+       "shares": 561750
+      },
+      "qib": {
+       "pct": 50.0,
+       "shares": 1872500
+      },
+      "qib_ex_anchor": {
+       "pct": 20.0,
+       "shares": 749000
       },
       "retail": {
-       "shares": 1310750,
-       "pct": 35.0
+       "pct": 35.0,
+       "shares": 1310750
+      },
+      "snii": {
+       "pct": 5.0,
+       "shares": 187250
       }
      },
+     "sub": {
+      "nii": 0.21,
+      "qib": 10.71,
+      "retail": 0.31,
+      "total": 3.26
+     },
+     "sub_at": "2026-12-17T17:21",
      "uses": [
       {
-       "use": "Capital",
-       "cr": 55.0
+       "cr": 55.0,
+       "use": "Capital"
       },
       {
-       "use": "Debt",
-       "cr": 16.0
+       "cr": 16.0,
+       "use": "Debt"
       }
      ]
     }
@@ -2249,62 +2249,62 @@
     "detail_url": "https://ipoindex.in/ipo/hotel-polo-towers-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 0.05,
-      "nii": 0.16,
-      "retail": 0.04
-     },
-     "sub_at": "2026-12-17T17:21",
      "reservation": {
-      "qib": {
-       "shares": 7798505,
-       "pct": 50.0
-      },
       "anchor": {
-       "shares": 4679102,
-       "pct": 30.0
-      },
-      "qib_ex_anchor": {
-       "shares": 3119403,
-       "pct": 20.0
-      },
-      "nii": {
-       "shares": 2339552,
-       "pct": 15.0
+       "pct": 30.0,
+       "shares": 4679102
       },
       "bnii": {
-       "shares": 1559701,
-       "pct": 10.0
+       "pct": 10.0,
+       "shares": 1559701
       },
-      "snii": {
-       "shares": 779851,
-       "pct": 5.0
+      "nii": {
+       "pct": 15.0,
+       "shares": 2339552
+      },
+      "qib": {
+       "pct": 50.0,
+       "shares": 7798505
+      },
+      "qib_ex_anchor": {
+       "pct": 20.0,
+       "shares": 3119403
       },
       "retail": {
-       "shares": 5458954,
-       "pct": 35.0
+       "pct": 35.0,
+       "shares": 5458954
+      },
+      "snii": {
+       "pct": 5.0,
+       "shares": 779851
       }
      },
+     "sub": {
+      "nii": 0.16,
+      "retail": 0.04,
+      "total": 0.05
+     },
+     "sub_at": "2026-12-17T17:21",
      "uses": [
       {
-       "use": "Expansion",
-       "cr": 62.88
+       "cr": 62.88,
+       "use": "Expansion"
       },
       {
-       "use": "Capital",
-       "cr": 28.41
+       "cr": 28.41,
+       "use": "Capital"
       },
       {
-       "use": "Subsidiaries",
-       "cr": 21.7
+       "cr": 21.7,
+       "use": "Subsidiaries"
       },
       {
-       "use": "Payment",
-       "cr": 29.3
+       "cr": 29.3,
+       "use": "Payment"
       },
       {
-       "use": "Investment",
-       "cr": 12.1
+       "cr": 12.1,
+       "use": "Investment"
       }
      ]
     }
@@ -2332,55 +2332,55 @@
     "detail_url": "https://ipoindex.in/ipo/ujin-pharma-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 0.43,
-      "qib": 0.17,
-      "nii": 1.31,
-      "retail": 0.2
-     },
-     "sub_at": "2026-12-17T17:20",
      "reservation": {
-      "qib": {
-       "shares": 9575700,
-       "pct": 50.0
-      },
       "anchor": {
-       "shares": 5745420,
-       "pct": 30.0
-      },
-      "qib_ex_anchor": {
-       "shares": 3830280,
-       "pct": 20.0
-      },
-      "nii": {
-       "shares": 2872710,
-       "pct": 15.0
+       "pct": 30.0,
+       "shares": 5745420
       },
       "bnii": {
-       "shares": 1915140,
-       "pct": 10.0
+       "pct": 10.0,
+       "shares": 1915140
       },
-      "snii": {
-       "shares": 957570,
-       "pct": 5.0
+      "nii": {
+       "pct": 15.0,
+       "shares": 2872710
+      },
+      "qib": {
+       "pct": 50.0,
+       "shares": 9575700
+      },
+      "qib_ex_anchor": {
+       "pct": 20.0,
+       "shares": 3830280
       },
       "retail": {
-       "shares": 6702990,
-       "pct": 35.0
+       "pct": 35.0,
+       "shares": 6702990
+      },
+      "snii": {
+       "pct": 5.0,
+       "shares": 957570
       }
      },
+     "sub": {
+      "nii": 1.31,
+      "qib": 0.17,
+      "retail": 0.2,
+      "total": 0.43
+     },
+     "sub_at": "2026-12-17T17:20",
      "uses": [
       {
-       "use": "Subsidiary",
-       "cr": 61.72
+       "cr": 61.72,
+       "use": "Subsidiary"
       },
       {
-       "use": "Subsidiary",
-       "cr": 21.64
+       "cr": 21.64,
+       "use": "Subsidiary"
       },
       {
-       "use": "Debt",
-       "cr": 32.0
+       "cr": 32.0,
+       "use": "Debt"
       }
      ]
     }
@@ -2408,47 +2408,47 @@
     "detail_url": "https://ipoindex.in/ipo/carlsberg-india-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 0.8,
-      "qib": 0.22,
-      "nii": 1.46,
-      "retail": 0.85
-     },
-     "sub_at": "2026-12-17T17:20",
      "reservation": {
-      "qib": {
-       "shares": 43209444,
-       "pct": 50.0
-      },
       "anchor": {
-       "shares": 25925665,
-       "pct": 30.0
-      },
-      "qib_ex_anchor": {
-       "shares": 17283779,
-       "pct": 20.0
-      },
-      "nii": {
-       "shares": 12962833,
-       "pct": 15.0
+       "pct": 30.0,
+       "shares": 25925665
       },
       "bnii": {
-       "shares": 8641889,
-       "pct": 10.0
+       "pct": 10.0,
+       "shares": 8641889
       },
-      "snii": {
-       "shares": 4320944,
-       "pct": 5.0
+      "nii": {
+       "pct": 15.0,
+       "shares": 12962833
+      },
+      "qib": {
+       "pct": 50.0,
+       "shares": 43209444
+      },
+      "qib_ex_anchor": {
+       "pct": 20.0,
+       "shares": 17283779
       },
       "retail": {
-       "shares": 30246610,
-       "pct": 35.0
+       "pct": 35.0,
+       "shares": 30246610
+      },
+      "snii": {
+       "pct": 5.0,
+       "shares": 4320944
       }
      },
+     "sub": {
+      "nii": 1.46,
+      "qib": 0.22,
+      "retail": 0.85,
+      "total": 0.8
+     },
+     "sub_at": "2026-12-17T17:20",
      "uses": [
       {
-       "use": "OFS",
-       "cr": 3672.8
+       "cr": 3672.8,
+       "use": "OFS"
       }
      ]
     }
