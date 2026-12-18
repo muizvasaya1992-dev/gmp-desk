@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-18T07:31+05:30",
+  "fetched_at": "2026-12-18T07:46+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -135,6 +135,65 @@
    },
    {
     "src": "Tracker B",
+    "slug": "ujin-pharma",
+    "name": "Ujin Pharma",
+    "segment": "MAIN",
+    "exchange": null,
+    "open": "2026-12-17",
+    "close": "2026-12-21",
+    "boa": "2026-12-22",
+    "listing": "2026-12-24",
+    "price": 153.0,
+    "price_low": 145.0,
+    "size_cr": 293.02,
+    "gmp": 5.25,
+    "gmp_at": "2026-12-18T07:31",
+    "sub_total": 0.43,
+    "sub_retail": 0.2,
+    "sub_at": "2026-12-17T17:21",
+    "sub_cats": {
+     "retail": 0.2,
+     "nii": 1.31,
+     "bnii": 1.87,
+     "snii": 0.2,
+     "qib": 0.17,
+     "total": 0.43
+    },
+    "gmp_days": [
+     [
+      "2026-12-12",
+      0.0
+     ],
+     [
+      "2026-12-13",
+      0.0
+     ],
+     [
+      "2026-12-16",
+      16.0
+     ],
+     [
+      "2026-12-17",
+      5.25
+     ]
+    ],
+    "rhp_url": null,
+    "drhp_url": null,
+    "lot_raw": 90.0,
+    "sector": "Chemicals",
+    "quota": {
+     "qib": 50.0,
+     "nii": 15.0,
+     "retail": 35.0
+    },
+    "fresh_cr": 181.6,
+    "ofs_cr": 111.42,
+    "registrar": "Kfin Technologies Limited",
+    "lead_manager": "SMC Capitals Limited and Marwadi Chandarana Intermediaries Brokers Private Limited",
+    "live": true
+   },
+   {
+    "src": "Tracker B",
     "slug": "hotel-polo-towers",
     "name": "Hotel Polo Towers",
     "segment": "MAIN",
@@ -249,65 +308,6 @@
     "ofs_cr": 3672.8,
     "registrar": "MUFG Intime India Private Limited",
     "lead_manager": "Kotak Mahindra Capital Company Limited Citigroup Global Markets India Private Limited and J P Morgan India Private Limited",
-    "live": true
-   },
-   {
-    "src": "Tracker B",
-    "slug": "ujin-pharma",
-    "name": "Ujin Pharma",
-    "segment": "MAIN",
-    "exchange": null,
-    "open": "2026-12-17",
-    "close": "2026-12-21",
-    "boa": "2026-12-22",
-    "listing": "2026-12-24",
-    "price": 153.0,
-    "price_low": 145.0,
-    "size_cr": 293.02,
-    "gmp": 5.25,
-    "gmp_at": "2026-12-18T07:01",
-    "sub_total": 0.43,
-    "sub_retail": 0.2,
-    "sub_at": "2026-12-17T17:21",
-    "sub_cats": {
-     "retail": 0.2,
-     "nii": 1.31,
-     "bnii": 1.87,
-     "snii": 0.2,
-     "qib": 0.17,
-     "total": 0.43
-    },
-    "gmp_days": [
-     [
-      "2026-12-12",
-      0.0
-     ],
-     [
-      "2026-12-13",
-      0.0
-     ],
-     [
-      "2026-12-16",
-      16.0
-     ],
-     [
-      "2026-12-17",
-      5.25
-     ]
-    ],
-    "rhp_url": null,
-    "drhp_url": null,
-    "lot_raw": 90.0,
-    "sector": "Chemicals",
-    "quota": {
-     "qib": 50.0,
-     "nii": 15.0,
-     "retail": 35.0
-    },
-    "fresh_cr": 181.6,
-    "ofs_cr": 111.42,
-    "registrar": "Kfin Technologies Limited",
-    "lead_manager": "SMC Capitals Limited and Marwadi Chandarana Intermediaries Brokers Private Limited",
     "live": true
    },
    {
@@ -888,7 +888,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-18T07:31+05:30",
+  "fetched_at": "2026-12-18T07:46+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1773,7 +1773,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-18T07:31+05:30",
+  "fetched_at": "2026-12-18T07:46+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -2208,43 +2208,43 @@
     "detail_url": "https://ipoindex.in/ipo/harit-industries-sme-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 1.32,
-      "qib": 12.93,
-      "nii": 4.53,
-      "retail": 0.09
-     },
-     "sub_at": "2026-12-17T17:08",
      "reservation": {
-      "qib": {
-       "shares": 54000,
-       "pct": 0.93
-      },
-      "nii": {
-       "shares": 1384800,
-       "pct": 23.74
-      },
       "bnii": {
-       "shares": 922800,
-       "pct": 15.82
-      },
-      "snii": {
-       "shares": 462000,
-       "pct": 7.92
-      },
-      "retail": {
-       "shares": 4101600,
-       "pct": 70.31
+       "pct": 15.82,
+       "shares": 922800
       },
       "market_maker": {
-       "shares": 292800,
-       "pct": 5.02
+       "pct": 5.02,
+       "shares": 292800
+      },
+      "nii": {
+       "pct": 23.74,
+       "shares": 1384800
+      },
+      "qib": {
+       "pct": 0.93,
+       "shares": 54000
+      },
+      "retail": {
+       "pct": 70.31,
+       "shares": 4101600
+      },
+      "snii": {
+       "pct": 7.92,
+       "shares": 462000
       }
      },
+     "sub": {
+      "nii": 4.53,
+      "qib": 12.93,
+      "retail": 0.09,
+      "total": 1.32
+     },
+     "sub_at": "2026-12-17T17:08",
      "uses": [
       {
-       "use": "Borrowings",
-       "cr": 48.78
+       "cr": 48.78,
+       "use": "Borrowings"
       }
      ]
     }
