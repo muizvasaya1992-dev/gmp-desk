@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T12:01+05:30",
+  "generated_at": "2026-12-18T12:16+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -7612,11 +7612,6 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 3,
-          "at": "2026-12-10T09:01"
-        },
-        {
           "source": "Tracker C",
           "gmp": 3,
           "at": "2026-12-14T09:37"
@@ -7625,6 +7620,11 @@
           "source": "Tracker B",
           "gmp": 3,
           "at": "2026-12-14T09:11"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 3,
+          "at": "2026-12-10T09:01"
         }
       ],
       "gmp_history": [
@@ -16943,8 +16943,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 103,
-          "at": "2026-12-18T11:01"
+          "gmp": 97.5,
+          "at": "2026-12-18T12:01"
         }
       ],
       "gmp_history": [
@@ -16973,16 +16973,16 @@
       "gmp_low": 85,
       "gmp_high": 125,
       "exchange": "SME",
-      "gmp": 103,
-      "gmp_asof": "2026-12-18T11:01",
+      "gmp": 97.5,
+      "gmp_asof": "2026-12-18T12:01",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 24.24,
+      "gmp_pct": 22.94,
       "gmp_spread": {
         "min": 90,
-        "max": 103,
-        "diff": 13,
+        "max": 97.5,
+        "diff": 7.5,
         "n": 3,
-        "diff_pct_of_price": 3.06
+        "diff_pct_of_price": 1.76
       },
       "gmp_trend": {
         "dir": "rising",
@@ -18353,7 +18353,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-18T12:01"
+        "at": "2026-12-18T12:16"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -18399,13 +18399,13 @@
       "price": 120,
       "segment": "SME",
       "sub": {
-        "retail": 0.12,
+        "retail": 0.09,
         "nii": 1.0,
         "qib": 12.93,
-        "total": 1.33
+        "total": 1.27
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-18T12:01",
+      "sub_asof": "2026-12-18T12:11",
       "registrar": "Bigshare Services Private Limited",
       "lead_managers": [
         "Indorient Financial Services Limited"
@@ -18477,7 +18477,7 @@
       ],
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-18T12:01"
+        "at": "2026-12-18T12:16"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -19018,7 +19018,7 @@
       "sub_asof": null,
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-18T12:01"
+        "at": "2026-12-18T12:16"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -19052,7 +19052,7 @@
       "sector": "Automobile / Alternative Fuel Systems",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-18T12:01"
+        "at": "2026-12-18T12:16"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -19506,12 +19506,12 @@
         "ofs_cr": 300.0
       },
       "sub": {
-        "nii": 0.02,
+        "nii": 0.01,
         "qib": 0.0,
         "total": 0.01
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-18T12:01",
+      "sub_asof": "2026-12-18T12:11",
       "gmp_watch": {
         "sources": 1,
         "at": "2026-12-16T23:56"
@@ -19602,7 +19602,7 @@
       "sector": "Tour, Travel Related Services",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-18T12:01"
+        "at": "2026-12-18T12:16"
       },
       "gmp_sources": [],
       "gmp_history": [],
