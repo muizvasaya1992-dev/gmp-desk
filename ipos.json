@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T07:15+05:30",
+  "generated_at": "2026-12-18T07:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-18T07:15+05:30",
+    "nse_ok_at": "2026-12-18T07:31+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -14787,7 +14787,7 @@
         {
           "source": "Tracker D",
           "gmp": 35,
-          "at": "2026-12-18T04:31"
+          "at": "2026-12-18T07:31"
         }
       ],
       "gmp_history": [
@@ -14817,7 +14817,7 @@
       "gmp_high": 35,
       "exchange": "SME",
       "gmp": 35,
-      "gmp_asof": "2026-12-18T04:31",
+      "gmp_asof": "2026-12-18T07:31",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 18.04,
       "gmp_spread": {
@@ -16770,7 +16770,7 @@
         {
           "source": "Tracker D",
           "gmp": 90,
-          "at": "2026-12-18T04:31"
+          "at": "2026-12-18T07:31"
         },
         {
           "source": "Tracker B",
@@ -16804,10 +16804,10 @@
       "gmp_low": 85,
       "gmp_high": 125,
       "exchange": "SME",
-      "gmp": 106,
-      "gmp_asof": "2026-12-18T06:01",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 24.94,
+      "gmp": 90,
+      "gmp_asof": "2026-12-18T07:31",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 21.18,
       "gmp_spread": {
         "min": 90,
         "max": 106,
@@ -18089,40 +18089,40 @@
       },
       "tracker_rating": 1,
       "reservation_detail": {
-        "bnii": {
-          "pct": 15.82,
-          "shares": 922800
-        },
-        "market_maker": {
-          "pct": 5.02,
-          "shares": 292800
+        "qib": {
+          "shares": 54000,
+          "pct": 0.93
         },
         "nii": {
-          "pct": 23.74,
-          "shares": 1384800
+          "shares": 1384800,
+          "pct": 23.74
         },
-        "qib": {
-          "pct": 0.93,
-          "shares": 54000
-        },
-        "retail": {
-          "pct": 70.31,
-          "shares": 4101600
+        "bnii": {
+          "shares": 922800,
+          "pct": 15.82
         },
         "snii": {
-          "pct": 7.92,
-          "shares": 462000
+          "shares": 462000,
+          "pct": 7.92
+        },
+        "retail": {
+          "shares": 4101600,
+          "pct": 70.31
+        },
+        "market_maker": {
+          "shares": 292800,
+          "pct": 5.02
         }
       },
       "uses": [
         {
-          "cr": 48.78,
-          "use": "Borrowings"
+          "use": "Borrowings",
+          "cr": 48.78
         }
       ],
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-18T07:15"
+        "at": "2026-12-18T07:31"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -18539,7 +18539,7 @@
       "sector": "Outdoor Advertising",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-18T07:15"
+        "at": "2026-12-18T07:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
