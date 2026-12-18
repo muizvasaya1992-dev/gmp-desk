@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T23:46+05:30",
+  "generated_at": "2026-12-19T00:00+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-18T23:46+05:30",
+    "nse_ok_at": "2026-12-19T00:00+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -7804,9 +7804,9 @@
       "id": "mehtahitec",
       "name": "Mehta Hitech Industries",
       "lot": 60,
-      "size_cr": null,
-      "boa": null,
-      "listing": null,
+      "size_cr": 153.24,
+      "boa": "2026-12-11",
+      "listing": "2026-12-15",
       "anchor": null,
       "rating": null,
       "symbol": "MEHTAHITEC",
@@ -8740,16 +8740,22 @@
       "nse_status": "Active",
       "shares_offered": 4513200.0,
       "updated_on": "2026-12-10T22:31+05:30",
+      "tracker_rating": 3,
       "gmp_sources": [
+        {
+          "source": "Tracker D",
+          "gmp": 23,
+          "at": "2026-12-11T09:15"
+        },
         {
           "source": "Tracker B",
           "gmp": 26,
           "at": "2026-12-15T15:11"
         },
         {
-          "source": "Tracker D",
-          "gmp": 23,
-          "at": "2026-12-11T09:15"
+          "source": "Tracker C",
+          "gmp": 26,
+          "at": "2026-12-15T09:37"
         }
       ],
       "gmp_history": [
@@ -8783,7 +8789,7 @@
         }
       ],
       "history_source": "Tracker B",
-      "gmp_low": 20,
+      "gmp_low": 19,
       "gmp_high": 26,
       "exchange": "SME",
       "gmp": 26,
@@ -8794,7 +8800,7 @@
         "min": 23,
         "max": 26,
         "diff": 3,
-        "n": 2,
+        "n": 3,
         "diff_pct_of_price": 1.25
       },
       "gmp_trend": {
@@ -8803,15 +8809,7 @@
         "days": 3,
         "since": "2026-12-13"
       },
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-11",
-          "source": "Economic Times",
-          "title": "Mehta Hitech Industries, Milestone Gears IPO allotment today: How to check if you got shares on KFin Technologies, NSE and BSE",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/mehta-hitech-industries-milestone-gears-ipo-allotment-today-how-to-check-if-you-got-shares-on-kfin-technologies-nse-and-bse/articleshow/136642511.cms"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -9324,11 +9322,6 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 6,
-          "at": "2026-12-15T15:11"
-        },
-        {
           "source": "Tracker D",
           "gmp": 1.5,
           "at": "2026-12-11T09:15"
@@ -9337,6 +9330,11 @@
           "source": "Tracker C",
           "gmp": 6,
           "at": "2026-12-15T09:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 6,
+          "at": "2026-12-15T15:11"
         }
       ],
       "gmp_history": [
@@ -9988,14 +9986,6 @@
       ],
       "gmp_history": [
         {
-          "date": "2026-12-05",
-          "gmp": 7
-        },
-        {
-          "date": "2026-12-06",
-          "gmp": 5
-        },
-        {
           "date": "2026-12-07",
           "gmp": 5
         },
@@ -10005,7 +9995,7 @@
         },
         {
           "date": "2026-12-09",
-          "gmp": 3
+          "gmp": 5
         },
         {
           "date": "2026-12-10",
@@ -10013,16 +10003,12 @@
         },
         {
           "date": "2026-12-11",
-          "gmp": 2
-        },
-        {
-          "date": "2026-12-12",
-          "gmp": 2
+          "gmp": 3
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 2,
-      "gmp_high": 7,
+      "gmp_high": 5,
       "exchange": "SME",
       "gmp": 2,
       "gmp_asof": "2026-12-12T06:10",
@@ -10037,9 +10023,9 @@
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": -1,
+        "change": -2,
         "days": 3,
-        "since": "2026-12-10"
+        "since": "2026-12-09"
       },
       "status": "listed",
       "unconfirmed": false
@@ -10803,10 +10789,6 @@
         }
       ],
       "gmp_history": [
-        {
-          "date": "2026-12-04",
-          "gmp": 4
-        },
         {
           "date": "2026-12-05",
           "gmp": 3
@@ -15813,7 +15795,7 @@
         "days": 3,
         "since": "2026-12-16"
       },
-      "status": "closing_today",
+      "status": "closed",
       "news": [
         {
           "date": "2026-12-18",
@@ -16853,7 +16835,7 @@
         "days": 3,
         "since": "2026-12-16"
       },
-      "status": "closing_today",
+      "status": "closed",
       "news": [
         {
           "date": "2026-12-18",
@@ -17451,7 +17433,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 60493222.0,
-      "updated_on": "2026-12-18T19:15+05:30",
+      "updated_on": "2026-12-19T00:00+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/304596/IPO%20Prior/CarlsbergIndiaLimited_UDRHP1_20261028123111.pdf",
       "sector": "Consumer Goods",
       "issue_split": {
@@ -18166,7 +18148,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 2621500.0,
-      "updated_on": "2026-12-18T19:15+05:30",
+      "updated_on": "2026-12-19T00:00+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_26092025061806_DRHP_APPL_Containers_Limited.pdf",
       "sector": "Container Manufacturing",
       "issue_split": {
@@ -18880,7 +18862,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 13405980.0,
-      "updated_on": "2026-12-18T19:15+05:30",
+      "updated_on": "2026-12-19T00:00+05:30",
       "sector": "Chemicals",
       "issue_split": {
         "fresh_cr": 181.6,
@@ -19178,7 +19160,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 11154928.0,
-      "updated_on": "2026-12-18T19:15+05:30",
+      "updated_on": "2026-12-19T00:00+05:30",
       "sector": "Hospitality",
       "issue_split": {
         "fresh_cr": 250.0,
@@ -19328,7 +19310,7 @@
       "series": "IV",
       "nse_status": "Active",
       "shares_offered": 28645845.0,
-      "updated_on": "2026-12-18T19:15+05:30",
+      "updated_on": "2026-12-19T00:00+05:30",
       "uses": [
         {
           "cr": 297.6,
@@ -19342,7 +19324,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-18T23:46"
+        "at": "2026-12-19T00:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -19431,7 +19413,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 6139200.0,
-      "updated_on": "2026-12-18T19:15+05:30",
+      "updated_on": "2026-12-19T00:00+05:30",
       "reservation": {
         "qib": 0.93,
         "nii": 23.74,
@@ -19544,6 +19526,10 @@
       "lead_managers": [
         "IIFL Capital Services Limited and Axis Capital Limited"
       ],
+      "reservation": {
+        "qib": 50.0,
+        "nii": 15.0
+      },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_ANJALILAB.zip",
       "retail_max": 200000,
       "cutoff_time": "5:00 PM",
@@ -19827,12 +19813,8 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 15039062.0,
-      "updated_on": "2026-12-18T19:15+05:30",
+      "updated_on": "2026-12-19T00:00+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/318848/IPO%20Prior/AnjaliUpdatedDraftRedHerringProspectusI_20261002123938.pdf",
-      "reservation": {
-        "qib": 50.0,
-        "nii": 15.0
-      },
       "sector": "Gems Jewellery and Watches",
       "issue_split": {
         "fresh_cr": 925.0,
@@ -19993,7 +19975,7 @@
       "series": "SME",
       "nse_status": "Forthcoming",
       "shares_offered": 6002400.0,
-      "updated_on": "2026-12-18T19:15+05:30",
+      "updated_on": "2026-12-19T00:00+05:30",
       "tracker_rating": 1,
       "uses": [
         {
@@ -20008,7 +19990,7 @@
       "sector": "Automobile / Alternative Fuel Systems",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-18T23:46"
+        "at": "2026-12-19T00:00"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -20054,7 +20036,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 29850746.0,
-      "updated_on": "2026-12-18T19:15+05:30",
+      "updated_on": "2026-12-19T00:00+05:30",
       "tracker_rating": 2,
       "gmp_watch": {
         "sources": 1,
@@ -20103,7 +20085,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 366638812.0,
-      "updated_on": "2026-12-18T19:15+05:30",
+      "updated_on": "2026-12-19T00:00+05:30",
       "tracker_rating": 2,
       "gmp_watch": {
         "sources": 1,
@@ -20158,7 +20140,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 9900000.0,
-      "updated_on": "2026-12-18T19:15+05:30",
+      "updated_on": "2026-12-19T00:00+05:30",
       "tracker_rating": 2,
       "gmp_watch": {
         "sources": 1,
@@ -20469,7 +20451,7 @@
       "sub_asof": "2026-12-18T17:10",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-18T23:46"
+        "at": "2026-12-19T00:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -20605,77 +20587,6 @@
       "unconfirmed": true
     },
     {
-      "boa": "2026-12-11",
-      "close": "2026-12-10",
-      "from_peers": true,
-      "id": "mehta-hitech",
-      "listing": "2026-12-15",
-      "lot": 60,
-      "name": "Mehta Hitech",
-      "open": "2026-12-08",
-      "price": 240,
-      "segment": "MAIN",
-      "size_cr": 153.5,
-      "tracker_rating": 3,
-      "sub": {
-        "total": 83.03
-      },
-      "sub_basis": "Tracker C",
-      "sub_asof": null,
-      "gmp_sources": [
-        {
-          "source": "Tracker C",
-          "gmp": 26,
-          "at": "2026-12-15T09:37"
-        }
-      ],
-      "gmp_history": [
-        {
-          "date": "2026-12-09",
-          "gmp": 24
-        },
-        {
-          "date": "2026-12-10",
-          "gmp": 21
-        },
-        {
-          "date": "2026-12-11",
-          "gmp": 24
-        },
-        {
-          "date": "2026-12-12",
-          "gmp": 25
-        },
-        {
-          "date": "2026-12-13",
-          "gmp": 25
-        },
-        {
-          "date": "2026-12-14",
-          "gmp": 26
-        },
-        {
-          "date": "2026-12-15",
-          "gmp": 26
-        }
-      ],
-      "history_source": "Tracker C",
-      "gmp_low": 19,
-      "gmp_high": 26,
-      "gmp": 26,
-      "gmp_asof": "2026-12-15T09:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 10.83,
-      "gmp_trend": {
-        "dir": "steady",
-        "change": 1,
-        "days": 3,
-        "since": "2026-12-13"
-      },
-      "status": "listed",
-      "unconfirmed": false
-    },
-    {
       "boa": "2026-12-18",
       "close": "2026-12-17",
       "exchange": "BSE SME",
@@ -20773,36 +20684,6 @@
           "url": "https://www.freepressjournal.in/tech/meta-says-technical-glitch-not-cyberattack-behind-global-facebook-instagram-outage"
         }
       ],
-      "unconfirmed": false
-    },
-    {
-      "boa": "2026-12-11",
-      "close": "2026-12-10",
-      "exchange": "BSE SME",
-      "from_peers": true,
-      "id": "mother-agri-food",
-      "listing": "2026-12-15",
-      "lot": 3000,
-      "name": "Mother Agri Food",
-      "open": "2026-12-08",
-      "price": 42,
-      "segment": "SME",
-      "size_cr": 26.57,
-      "tracker_rating": 1,
-      "sub": {
-        "total": 3.79
-      },
-      "sub_basis": "Tracker C",
-      "sub_asof": null,
-      "gmp_watch": {
-        "sources": 1,
-        "at": "2026-12-15T09:29"
-      },
-      "gmp_sources": [],
-      "gmp_history": [],
-      "gmp": null,
-      "gmp_pct": null,
-      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -21009,7 +20890,7 @@
       "sector": "Tour, Travel Related Services",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-18T23:46"
+        "at": "2026-12-19T00:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
