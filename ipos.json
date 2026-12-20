@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:01+05:30",
+  "generated_at": "2026-12-20T12:09+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-20T12:01+05:30",
+    "nse_ok_at": "2026-12-20T12:09+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -3667,11 +3667,6 @@
       "bse_ipo_no": "8102",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 12.75,
-          "at": "2026-12-09T16:31"
-        },
-        {
           "source": "Tracker C",
           "gmp": 12.75,
           "at": "2026-12-09T09:37"
@@ -3683,21 +3678,14 @@
           "gmp": 12.75
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker C",
       "gmp_low": 12.75,
       "gmp_high": 12.75,
       "exchange": "SME",
       "gmp": 12.75,
-      "gmp_asof": "2026-12-09T16:31",
-      "gmp_source_latest": "Tracker B",
+      "gmp_asof": "2026-12-09T09:37",
+      "gmp_source_latest": "Tracker C",
       "gmp_pct": 19.62,
-      "gmp_spread": {
-        "min": 12.75,
-        "max": 12.75,
-        "diff": 0.0,
-        "n": 2,
-        "diff_pct_of_price": 0.0
-      },
       "status": "closed",
       "unconfirmed": false
     },
@@ -7423,14 +7411,14 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 0.5,
-          "at": "2026-12-14T09:11"
-        },
-        {
           "source": "Tracker D",
           "gmp": 1,
           "at": "2026-12-10T09:01"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 0.5,
+          "at": "2026-12-14T09:11"
         },
         {
           "source": "Tracker C",
@@ -7466,7 +7454,7 @@
       ],
       "history_source": "Tracker C",
       "gmp_low": 0.5,
-      "gmp_high": 3,
+      "gmp_high": 2.75,
       "exchange": "SME",
       "gmp": 0.5,
       "gmp_asof": "2026-12-14T09:37",
@@ -8704,11 +8692,6 @@
       "tracker_rating": 3,
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 26,
-          "at": "2026-12-15T15:11"
-        },
-        {
           "source": "Tracker C",
           "gmp": 26,
           "at": "2026-12-15T09:37"
@@ -8717,6 +8700,11 @@
           "source": "Tracker D",
           "gmp": 23,
           "at": "2026-12-11T09:15"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 26,
+          "at": "2026-12-15T15:11"
         }
       ],
       "gmp_history": [
@@ -10728,11 +10716,6 @@
       "updated_on": "2026-12-11T23:31+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 0.9,
-          "at": "2026-12-14T06:15"
-        },
-        {
           "source": "Tracker C",
           "gmp": -3,
           "at": "2026-12-16T09:02"
@@ -10741,6 +10724,11 @@
           "source": "Tracker B",
           "gmp": -3,
           "at": "2026-12-16T09:11"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 0.9,
+          "at": "2026-12-14T06:15"
         }
       ],
       "gmp_history": [
@@ -15677,8 +15665,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 1,
-          "at": "2026-12-20T11:01"
+          "gmp": 1.5,
+          "at": "2026-12-20T12:01"
         }
       ],
       "gmp_history": [
@@ -15720,27 +15708,27 @@
         },
         {
           "date": "2026-12-20",
-          "gmp": 1
+          "gmp": 1.5
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 0.05,
       "gmp_high": 9,
       "exchange": "SME",
-      "gmp": 1,
+      "gmp": 1.5,
       "gmp_asof": "2026-12-20T12:01",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 0.91,
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 1.36,
       "gmp_spread": {
         "min": 1,
-        "max": 1,
-        "diff": 0,
+        "max": 1.5,
+        "diff": 0.5,
         "n": 3,
-        "diff_pct_of_price": 0.0
+        "diff_pct_of_price": 0.45
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": 0,
+        "change": 0.5,
         "days": 3,
         "since": "2026-12-18"
       },
@@ -17448,8 +17436,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 91,
-          "at": "2026-12-20T10:47"
+          "gmp": 90,
+          "at": "2026-12-20T12:01"
         }
       ],
       "gmp_history": [
@@ -17488,14 +17476,14 @@
       "exchange": "SME",
       "gmp": 90,
       "gmp_asof": "2026-12-20T12:01",
-      "gmp_source_latest": "Tracker D",
+      "gmp_source_latest": "Tracker B",
       "gmp_pct": 21.18,
       "gmp_spread": {
         "min": 90,
-        "max": 91,
-        "diff": 1,
+        "max": 90,
+        "diff": 0,
         "n": 3,
-        "diff_pct_of_price": 0.24
+        "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
         "dir": "steady",
@@ -18175,8 +18163,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 24.5,
-          "at": "2026-12-20T10:44"
+          "gmp": 27,
+          "at": "2026-12-20T12:01"
         }
       ],
       "gmp_history": [
@@ -18213,16 +18201,16 @@
       "gmp_low": 16,
       "gmp_high": 27.5,
       "exchange": "SME",
-      "gmp": 26,
+      "gmp": 27,
       "gmp_asof": "2026-12-20T12:01",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 3.17,
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 3.3,
       "gmp_spread": {
-        "min": 24.5,
-        "max": 26,
-        "diff": 1.5,
+        "min": 26,
+        "max": 27,
+        "diff": 1,
         "n": 3,
-        "diff_pct_of_price": 0.18
+        "diff_pct_of_price": 0.12
       },
       "gmp_trend": {
         "dir": "steady",
@@ -18890,8 +18878,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 5,
-          "at": "2026-12-20T11:01"
+          "gmp": 6,
+          "at": "2026-12-20T12:01"
         }
       ],
       "gmp_history": [
@@ -18924,16 +18912,16 @@
       "gmp_low": 4.63,
       "gmp_high": 16,
       "exchange": "SME",
-      "gmp": 5,
+      "gmp": 6,
       "gmp_asof": "2026-12-20T12:01",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 3.27,
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 3.92,
       "gmp_spread": {
         "min": 5,
-        "max": 5,
-        "diff": 0,
+        "max": 6,
+        "diff": 1,
         "n": 3,
-        "diff_pct_of_price": 0.0
+        "diff_pct_of_price": 0.65
       },
       "gmp_trend": {
         "dir": "steady",
@@ -19294,7 +19282,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-20T12:01"
+        "at": "2026-12-20T12:09"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -19427,7 +19415,7 @@
         {
           "source": "Tracker B",
           "gmp": 1,
-          "at": "2026-12-20T09:01"
+          "at": "2026-12-20T12:01"
         }
       ],
       "gmp_history": [
@@ -19449,7 +19437,7 @@
       "gmp_high": 6,
       "exchange": "SME",
       "gmp": 1,
-      "gmp_asof": "2026-12-20T09:01",
+      "gmp_asof": "2026-12-20T12:01",
       "gmp_source_latest": "Tracker B",
       "gmp_pct": 0.83,
       "gmp_trend": {
@@ -19848,8 +19836,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 264,
-          "at": "2026-12-20T11:01"
+          "gmp": 266,
+          "at": "2026-12-20T12:01"
         },
         {
           "source": "Tracker D",
@@ -19876,7 +19864,7 @@
         },
         {
           "date": "2026-12-20",
-          "gmp": 264
+          "gmp": 266
         }
       ],
       "history_source": "Tracker B",
@@ -19888,15 +19876,15 @@
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 56.4,
       "gmp_spread": {
-        "min": 264,
+        "min": 266,
         "max": 304,
-        "diff": 40,
+        "diff": 38,
         "n": 3,
-        "diff_pct_of_price": 7.42
+        "diff_pct_of_price": 7.05
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -12.5,
+        "change": -10.5,
         "days": 3,
         "since": "2026-12-18"
       },
@@ -19976,7 +19964,7 @@
       "sector": "Automobile / Alternative Fuel Systems",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-20T12:01"
+        "at": "2026-12-20T12:09"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -20429,7 +20417,7 @@
         {
           "source": "Tracker B",
           "gmp": 1,
-          "at": "2026-12-20T09:01"
+          "at": "2026-12-20T12:01"
         }
       ],
       "gmp_history": [
@@ -20446,7 +20434,7 @@
       "gmp_low": 1,
       "gmp_high": 3,
       "gmp": 1,
-      "gmp_asof": "2026-12-20T09:01",
+      "gmp_asof": "2026-12-20T12:01",
       "gmp_source_latest": "Tracker B",
       "gmp_pct": 1.33,
       "gmp_trend": {
@@ -20881,7 +20869,7 @@
       "sector": "Tour, Travel Related Services",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-20T12:01"
+        "at": "2026-12-20T12:09"
       },
       "gmp_sources": [],
       "gmp_history": [],
