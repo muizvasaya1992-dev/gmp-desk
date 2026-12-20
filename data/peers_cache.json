@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-20T09:16+05:30",
+  "fetched_at": "2026-12-20T09:31+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -804,7 +804,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-20T09:16+05:30",
+  "fetched_at": "2026-12-20T09:31+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1689,7 +1689,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-20T09:16+05:30",
+  "fetched_at": "2026-12-20T09:31+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1714,48 +1714,48 @@
     "detail_url": "https://ipoindex.in/ipo/svatantra-microfin-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 2.45,
-      "qib": 5.36,
-      "nii": 1.68,
-      "retail": 1.14,
-      "employee": 1.34
-     },
-     "sub_at": "2026-12-18T17:19",
      "reservation": {
-      "qib": {
-       "shares": 95586363,
-       "pct": 49.69
-      },
       "anchor": {
-       "shares": 57351817,
-       "pct": 29.81
-      },
-      "qib_ex_anchor": {
-       "shares": 38234546,
-       "pct": 19.87
-      },
-      "nii": {
-       "shares": 28675909,
-       "pct": 14.91
+       "pct": 29.81,
+       "shares": 57351817
       },
       "bnii": {
-       "shares": 19117273,
-       "pct": 9.94
-      },
-      "snii": {
-       "shares": 9558636,
-       "pct": 4.97
-      },
-      "retail": {
-       "shares": 66910454,
-       "pct": 34.78
+       "pct": 9.94,
+       "shares": 19117273
       },
       "employee": {
-       "shares": 1210000,
-       "pct": 0.63
+       "pct": 0.63,
+       "shares": 1210000
+      },
+      "nii": {
+       "pct": 14.91,
+       "shares": 28675909
+      },
+      "qib": {
+       "pct": 49.69,
+       "shares": 95586363
+      },
+      "qib_ex_anchor": {
+       "pct": 19.87,
+       "shares": 38234546
+      },
+      "retail": {
+       "pct": 34.78,
+       "shares": 66910454
+      },
+      "snii": {
+       "pct": 4.97,
+       "shares": 9558636
       }
-     }
+     },
+     "sub": {
+      "employee": 1.34,
+      "nii": 1.68,
+      "qib": 5.36,
+      "retail": 1.14,
+      "total": 2.45
+     },
+     "sub_at": "2026-12-18T17:19"
     }
    },
    {
@@ -1781,63 +1781,63 @@
     "detail_url": "https://ipoindex.in/ipo/sillverton-industries-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 7.66,
-      "qib": 3.23,
-      "nii": 16.75,
-      "retail": 6.3
-     },
-     "sub_at": "2026-12-18T17:19",
      "reservation": {
-      "qib": {
-       "shares": 29513889,
-       "pct": 50.0
-      },
       "anchor": {
-       "shares": 17708332,
-       "pct": 30.0
-      },
-      "qib_ex_anchor": {
-       "shares": 11805557,
-       "pct": 20.0
-      },
-      "nii": {
-       "shares": 8854167,
-       "pct": 15.0
+       "pct": 30.0,
+       "shares": 17708332
       },
       "bnii": {
-       "shares": 5902778,
-       "pct": 10.0
+       "pct": 10.0,
+       "shares": 5902778
       },
-      "snii": {
-       "shares": 2951389,
-       "pct": 5.0
+      "nii": {
+       "pct": 15.0,
+       "shares": 8854167
+      },
+      "qib": {
+       "pct": 50.0,
+       "shares": 29513889
+      },
+      "qib_ex_anchor": {
+       "pct": 20.0,
+       "shares": 11805557
       },
       "retail": {
-       "shares": 20659722,
-       "pct": 35.0
+       "pct": 35.0,
+       "shares": 20659722
+      },
+      "snii": {
+       "pct": 5.0,
+       "shares": 2951389
       }
      },
+     "sub": {
+      "nii": 16.75,
+      "qib": 3.23,
+      "retail": 6.3,
+      "total": 7.66
+     },
+     "sub_at": "2026-12-18T17:19",
      "uses": [
       {
-       "use": "Power",
-       "cr": 107.55
+       "cr": 107.55,
+       "use": "Power"
       },
       {
-       "use": "CBG",
-       "cr": 8.3
+       "cr": 8.3,
+       "use": "CBG"
       },
       {
-       "use": "Capacity",
-       "cr": 10.53
+       "cr": 10.53,
+       "use": "Capacity"
       },
       {
-       "use": "Warehouses",
-       "cr": 6.54
+       "cr": 6.54,
+       "use": "Warehouses"
       },
       {
-       "use": "Debt",
-       "cr": 60.0
+       "cr": 60.0,
+       "use": "Debt"
       }
      ]
     }
