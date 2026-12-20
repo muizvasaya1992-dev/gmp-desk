@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T14:31+05:30",
+  "generated_at": "2026-12-20T14:45+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-20T14:31+05:30",
+    "nse_ok_at": "2026-12-20T14:45+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -8692,11 +8692,6 @@
       "tracker_rating": 3,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 23,
-          "at": "2026-12-11T09:15"
-        },
-        {
           "source": "Tracker B",
           "gmp": 26,
           "at": "2026-12-15T15:11"
@@ -8705,6 +8700,11 @@
           "source": "Tracker C",
           "gmp": 26,
           "at": "2026-12-15T09:37"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 23,
+          "at": "2026-12-11T09:15"
         }
       ],
       "gmp_history": [
@@ -9917,11 +9917,6 @@
       "updated_on": "2026-12-11T23:31+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 3,
-          "at": "2026-12-11T09:15"
-        },
-        {
           "source": "Tracker B",
           "gmp": 2,
           "at": "2026-12-12T06:10"
@@ -9930,6 +9925,11 @@
           "source": "Tracker C",
           "gmp": 3,
           "at": "2026-12-11T09:37"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 3,
+          "at": "2026-12-11T09:15"
         }
       ],
       "gmp_history": [
@@ -17436,8 +17436,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 91,
-          "at": "2026-12-20T13:01"
+          "gmp": 89,
+          "at": "2026-12-20T14:31"
         }
       ],
       "gmp_history": [
@@ -17474,13 +17474,13 @@
       "gmp_low": 85,
       "gmp_high": 125,
       "exchange": "SME",
-      "gmp": 91,
-      "gmp_asof": "2026-12-20T13:01",
+      "gmp": 89,
+      "gmp_asof": "2026-12-20T14:31",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 21.41,
+      "gmp_pct": 20.94,
       "gmp_spread": {
-        "min": 90,
-        "max": 91,
+        "min": 89,
+        "max": 90,
         "diff": 1,
         "n": 3,
         "diff_pct_of_price": 0.24
@@ -18163,8 +18163,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 29,
-          "at": "2026-12-20T14:01"
+          "gmp": 31,
+          "at": "2026-12-20T14:31"
         }
       ],
       "gmp_history": [
@@ -18194,27 +18194,27 @@
         },
         {
           "date": "2026-12-20",
-          "gmp": 29
+          "gmp": 31
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 16,
-      "gmp_high": 29,
+      "gmp_high": 31,
       "exchange": "SME",
-      "gmp": 29,
-      "gmp_asof": "2026-12-20T14:01",
+      "gmp": 31,
+      "gmp_asof": "2026-12-20T14:31",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 3.54,
+      "gmp_pct": 3.79,
       "gmp_spread": {
         "min": 26,
-        "max": 29,
-        "diff": 3,
+        "max": 31,
+        "diff": 5,
         "n": 3,
-        "diff_pct_of_price": 0.37
+        "diff_pct_of_price": 0.61
       },
       "gmp_trend": {
         "dir": "rising",
-        "change": 8.5,
+        "change": 10.5,
         "days": 3,
         "since": "2026-12-18"
       },
@@ -19282,7 +19282,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-20T14:31"
+        "at": "2026-12-20T14:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -19964,7 +19964,7 @@
       "sector": "Automobile / Alternative Fuel Systems",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-20T14:31"
+        "at": "2026-12-20T14:45"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -20887,7 +20887,7 @@
       "sector": "Tour, Travel Related Services",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-20T14:31"
+        "at": "2026-12-20T14:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
