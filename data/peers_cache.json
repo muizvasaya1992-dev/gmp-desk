@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-22T03:31+05:30",
+  "fetched_at": "2026-12-22T03:46+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -1064,7 +1064,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-22T03:31+05:30",
+  "fetched_at": "2026-12-22T03:46+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1949,7 +1949,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-22T03:31+05:30",
+  "fetched_at": "2026-12-22T03:46+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -2663,35 +2663,35 @@
     "live": true,
     "detail": {
      "reservation": {
-      "market_maker": {
-       "pct": 9.63,
-       "shares": 544000
-      },
       "nii": {
-       "pct": 45.3,
-       "shares": 2560000
+       "shares": 2560000,
+       "pct": 45.3
       },
       "retail": {
-       "pct": 45.07,
-       "shares": 2547200
+       "shares": 2547200,
+       "pct": 45.07
+      },
+      "market_maker": {
+       "shares": 544000,
+       "pct": 9.63
       }
      },
      "uses": [
       {
-       "cr": 22.04,
-       "use": "Expansion"
+       "use": "Expansion",
+       "cr": 22.04
       },
       {
-       "cr": 6.5,
-       "use": "Repayment"
+       "use": "Repayment",
+       "cr": 6.5
       },
       {
-       "cr": 5.77,
-       "use": "Expenses"
+       "use": "Expenses",
+       "cr": 5.77
       },
       {
-       "cr": 4.86,
-       "use": "Other"
+       "use": "Other",
+       "cr": 4.86
       }
      ]
     }
@@ -2721,12 +2721,12 @@
     "detail": {
      "uses": [
       {
-       "cr": 80.0,
-       "use": "Working"
+       "use": "Working",
+       "cr": 80.0
       },
       {
-       "cr": 5.17,
-       "use": "Machinery"
+       "use": "Machinery",
+       "cr": 5.17
       }
      ]
     }
