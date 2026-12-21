@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:01+05:30",
+  "generated_at": "2026-12-21T18:15+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-21T18:01+05:30",
+    "nse_ok_at": "2026-12-21T18:15+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -8654,11 +8654,6 @@
       "tracker_rating": 3,
       "gmp_sources": [
         {
-          "source": "Tracker C",
-          "gmp": 26,
-          "at": "2026-12-15T09:37"
-        },
-        {
           "source": "Tracker D",
           "gmp": 23,
           "at": "2026-12-11T09:15"
@@ -8667,6 +8662,11 @@
           "source": "Tracker B",
           "gmp": 26,
           "at": "2026-12-15T15:11"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": 26,
+          "at": "2026-12-15T09:37"
         }
       ],
       "gmp_history": [
@@ -9343,11 +9343,6 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker C",
-          "gmp": 0.5,
-          "at": "2026-12-16T09:02"
-        },
-        {
           "source": "Tracker D",
           "gmp": 0.5,
           "at": "2026-12-14T06:15"
@@ -9356,6 +9351,11 @@
           "source": "Tracker B",
           "gmp": 0.5,
           "at": "2026-12-16T18:41"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": 0.5,
+          "at": "2026-12-16T09:02"
         }
       ],
       "gmp_history": [
@@ -9867,11 +9867,6 @@
       "updated_on": "2026-12-11T23:31+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker C",
-          "gmp": 3,
-          "at": "2026-12-11T09:37"
-        },
-        {
           "source": "Tracker D",
           "gmp": 3,
           "at": "2026-12-11T09:15"
@@ -9880,6 +9875,11 @@
           "source": "Tracker B",
           "gmp": 2,
           "at": "2026-12-12T06:10"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": 3,
+          "at": "2026-12-11T09:37"
         }
       ],
       "gmp_history": [
@@ -10662,11 +10662,6 @@
       "updated_on": "2026-12-11T23:31+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker C",
-          "gmp": -3,
-          "at": "2026-12-16T09:02"
-        },
-        {
           "source": "Tracker D",
           "gmp": 0.9,
           "at": "2026-12-14T06:15"
@@ -10675,6 +10670,11 @@
           "source": "Tracker B",
           "gmp": -3,
           "at": "2026-12-16T09:11"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": -3,
+          "at": "2026-12-16T09:02"
         }
       ],
       "gmp_history": [
@@ -12456,14 +12456,14 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker C",
-          "gmp": 3,
-          "at": "2026-12-17T06:37"
-        },
-        {
           "source": "Tracker D",
           "gmp": 1.75,
           "at": "2026-12-15T09:15"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": 3,
+          "at": "2026-12-17T06:37"
         },
         {
           "source": "Tracker B",
@@ -13421,11 +13421,6 @@
       "tracker_rating": 4,
       "gmp_sources": [
         {
-          "source": "Tracker C",
-          "gmp": 114,
-          "at": "2026-12-17T06:37"
-        },
-        {
           "source": "Tracker D",
           "gmp": 94,
           "at": "2026-12-15T09:15"
@@ -13434,6 +13429,11 @@
           "source": "Tracker B",
           "gmp": 102,
           "at": "2026-12-16T23:56"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": 114,
+          "at": "2026-12-17T06:37"
         }
       ],
       "gmp_history": [
@@ -14556,7 +14556,7 @@
         {
           "source": "Tracker B",
           "gmp": 2,
-          "at": "2026-12-21T17:31"
+          "at": "2026-12-21T18:01"
         }
       ],
       "gmp_history": [
@@ -14590,7 +14590,7 @@
       "gmp_high": 35,
       "exchange": "SME",
       "gmp": 2,
-      "gmp_asof": "2026-12-21T17:31",
+      "gmp_asof": "2026-12-21T18:01",
       "gmp_source_latest": "Tracker B",
       "gmp_pct": 1.03,
       "gmp_spread": {
@@ -15592,8 +15592,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 1.5,
-          "at": "2026-12-21T15:31"
+          "gmp": 2,
+          "at": "2026-12-21T18:01"
         }
       ],
       "gmp_history": [
@@ -15639,27 +15639,27 @@
         },
         {
           "date": "2026-12-21",
-          "gmp": 1.5
+          "gmp": 2
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 0.05,
       "gmp_high": 9,
       "exchange": "SME",
-      "gmp": 1.5,
-      "gmp_asof": "2026-12-21T15:31",
+      "gmp": 2,
+      "gmp_asof": "2026-12-21T18:01",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 1.36,
+      "gmp_pct": 1.82,
       "gmp_spread": {
         "min": 1,
-        "max": 1.5,
-        "diff": 0.5,
+        "max": 2,
+        "diff": 1,
         "n": 3,
-        "diff_pct_of_price": 0.45
+        "diff_pct_of_price": 0.91
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": 0.5,
+        "change": 1,
         "days": 3,
         "since": "2026-12-19"
       },
@@ -16728,7 +16728,7 @@
         "total": 64.76
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-21T17:57",
+      "sub_asof": "2026-12-21T18:12",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Kotak Mahindra Capital Company Limited, Citigroup Global Markets India Private Limited and J.P. Morgan India Private Limited"
@@ -17561,7 +17561,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 60493222.0,
-      "updated_on": "2026-12-21T18:01+05:30",
+      "updated_on": "2026-12-21T18:15+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/304596/IPO%20Prior/CarlsbergIndiaLimited_UDRHP1_20261028123111.pdf",
       "sector": "Consumer Goods",
       "issue_split": {
@@ -17619,8 +17619,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 96,
-          "at": "2026-12-21T17:31"
+          "gmp": 100,
+          "at": "2026-12-21T18:01"
         }
       ],
       "gmp_history": [
@@ -17661,16 +17661,16 @@
       "gmp_low": 78,
       "gmp_high": 125,
       "exchange": "SME",
-      "gmp": 88,
+      "gmp": 100,
       "gmp_asof": "2026-12-21T18:01",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 20.71,
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 23.53,
       "gmp_spread": {
         "min": 88,
-        "max": 96,
-        "diff": 8,
+        "max": 100,
+        "diff": 12,
         "n": 3,
-        "diff_pct_of_price": 1.88
+        "diff_pct_of_price": 2.82
       },
       "gmp_trend": {
         "dir": "steady",
@@ -17743,7 +17743,7 @@
         "total": 8.55
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-21T17:57",
+      "sub_asof": "2026-12-21T18:12",
       "registrar": "Bigshare Services Private Limited",
       "lead_managers": [
         "Cumulative Capital Private Limited and Shannon Advisors Private Limited"
@@ -18567,7 +18567,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 2621500.0,
-      "updated_on": "2026-12-21T18:01+05:30",
+      "updated_on": "2026-12-21T18:15+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_26092025061806_DRHP_APPL_Containers_Limited.pdf",
       "sector": "Container Manufacturing",
       "issue_split": {
@@ -18629,8 +18629,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 25,
-          "at": "2026-12-21T15:31"
+          "gmp": 29,
+          "at": "2026-12-21T18:01"
         }
       ],
       "gmp_history": [
@@ -18673,14 +18673,14 @@
       "exchange": "SME",
       "gmp": 29,
       "gmp_asof": "2026-12-21T18:01",
-      "gmp_source_latest": "Tracker D",
+      "gmp_source_latest": "Tracker B",
       "gmp_pct": 3.54,
       "gmp_spread": {
-        "min": 25,
+        "min": 26,
         "max": 29,
-        "diff": 4,
+        "diff": 3,
         "n": 3,
-        "diff_pct_of_price": 0.49
+        "diff_pct_of_price": 0.37
       },
       "gmp_trend": {
         "dir": "steady",
@@ -18741,7 +18741,7 @@
         "total": 9.69
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-21T17:57",
+      "sub_asof": "2026-12-21T18:12",
       "registrar": "KFin Technologies Limited",
       "lead_managers": [
         "SMC Capitals Limited and Marwadi Chandarana Intermediaries Brokers Private Limited"
@@ -19574,7 +19574,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 13405980.0,
-      "updated_on": "2026-12-21T18:01+05:30",
+      "updated_on": "2026-12-21T18:15+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_22062026193337_UjinPharmaLtdDRHP.zip",
       "sector": "Chemicals",
       "issue_split": {
@@ -19641,7 +19641,7 @@
         {
           "source": "Tracker B",
           "gmp": 7,
-          "at": "2026-12-21T14:48"
+          "at": "2026-12-21T18:01"
         }
       ],
       "gmp_history": [
@@ -19678,10 +19678,10 @@
       "gmp_low": 4.63,
       "gmp_high": 16,
       "exchange": "SME",
-      "gmp": 5,
-      "gmp_asof": "2026-12-21T15:31",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 3.27,
+      "gmp": 7,
+      "gmp_asof": "2026-12-21T18:01",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 4.58,
       "gmp_spread": {
         "min": 5,
         "max": 7,
@@ -19748,7 +19748,7 @@
         "total": 1.09
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-21T17:57",
+      "sub_asof": "2026-12-21T18:12",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Equirus Capital Limited and Motilal Oswal Investment Advisors Limited"
@@ -20176,7 +20176,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 11154928.0,
-      "updated_on": "2026-12-21T18:01+05:30",
+      "updated_on": "2026-12-21T18:15+05:30",
       "sector": "Hospitality",
       "issue_split": {
         "fresh_cr": 250.0,
@@ -20349,7 +20349,7 @@
       "series": "IV",
       "nse_status": "Active",
       "shares_offered": 28645845.0,
-      "updated_on": "2026-12-21T18:01+05:30",
+      "updated_on": "2026-12-21T18:15+05:30",
       "uses": [
         {
           "cr": 297.6,
@@ -20363,7 +20363,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-21T18:01"
+        "at": "2026-12-21T18:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -20434,7 +20434,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 6139200.0,
-      "updated_on": "2026-12-21T18:01+05:30",
+      "updated_on": "2026-12-21T18:15+05:30",
       "reservation": {
         "qib": 0.93,
         "nii": 23.74,
@@ -21136,7 +21136,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 15039062.0,
-      "updated_on": "2026-12-21T18:01+05:30",
+      "updated_on": "2026-12-21T18:15+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/318848/IPO%20Prior/AnjaliUpdatedDraftRedHerringProspectusI_20261002123938.pdf",
       "sector": "Gems Jewellery and Watches",
       "issue_split": {
@@ -21193,8 +21193,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 249,
-          "at": "2026-12-21T15:31"
+          "gmp": 248,
+          "at": "2026-12-21T18:01"
         },
         {
           "source": "Tracker D",
@@ -21225,17 +21225,17 @@
         },
         {
           "date": "2026-12-21",
-          "gmp": 249
+          "gmp": 248
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 210,
       "gmp_high": 325,
       "exchange": "SME",
-      "gmp": 245,
-      "gmp_asof": "2026-12-21T17:46",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 45.45,
+      "gmp": 248,
+      "gmp_asof": "2026-12-21T18:01",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 46.01,
       "gmp_spread": {
         "min": 245,
         "max": 303,
@@ -21245,7 +21245,7 @@
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -17,
+        "change": -18,
         "days": 3,
         "since": "2026-12-19"
       },
@@ -21319,7 +21319,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 6002400.0,
-      "updated_on": "2026-12-21T18:01+05:30",
+      "updated_on": "2026-12-21T18:15+05:30",
       "reservation": {
         "qib": 0.98,
         "nii": 33.23,
@@ -21440,7 +21440,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 29850746.0,
-      "updated_on": "2026-12-21T18:01+05:30",
+      "updated_on": "2026-12-21T18:15+05:30",
       "tracker_rating": 2,
       "gmp_watch": {
         "sources": 1,
@@ -21489,7 +21489,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 366638812.0,
-      "updated_on": "2026-12-21T18:01+05:30",
+      "updated_on": "2026-12-21T18:15+05:30",
       "tracker_rating": 1,
       "gmp_watch": {
         "sources": 1,
@@ -21550,7 +21550,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 9900000.0,
-      "updated_on": "2026-12-21T18:01+05:30",
+      "updated_on": "2026-12-21T18:15+05:30",
       "tracker_rating": 2,
       "uses": [
         {
@@ -21844,7 +21844,7 @@
         {
           "source": "Tracker B",
           "gmp": 1,
-          "at": "2026-12-21T15:01"
+          "at": "2026-12-21T18:01"
         },
         {
           "source": "Tracker D",
@@ -21870,8 +21870,8 @@
       "gmp_low": 1,
       "gmp_high": 3,
       "gmp": 1,
-      "gmp_asof": "2026-12-21T16:01",
-      "gmp_source_latest": "Tracker D",
+      "gmp_asof": "2026-12-21T18:01",
+      "gmp_source_latest": "Tracker B",
       "gmp_pct": 1.33,
       "gmp_spread": {
         "min": 1,
@@ -22067,7 +22067,7 @@
       "sector": "Packaging",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-21T18:01"
+        "at": "2026-12-21T18:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -22388,7 +22388,7 @@
       "sub_asof": "2026-12-21T17:37",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-21T18:01"
+        "at": "2026-12-21T18:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
