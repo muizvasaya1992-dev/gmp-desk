@@ -4,6 +4,21 @@
  "nse_as_of": "2026-12-21T00:01+05:30",
  "rows": [
   {
+   "name": "Transline Technologies",
+   "segment": "MAIN",
+   "symbol": null,
+   "listing": "2027-01-04",
+   "exchange": "NSE · BSE",
+   "live": true,
+   "id": "transline-technologies",
+   "status": "upcoming",
+   "open": "2026-12-28",
+   "close": "2026-12-30",
+   "price": 265,
+   "price_low": null,
+   "unconfirmed": true
+  },
+  {
    "name": "NDR InvIT Trust",
    "segment": "SME",
    "symbol": "NDRINVIT",
@@ -541,20 +556,6 @@
    "status": "listed"
   },
   {
-   "name": "TMC Transformers (India)",
-   "segment": "SME",
-   "symbol": "TMCINDIA",
-   "listing": "2026-12-11",
-   "exchange": "SME",
-   "live": true,
-   "id": "tmcindia",
-   "status": "listed",
-   "open": "2026-12-04",
-   "close": "2026-12-08",
-   "price": 642,
-   "price_low": 611
-  },
-  {
    "name": "Travelstack Tech",
    "segment": "SME",
    "symbol": "TRAVELPLUS",
@@ -609,6 +610,20 @@
    "live": true,
    "id": "ajpack",
    "status": "listed"
+  },
+  {
+   "name": "TMC Transformers (India)",
+   "segment": "SME",
+   "symbol": "TMCINDIA",
+   "listing": null,
+   "exchange": "SME",
+   "live": true,
+   "id": "tmcindia",
+   "status": "closed",
+   "open": "2026-12-04",
+   "close": "2026-12-08",
+   "price": 642,
+   "price_low": 611
   },
   {
    "name": "Encube Ethicals",
@@ -6441,5 +6456,5 @@
    "status": "listed"
   }
  ],
- "generated_at": "2026-12-21T00:01+05:30"
+ "generated_at": "2026-12-21T09:15+05:30"
 }
