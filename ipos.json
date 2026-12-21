@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T23:01+05:30",
+  "generated_at": "2026-12-21T23:15+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-21T23:01+05:30",
+    "nse_ok_at": "2026-12-21T23:15+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -7643,14 +7643,14 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 1,
-          "at": "2026-12-13T00:01"
-        },
-        {
           "source": "Tracker C",
           "gmp": 1,
           "at": "2026-12-14T09:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 1,
+          "at": "2026-12-13T00:01"
         }
       ],
       "gmp_history": [
@@ -20374,7 +20374,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-21T23:01"
+        "at": "2026-12-21T23:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -21389,7 +21389,7 @@
         {
           "source": "Tracker B",
           "gmp": 10,
-          "at": "2026-12-21T20:01"
+          "at": "2026-12-21T23:01"
         }
       ],
       "gmp_history": [
@@ -21398,13 +21398,13 @@
           "gmp": 10
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker B",
       "gmp_low": 10,
       "gmp_high": 10,
       "exchange": "SME",
       "gmp": 10,
-      "gmp_asof": "2026-12-21T22:01",
-      "gmp_source_latest": "Tracker D",
+      "gmp_asof": "2026-12-21T23:01",
+      "gmp_source_latest": "Tracker B",
       "gmp_pct": 9.26,
       "gmp_spread": {
         "min": 10,
@@ -22066,7 +22066,7 @@
       "sector": "Packaging",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-21T23:01"
+        "at": "2026-12-21T23:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -22375,7 +22375,7 @@
       "sub_asof": "2026-12-21T17:37",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-21T23:01"
+        "at": "2026-12-21T23:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
