@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:30+05:30",
+  "generated_at": "2026-12-21T07:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-21T07:30+05:30",
+    "nse_ok_at": "2026-12-21T07:31+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -19298,7 +19298,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-21T07:30"
+        "at": "2026-12-21T07:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -19388,35 +19388,35 @@
         "ofs_cr": 0.0
       },
       "reservation_detail": {
-        "qib": {
-          "shares": 54000,
-          "pct": 0.93
-        },
-        "nii": {
-          "shares": 1384800,
-          "pct": 23.74
-        },
         "bnii": {
-          "shares": 922800,
-          "pct": 15.82
-        },
-        "snii": {
-          "shares": 462000,
-          "pct": 7.92
-        },
-        "retail": {
-          "shares": 4101600,
-          "pct": 70.31
+          "pct": 15.82,
+          "shares": 922800
         },
         "market_maker": {
-          "shares": 292800,
-          "pct": 5.02
+          "pct": 5.02,
+          "shares": 292800
+        },
+        "nii": {
+          "pct": 23.74,
+          "shares": 1384800
+        },
+        "qib": {
+          "pct": 0.93,
+          "shares": 54000
+        },
+        "retail": {
+          "pct": 70.31,
+          "shares": 4101600
+        },
+        "snii": {
+          "pct": 7.92,
+          "shares": 462000
         }
       },
       "uses": [
         {
-          "use": "Borrowings",
-          "cr": 48.78
+          "cr": 48.78,
+          "use": "Borrowings"
         }
       ],
       "lot_basis": "tracker",
@@ -19991,7 +19991,7 @@
       "sector": "Automobile / Alternative Fuel Systems",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-21T07:30"
+        "at": "2026-12-21T07:31"
       },
       "lot_basis": "tracker",
       "gmp_sources": [],
@@ -20892,7 +20892,7 @@
       "sector": "Tour, Travel Related Services",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-21T07:30"
+        "at": "2026-12-21T07:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
