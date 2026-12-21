@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-22T02:16+05:30",
+  "fetched_at": "2026-12-22T02:31+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -1064,7 +1064,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-22T02:16+05:30",
+  "fetched_at": "2026-12-22T02:31+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1949,7 +1949,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-22T02:16+05:30",
+  "fetched_at": "2026-12-22T02:31+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1974,43 +1974,43 @@
     "detail_url": "https://ipoindex.in/ipo/harit-industries-sme-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 4.39,
-      "qib": 61.44,
-      "nii": 13.07,
-      "retail": 0.7
-     },
-     "sub_at": "2026-12-21T17:14",
      "reservation": {
-      "qib": {
-       "shares": 54000,
-       "pct": 0.93
-      },
-      "nii": {
-       "shares": 1384800,
-       "pct": 23.74
-      },
       "bnii": {
-       "shares": 922800,
-       "pct": 15.82
-      },
-      "snii": {
-       "shares": 462000,
-       "pct": 7.92
-      },
-      "retail": {
-       "shares": 4101600,
-       "pct": 70.31
+       "pct": 15.82,
+       "shares": 922800
       },
       "market_maker": {
-       "shares": 292800,
-       "pct": 5.02
+       "pct": 5.02,
+       "shares": 292800
+      },
+      "nii": {
+       "pct": 23.74,
+       "shares": 1384800
+      },
+      "qib": {
+       "pct": 0.93,
+       "shares": 54000
+      },
+      "retail": {
+       "pct": 70.31,
+       "shares": 4101600
+      },
+      "snii": {
+       "pct": 7.92,
+       "shares": 462000
       }
      },
+     "sub": {
+      "nii": 13.07,
+      "qib": 61.44,
+      "retail": 0.7,
+      "total": 4.39
+     },
+     "sub_at": "2026-12-21T17:14",
      "uses": [
       {
-       "use": "Borrowings",
-       "cr": 48.78
+       "cr": 48.78,
+       "use": "Borrowings"
       }
      ]
     }
