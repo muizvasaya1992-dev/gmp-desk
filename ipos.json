@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T09:45+05:30",
+  "generated_at": "2026-12-22T10:00+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-22T09:45+05:30",
+    "nse_ok_at": "2026-12-22T10:00+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -9839,11 +9839,6 @@
       "updated_on": "2026-12-11T23:31+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker C",
-          "gmp": 3,
-          "at": "2026-12-11T09:37"
-        },
-        {
           "source": "Tracker B",
           "gmp": 2,
           "at": "2026-12-12T06:10"
@@ -9852,6 +9847,11 @@
           "source": "Tracker D",
           "gmp": 3,
           "at": "2026-12-11T09:15"
+        },
+        {
+          "source": "Tracker C",
+          "gmp": 3,
+          "at": "2026-12-11T09:37"
         }
       ],
       "gmp_history": [
@@ -20191,18 +20191,18 @@
       "updated_on": "2026-12-22T00:01+05:30",
       "uses": [
         {
-          "cr": 297.6,
-          "use": "Acquisition"
+          "use": "Acquisition",
+          "cr": 297.6
         },
         {
-          "cr": 84.2,
-          "use": "Acquisition"
+          "use": "Acquisition",
+          "cr": 84.2
         }
       ],
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-22T09:45"
+        "at": "2026-12-22T10:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -20951,44 +20951,44 @@
       },
       "tracker_rating": 5,
       "reservation_detail": {
-        "anchor": {
-          "pct": 30.0,
-          "shares": 6122447
-        },
-        "bnii": {
-          "pct": 10.0,
-          "shares": 2040816
-        },
-        "nii": {
-          "pct": 15.0,
-          "shares": 3061224
-        },
         "qib": {
-          "pct": 50.0,
-          "shares": 10204081
+          "shares": 10204081,
+          "pct": 50.0
+        },
+        "anchor": {
+          "shares": 6122447,
+          "pct": 30.0
         },
         "qib_ex_anchor": {
-          "pct": 20.0,
-          "shares": 4081634
+          "shares": 4081634,
+          "pct": 20.0
+        },
+        "nii": {
+          "shares": 3061224,
+          "pct": 15.0
+        },
+        "bnii": {
+          "shares": 2040816,
+          "pct": 10.0
         },
         "snii": {
-          "pct": 5.0,
-          "shares": 1020408
+          "shares": 1020408,
+          "pct": 5.0
         }
       },
       "anchor_shares": 6122447,
       "uses": [
         {
-          "cr": 514.97,
-          "use": "Capital Expenditure"
+          "use": "Capital Expenditure",
+          "cr": 514.97
         },
         {
-          "cr": 75.0,
-          "use": "Borrowings"
+          "use": "Borrowings",
+          "cr": 75.0
         },
         {
-          "cr": 74.27,
-          "use": "Expenditure"
+          "use": "Expenditure",
+          "cr": 74.27
         }
       ],
       "gmp_sources": [
@@ -21004,8 +21004,8 @@
         },
         {
           "source": "Tracker D",
-          "gmp": 245,
-          "at": "2026-12-22T09:01"
+          "gmp": 246,
+          "at": "2026-12-22T10:00"
         }
       ],
       "gmp_history": [
@@ -21042,16 +21042,16 @@
       "gmp_low": 210,
       "gmp_high": 325,
       "exchange": "SME",
-      "gmp": 245,
-      "gmp_asof": "2026-12-22T09:01",
+      "gmp": 246,
+      "gmp_asof": "2026-12-22T10:00",
       "gmp_source_latest": "Tracker D",
-      "gmp_pct": 45.45,
+      "gmp_pct": 45.64,
       "gmp_spread": {
-        "min": 245,
+        "min": 246,
         "max": 303,
-        "diff": 58,
+        "diff": 57,
         "n": 3,
-        "diff_pct_of_price": 10.76
+        "diff_pct_of_price": 10.58
       },
       "gmp_trend": {
         "dir": "rising",
@@ -21101,10 +21101,10 @@
         "retail": 0.1,
         "nii": 1.0,
         "qib": 3.33,
-        "total": 0.44
+        "total": 0.39
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-22T09:41",
+      "sub_asof": "2026-12-22T09:56",
       "registrar": "Skyline Financial Services Private Limited",
       "lead_managers": [
         "Arihant Capital Markets Limited"
@@ -21143,39 +21143,39 @@
       },
       "tracker_rating": 4,
       "reservation_detail": {
-        "bnii": {
-          "pct": 22.15,
-          "shares": 1329600
-        },
-        "market_maker": {
-          "pct": 5.02,
-          "shares": 301200
+        "qib": {
+          "shares": 58800,
+          "pct": 0.98
         },
         "nii": {
-          "pct": 33.23,
-          "shares": 1994400
+          "shares": 1994400,
+          "pct": 33.23
         },
-        "qib": {
-          "pct": 0.98,
-          "shares": 58800
-        },
-        "retail": {
-          "pct": 60.78,
-          "shares": 3648000
+        "bnii": {
+          "shares": 1329600,
+          "pct": 22.15
         },
         "snii": {
-          "pct": 11.08,
-          "shares": 664800
+          "shares": 664800,
+          "pct": 11.08
+        },
+        "retail": {
+          "shares": 3648000,
+          "pct": 60.78
+        },
+        "market_maker": {
+          "shares": 301200,
+          "pct": 5.02
         }
       },
       "uses": [
         {
-          "cr": 13.01,
-          "use": "Capex"
+          "use": "Capex",
+          "cr": 13.01
         },
         {
-          "cr": 32.59,
-          "use": "Capital"
+          "use": "Capital",
+          "cr": 32.59
         }
       ],
       "lot_basis": "tracker",
@@ -21586,12 +21586,12 @@
       "tracker_rating": 2,
       "uses": [
         {
-          "use": "Working",
-          "cr": 80.0
+          "cr": 80.0,
+          "use": "Working"
         },
         {
-          "use": "Machinery",
-          "cr": 5.17
+          "cr": 5.17,
+          "use": "Machinery"
         }
       ],
       "gmp_sources": [
@@ -21820,48 +21820,48 @@
         "ofs_cr": 0.0
       },
       "reservation_detail": {
-        "anchor": {
-          "pct": 28.33,
-          "shares": 710400
-        },
-        "bnii": {
-          "pct": 9.57,
-          "shares": 240000
-        },
-        "market_maker": {
-          "pct": 5.04,
-          "shares": 126400
-        },
-        "nii": {
-          "pct": 14.36,
-          "shares": 360000
-        },
         "qib": {
-          "pct": 47.29,
-          "shares": 1185600
+          "shares": 1185600,
+          "pct": 47.29
+        },
+        "anchor": {
+          "shares": 710400,
+          "pct": 28.33
         },
         "qib_ex_anchor": {
-          "pct": 18.95,
-          "shares": 475200
+          "shares": 475200,
+          "pct": 18.95
         },
-        "retail": {
-          "pct": 33.31,
-          "shares": 835200
+        "nii": {
+          "shares": 360000,
+          "pct": 14.36
+        },
+        "bnii": {
+          "shares": 240000,
+          "pct": 9.57
         },
         "snii": {
-          "pct": 4.79,
-          "shares": 120000
+          "shares": 120000,
+          "pct": 4.79
+        },
+        "retail": {
+          "shares": 835200,
+          "pct": 33.31
+        },
+        "market_maker": {
+          "shares": 126400,
+          "pct": 5.04
         }
       },
       "anchor_shares": 710400,
       "uses": [
         {
-          "cr": 10.2,
-          "use": "Digitization"
+          "use": "Digitization",
+          "cr": 10.2
         },
         {
-          "cr": 3.71,
-          "use": "Expansion"
+          "use": "Expansion",
+          "cr": 3.71
         }
       ],
       "sub": {
@@ -21871,7 +21871,7 @@
         "total": 3.16
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-22T09:41",
+      "sub_asof": "2026-12-22T09:56",
       "gmp_sources": [
         {
           "source": "Tracker B",
@@ -21946,6 +21946,7 @@
       "price": 81,
       "segment": "SME",
       "size_cr": 21.07,
+      "tracker_rating": 4,
       "reservation_detail": {
         "anchor": {
           "pct": 28.29,
@@ -22000,7 +22001,7 @@
       "sector": "Aerospace & Defense",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-22T09:45"
+        "at": "2026-12-22T10:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -22023,17 +22024,17 @@
       "segment": "SME",
       "size_cr": 47.47,
       "reservation_detail": {
+        "market_maker": {
+          "pct": 9.63,
+          "shares": 544000
+        },
         "nii": {
-          "shares": 2560000,
-          "pct": 45.3
+          "pct": 45.3,
+          "shares": 2560000
         },
         "retail": {
-          "shares": 2547200,
-          "pct": 45.07
-        },
-        "market_maker": {
-          "shares": 544000,
-          "pct": 9.63
+          "pct": 45.07,
+          "shares": 2547200
         }
       },
       "reservation": {
@@ -22043,26 +22044,26 @@
       },
       "uses": [
         {
-          "use": "Expansion",
-          "cr": 22.04
+          "cr": 22.04,
+          "use": "Expansion"
         },
         {
-          "use": "Repayment",
-          "cr": 6.5
+          "cr": 6.5,
+          "use": "Repayment"
         },
         {
-          "use": "Expenses",
-          "cr": 5.77
+          "cr": 5.77,
+          "use": "Expenses"
         },
         {
-          "use": "Other",
-          "cr": 4.86
+          "cr": 4.86,
+          "use": "Other"
         }
       ],
       "sector": "Packaging",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-22T09:45"
+        "at": "2026-12-22T10:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -22198,7 +22199,7 @@
       "sub_asof": null,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-22T08:30"
+        "at": "2026-12-22T08:59"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -22255,7 +22256,7 @@
         "total": 0.24
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-22T09:41",
+      "sub_asof": "2026-12-22T09:56",
       "gmp_watch": {
         "sources": 1,
         "at": "2026-12-16T23:56"
@@ -22316,39 +22317,39 @@
         "ofs_cr": 6.5
       },
       "reservation_detail": {
-        "bnii": {
-          "pct": 15.31,
-          "shares": 705600
-        },
-        "market_maker": {
-          "pct": 7.99,
-          "shares": 368000
+        "qib": {
+          "shares": 44800,
+          "pct": 0.97
         },
         "nii": {
-          "pct": 22.99,
-          "shares": 1059200
+          "shares": 1059200,
+          "pct": 22.99
         },
-        "qib": {
-          "pct": 0.97,
-          "shares": 44800
-        },
-        "retail": {
-          "pct": 68.06,
-          "shares": 3136000
+        "bnii": {
+          "shares": 705600,
+          "pct": 15.31
         },
         "snii": {
-          "pct": 7.67,
-          "shares": 353600
+          "shares": 353600,
+          "pct": 7.67
+        },
+        "retail": {
+          "shares": 3136000,
+          "pct": 68.06
+        },
+        "market_maker": {
+          "shares": 368000,
+          "pct": 7.99
         }
       },
       "uses": [
         {
-          "cr": 6.56,
-          "use": "Repayment"
+          "use": "Repayment",
+          "cr": 6.56
         },
         {
-          "cr": 13.3,
-          "use": "Invest"
+          "use": "Invest",
+          "cr": 13.3
         }
       ],
       "sub": {
@@ -22358,10 +22359,10 @@
         "total": 0.02
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-22T09:41",
+      "sub_asof": "2026-12-22T09:56",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-22T09:45"
+        "at": "2026-12-22T10:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
