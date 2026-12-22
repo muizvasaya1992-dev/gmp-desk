@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T11:15+05:30",
+  "generated_at": "2026-12-22T11:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-22T11:15+05:30",
+    "nse_ok_at": "2026-12-22T11:31+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -4682,9 +4682,9 @@
       "id": "tmcindia",
       "name": "TMC Transformers (India)",
       "lot": 23,
-      "size_cr": 550.0,
-      "boa": "2026-12-09",
-      "listing": "2026-12-11",
+      "size_cr": null,
+      "boa": null,
+      "listing": null,
       "anchor": null,
       "rating": null,
       "symbol": "TMCINDIA",
@@ -5335,7 +5335,6 @@
       "shares_offered": 4969258.0,
       "updated_on": "2026-12-08T23:31+05:30",
       "bse_ipo_no": "8115",
-      "tracker_rating": 1,
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -5379,7 +5378,15 @@
         "days": 2,
         "since": "2026-12-10"
       },
-      "status": "listed",
+      "status": "closed",
+      "news": [
+        {
+          "date": "2026-12-04",
+          "source": "valueresearchonline.com",
+          "title": "TMC Transformers IPO: Strong margin, growing working-capital",
+          "url": "https://www.valueresearchonline.com/stories/230435/tmc-transformers-ipo-review/"
+        }
+      ],
       "unconfirmed": false
     },
     {
@@ -5888,9 +5895,9 @@
       "id": "integris",
       "name": "Integris Medtech",
       "lot": 31,
-      "size_cr": null,
-      "boa": null,
-      "listing": null,
+      "size_cr": 1112.6,
+      "boa": "2026-12-09",
+      "listing": "2026-12-11",
       "anchor": null,
       "rating": null,
       "symbol": "INTEGRIS",
@@ -6487,6 +6494,7 @@
       "shares_offered": 13044572.0,
       "updated_on": "2026-12-08T23:31+05:30",
       "bse_ipo_no": "8118",
+      "tracker_rating": 1,
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -6530,15 +6538,7 @@
         "days": 2,
         "since": "2026-12-10"
       },
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-04",
-          "source": "valueresearchonline.com",
-          "title": "Integris Medtech IPO: the profit is smaller than it looks",
-          "url": "https://www.valueresearchonline.com/stories/230448/integris-medtech-ipo-review/"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -20180,7 +20180,7 @@
       "series": "IV",
       "nse_status": "Active",
       "shares_offered": 28645845.0,
-      "updated_on": "2026-12-22T11:15+05:30",
+      "updated_on": "2026-12-22T11:31+05:30",
       "uses": [
         {
           "cr": 297.6,
@@ -20194,7 +20194,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-22T11:15"
+        "at": "2026-12-22T11:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -20355,15 +20355,15 @@
       "price": 539,
       "segment": "SME",
       "sub": {
-        "qib": 2.64,
-        "nii": 62.96,
-        "bnii": 62.13,
-        "snii": 64.61,
-        "retail": 14.64,
-        "total": 21.56
+        "qib": 2.84,
+        "nii": 66.39,
+        "bnii": 66.15,
+        "snii": 66.88,
+        "retail": 15.19,
+        "total": 22.63
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-22T11:12",
+      "sub_asof": "2026-12-22T11:27",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "IIFL Capital Services Limited and Axis Capital Limited"
@@ -20974,12 +20974,21 @@
           "snii": 64.61,
           "retail": 14.64,
           "total": 21.56
+        },
+        {
+          "at": "2026-12-22T11:31+05:30",
+          "qib": 2.84,
+          "nii": 66.39,
+          "bnii": 66.15,
+          "snii": 66.88,
+          "retail": 15.19,
+          "total": 22.63
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 15039062.0,
-      "updated_on": "2026-12-22T11:15+05:30",
+      "updated_on": "2026-12-22T11:31+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/318848/IPO%20Prior/AnjaliUpdatedDraftRedHerringProspectusI_20261002123938.pdf",
       "sector": "Gems Jewellery and Watches",
       "issue_split": {
@@ -21141,13 +21150,13 @@
       "price": 108,
       "segment": "SME",
       "sub": {
-        "retail": 0.1,
+        "retail": 0.31,
         "nii": 1.0,
         "qib": 3.33,
-        "total": 0.44
+        "total": 0.54
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-22T11:11",
+      "sub_asof": "2026-12-22T11:26",
       "registrar": "Skyline Financial Services Private Limited",
       "lead_managers": [
         "Arihant Capital Markets Limited"
@@ -21172,7 +21181,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 6002400.0,
-      "updated_on": "2026-12-22T11:15+05:30",
+      "updated_on": "2026-12-22T11:31+05:30",
       "reservation": {
         "qib": 0.98,
         "nii": 33.23,
@@ -21293,14 +21302,14 @@
       "segment": "SME",
       "sub": {
         "qib": 0.2,
-        "nii": 0.15,
-        "bnii": 0.17,
-        "snii": 0.11,
-        "retail": 0.14,
-        "total": 0.16
+        "nii": 0.17,
+        "bnii": 0.19,
+        "snii": 0.14,
+        "retail": 0.16,
+        "total": 0.18
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-22T11:12",
+      "sub_asof": "2026-12-22T11:27",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "IIFL Capital Services Limited"
@@ -21358,12 +21367,21 @@
           "snii": 0.11,
           "retail": 0.14,
           "total": 0.16
+        },
+        {
+          "at": "2026-12-22T11:31+05:30",
+          "qib": 0.2,
+          "nii": 0.17,
+          "bnii": 0.19,
+          "snii": 0.14,
+          "retail": 0.16,
+          "total": 0.18
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 20895523.0,
-      "updated_on": "2026-12-22T11:15+05:30",
+      "updated_on": "2026-12-22T11:31+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/381273/IPO%20Prior/SupreetChemicalsLimitedDRHP_20250905160106.pdf",
       "reservation": {
         "qib": 50.0,
@@ -21481,15 +21499,15 @@
       "segment": "SME",
       "sub": {
         "qib": 0.0,
-        "nii": 0.03,
+        "nii": 0.04,
         "bnii": 0.02,
-        "snii": 0.06,
-        "retail": 0.17,
-        "employee": 1.1,
-        "total": 0.04
+        "snii": 0.07,
+        "retail": 0.19,
+        "employee": 1.14,
+        "total": 0.05
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-22T11:12",
+      "sub_asof": "2026-12-22T11:27",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "JM Financial Limited, IIFL Capital Services Limited, Kotak Mahindra Capital Company Limited and UBS Securities India Private Limited"
@@ -21552,12 +21570,22 @@
           "retail": 0.17,
           "employee": 1.1,
           "total": 0.04
+        },
+        {
+          "at": "2026-12-22T11:31+05:30",
+          "qib": 0.0,
+          "nii": 0.04,
+          "bnii": 0.02,
+          "snii": 0.07,
+          "retail": 0.19,
+          "employee": 1.14,
+          "total": 0.05
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 204458873.0,
-      "updated_on": "2026-12-22T11:15+05:30",
+      "updated_on": "2026-12-22T11:31+05:30",
       "drhp_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sagar-defence-engineering-limited-udrhp-i_105801.html",
       "reservation": {
         "qib": 75.0,
@@ -21702,13 +21730,13 @@
       "sub": {
         "qib": 0.0,
         "nii": 0.04,
-        "bnii": 0.02,
+        "bnii": 0.03,
         "snii": 0.06,
-        "retail": 0.13,
-        "total": 0.07
+        "retail": 0.15,
+        "total": 0.08
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-22T11:12",
+      "sub_asof": "2026-12-22T11:27",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Mefcom Capital Markets Limited"
@@ -21766,12 +21794,21 @@
           "snii": 0.06,
           "retail": 0.13,
           "total": 0.07
+        },
+        {
+          "at": "2026-12-22T11:31+05:30",
+          "qib": 0.0,
+          "nii": 0.04,
+          "bnii": 0.03,
+          "snii": 0.06,
+          "retail": 0.15,
+          "total": 0.08
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 6930000.0,
-      "updated_on": "2026-12-22T11:15+05:30",
+      "updated_on": "2026-12-22T11:31+05:30",
       "reservation": {
         "qib": 50.0,
         "nii": 15.0,
@@ -22076,7 +22113,7 @@
         "total": 3.16
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-22T11:11",
+      "sub_asof": "2026-12-22T11:26",
       "gmp_sources": [
         {
           "source": "Tracker B",
@@ -22206,7 +22243,7 @@
       "sector": "Aerospace & Defense",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-22T11:15"
+        "at": "2026-12-22T11:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -22228,6 +22265,20 @@
       "price": 84,
       "segment": "SME",
       "size_cr": 47.47,
+      "registrar": "Purva Sharegistry India Private Limited",
+      "lead_managers": [
+        "Smart Horizon Capital Advisors Private Limited"
+      ],
+      "reservation": {
+        "nii": 45.3,
+        "retail": 45.07,
+        "market_maker": 9.63
+      },
+      "sector": "Plastic Packaging",
+      "issue_split": {
+        "fresh_cr": 38.06,
+        "ofs_cr": 9.41
+      },
       "reservation_detail": {
         "market_maker": {
           "pct": 9.63,
@@ -22241,11 +22292,6 @@
           "pct": 45.07,
           "shares": 2547200
         }
-      },
-      "reservation": {
-        "nii": 45.3,
-        "retail": 45.07,
-        "market_maker": 9.63
       },
       "uses": [
         {
@@ -22265,15 +22311,9 @@
           "use": "Other"
         }
       ],
-      "sector": "Packaging",
-      "sub": {
-        "total": 0.06
-      },
-      "sub_basis": "Tracker D",
-      "sub_asof": null,
       "gmp_watch": {
-        "sources": 2,
-        "at": "2026-12-22T11:15"
+        "sources": 3,
+        "at": "2026-12-22T11:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -22417,7 +22457,7 @@
       "sub_asof": null,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-22T09:28"
+        "at": "2026-12-22T10:37"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -22469,12 +22509,12 @@
         "ofs_cr": 300.0
       },
       "sub": {
-        "nii": 0.64,
+        "nii": 0.54,
         "qib": 0.0,
-        "total": 0.29
+        "total": 0.24
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-22T11:11",
+      "sub_asof": "2026-12-22T11:26",
       "gmp_watch": {
         "sources": 1,
         "at": "2026-12-16T23:56"
@@ -22577,10 +22617,10 @@
         "total": 0.03
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-22T11:11",
+      "sub_asof": "2026-12-22T11:26",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-22T11:15"
+        "at": "2026-12-22T11:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -22676,7 +22716,7 @@
       "sector": "Other Food Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-22T11:15"
+        "at": "2026-12-22T11:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
