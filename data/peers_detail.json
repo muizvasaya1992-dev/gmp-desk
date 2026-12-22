@@ -205,8 +205,45 @@
   }
  },
  "krishna-buildspace": {
-  "at": "2026-12-22T09:46+05:30",
+  "at": "2026-12-22T15:46+05:30",
   "detail": {
+   "reservation": {
+    "anchor": {
+     "pct": 30.0,
+     "shares": 2970000
+    },
+    "bnii": {
+     "pct": 10.0,
+     "shares": 990000
+    },
+    "nii": {
+     "pct": 15.0,
+     "shares": 1485000
+    },
+    "qib": {
+     "pct": 50.0,
+     "shares": 4950000
+    },
+    "qib_ex_anchor": {
+     "pct": 20.0,
+     "shares": 1980000
+    },
+    "retail": {
+     "pct": 35.0,
+     "shares": 3465000
+    },
+    "snii": {
+     "pct": 5.0,
+     "shares": 495000
+    }
+   },
+   "sub": {
+    "nii": 0.26,
+    "qib": 0.74,
+    "retail": 0.39,
+    "total": 0.46
+   },
+   "sub_at": "2026-12-22T15:45",
    "uses": [
     {
      "cr": 80.0,
@@ -220,7 +257,7 @@
   }
  },
  "maharaja-polyfab": {
-  "at": "2026-12-22T09:46+05:30",
+  "at": "2026-12-22T15:46+05:30",
   "detail": {
    "reservation": {
     "market_maker": {
@@ -229,13 +266,19 @@
     },
     "nii": {
      "pct": 45.3,
-     "shares": 2560000
+     "shares": 2547200
     },
     "retail": {
      "pct": 45.07,
      "shares": 2547200
     }
    },
+   "sub": {
+    "nii": 0.33,
+    "retail": 0.32,
+    "total": 0.32
+   },
+   "sub_at": "2026-12-22T15:32",
    "uses": [
     {
      "cr": 22.04,
@@ -385,7 +428,7 @@
   }
  },
  "shriram-food-industry": {
-  "at": "2026-12-22T09:46+05:30",
+  "at": "2026-12-22T15:46+05:30",
   "detail": {
    "uses": [
     {
