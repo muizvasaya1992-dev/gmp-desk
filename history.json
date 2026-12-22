@@ -1,7 +1,7 @@
 {
  "year": 2026,
  "bse_as_of": "2026-12-04T10:42+05:30",
- "nse_as_of": "2026-12-22T00:01+05:30",
+ "nse_as_of": "2026-12-23T00:01+05:30",
  "rows": [
   {
    "name": "Transline Technologies",
@@ -69,7 +69,7 @@
    "exchange": "SME",
    "live": true,
    "id": "ndrinvit",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "price": 145,
@@ -83,12 +83,11 @@
    "exchange": "NSE · BSE",
    "live": true,
    "id": "ndr-invit-trust-invit",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "price": 145,
-   "price_low": null,
-   "unconfirmed": true
+   "price_low": null
   },
   {
    "name": "NDR InvIT Trust (Not for Retails)",
@@ -98,12 +97,11 @@
    "exchange": "NSE · BSE",
    "live": true,
    "id": "ndr-invit-trust-not-for-retails",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "price": 145,
-   "price_low": 144,
-   "unconfirmed": true
+   "price_low": 144
   },
   {
    "name": "Supreet Chemicals",
@@ -170,7 +168,7 @@
    "exchange": "SME",
    "live": true,
    "id": "ecofuel",
-   "status": "open",
+   "status": "closing_today",
    "open": "2026-12-21",
    "close": "2026-12-23",
    "price": 108,
@@ -184,7 +182,7 @@
    "exchange": "BSE SME",
    "live": true,
    "id": "neptune-holidays",
-   "status": "open",
+   "status": "closing_today",
    "open": "2026-12-21",
    "close": "2026-12-23",
    "price": 72,
@@ -199,7 +197,7 @@
    "exchange": "SME",
    "live": true,
    "id": "anjalilab",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "price": 539,
@@ -213,12 +211,11 @@
    "exchange": "BSE SME",
    "live": true,
    "id": "apar-advertisers",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "price": 75,
-   "price_low": null,
-   "unconfirmed": true
+   "price_low": null
   },
   {
    "name": "Carlsberg India",
@@ -298,7 +295,7 @@
    "exchange": "SME",
    "live": true,
    "id": "svatantra",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-16",
    "close": "2026-12-18",
    "price": 110,
@@ -312,7 +309,7 @@
    "exchange": "SME",
    "live": true,
    "id": "sillverton",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-16",
    "close": "2026-12-18",
    "price": 72,
@@ -322,29 +319,29 @@
    "name": "Dasra Healthcare",
    "segment": "SME",
    "symbol": "DASRA",
-   "listing": "2026-12-22",
-   "exchange": "SME",
-   "live": true,
-   "id": "dasra",
-   "status": "listed",
    "open": "2026-12-15",
    "close": "2026-12-17",
+   "listing": "2026-12-22",
    "price": 194,
-   "price_low": 184
+   "price_low": 184,
+   "exchange": "NSE Emerge",
+   "live": true,
+   "id": "dasra",
+   "status": "listed"
   },
   {
    "name": "Alps Digital Devices",
    "segment": "SME",
    "symbol": "ADD",
-   "listing": "2026-12-22",
-   "exchange": "SME",
-   "live": true,
-   "id": "add",
-   "status": "listed",
    "open": "2026-12-15",
    "close": "2026-12-17",
+   "listing": "2026-12-22",
    "price": 118,
-   "price_low": 112
+   "price_low": 112,
+   "exchange": "NSE Emerge",
+   "live": true,
+   "id": "add",
+   "status": "listed"
   },
   {
    "name": "Meta Tech Ventures",
@@ -6471,5 +6468,5 @@
    "status": "listed"
   }
  ],
- "generated_at": "2026-12-22T16:31+05:30"
+ "generated_at": "2026-12-23T00:01+05:30"
 }
