@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T12:01+05:30",
+  "generated_at": "2026-12-22T12:15+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-22T12:01+05:30",
+    "nse_ok_at": "2026-12-22T12:15+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -6517,7 +6517,7 @@
         }
       ],
       "history_source": "Tracker B",
-      "gmp_low": 8,
+      "gmp_low": 11.5,
       "gmp_high": 15.5,
       "exchange": "SME",
       "gmp": 12,
@@ -9212,6 +9212,11 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
+          "source": "Tracker D",
+          "gmp": 1.5,
+          "at": "2026-12-11T09:15"
+        },
+        {
           "source": "Tracker B",
           "gmp": 6,
           "at": "2026-12-15T15:11"
@@ -9220,11 +9225,6 @@
           "source": "Tracker C",
           "gmp": 6,
           "at": "2026-12-15T09:37"
-        },
-        {
-          "source": "Tracker D",
-          "gmp": 1.5,
-          "at": "2026-12-11T09:15"
         }
       ],
       "gmp_history": [
@@ -10645,11 +10645,6 @@
       "updated_on": "2026-12-11T23:31+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": -3,
-          "at": "2026-12-16T09:11"
-        },
-        {
           "source": "Tracker D",
           "gmp": 0.9,
           "at": "2026-12-14T06:15"
@@ -10658,6 +10653,11 @@
           "source": "Tracker C",
           "gmp": -3,
           "at": "2026-12-16T09:02"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": -3,
+          "at": "2026-12-16T09:11"
         }
       ],
       "gmp_history": [
@@ -12439,11 +12439,6 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 1.5,
-          "at": "2026-12-16T23:56"
-        },
-        {
           "source": "Tracker C",
           "gmp": 3,
           "at": "2026-12-17T06:37"
@@ -12452,6 +12447,11 @@
           "source": "Tracker D",
           "gmp": 1.75,
           "at": "2026-12-15T09:15"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 1.5,
+          "at": "2026-12-16T23:56"
         }
       ],
       "gmp_history": [
@@ -14541,7 +14541,7 @@
         {
           "source": "Tracker B",
           "gmp": 3,
-          "at": "2026-12-22T09:01"
+          "at": "2026-12-22T12:01"
         }
       ],
       "gmp_history": [
@@ -14579,7 +14579,7 @@
       "gmp_high": 35,
       "exchange": "SME",
       "gmp": 3,
-      "gmp_asof": "2026-12-22T09:01",
+      "gmp_asof": "2026-12-22T12:01",
       "gmp_source_latest": "Tracker B",
       "gmp_pct": 1.55,
       "gmp_spread": {
@@ -14662,7 +14662,7 @@
         {
           "source": "Tracker B",
           "gmp": 2,
-          "at": "2026-12-22T09:01"
+          "at": "2026-12-22T12:01"
         }
       ],
       "gmp_history": [
@@ -14696,7 +14696,7 @@
       "gmp_high": 16,
       "exchange": "SME",
       "gmp": 2,
-      "gmp_asof": "2026-12-22T09:01",
+      "gmp_asof": "2026-12-22T12:01",
       "gmp_source_latest": "Tracker B",
       "gmp_pct": 1.69,
       "gmp_trend": {
@@ -18531,53 +18531,53 @@
         {
           "source": "Tracker B",
           "gmp": 17,
-          "at": "2026-12-22T09:01"
+          "at": "2026-12-22T12:01"
         }
       ],
       "gmp_history": [
         {
-          "date": "2026-12-14",
+          "date": "2026-12-12",
           "gmp": 18
         },
         {
-          "date": "2026-12-15",
-          "gmp": 24
+          "date": "2026-12-13",
+          "gmp": 18
         },
         {
           "date": "2026-12-16",
-          "gmp": 26
+          "gmp": 16
         },
         {
           "date": "2026-12-17",
-          "gmp": 26
+          "gmp": 24
         },
         {
           "date": "2026-12-18",
-          "gmp": 26
+          "gmp": 20.5
         },
         {
           "date": "2026-12-19",
-          "gmp": 26
+          "gmp": 27
         },
         {
           "date": "2026-12-20",
-          "gmp": 26
+          "gmp": 30
         },
         {
           "date": "2026-12-21",
-          "gmp": 29
+          "gmp": 21
         },
         {
           "date": "2026-12-22",
-          "gmp": 29
+          "gmp": 17
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker B",
       "gmp_low": 16,
       "gmp_high": 35,
       "exchange": "SME",
       "gmp": 17,
-      "gmp_asof": "2026-12-22T09:01",
+      "gmp_asof": "2026-12-22T12:01",
       "gmp_source_latest": "Tracker B",
       "gmp_pct": 2.08,
       "gmp_spread": {
@@ -18588,8 +18588,8 @@
         "diff_pct_of_price": 1.47
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": 3,
+        "dir": "falling",
+        "change": -13,
         "days": 3,
         "since": "2026-12-20"
       },
@@ -20181,7 +20181,7 @@
       "series": "IV",
       "nse_status": "Active",
       "shares_offered": 28645845.0,
-      "updated_on": "2026-12-22T12:01+05:30",
+      "updated_on": "2026-12-22T12:15+05:30",
       "uses": [
         {
           "cr": 297.6,
@@ -20195,7 +20195,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-22T12:01"
+        "at": "2026-12-22T12:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -20356,15 +20356,15 @@
       "price": 539,
       "segment": "SME",
       "sub": {
-        "qib": 3.04,
-        "nii": 71.68,
-        "bnii": 71.81,
-        "snii": 71.44,
-        "retail": 16.17,
-        "total": 24.32
+        "qib": 8.67,
+        "nii": 73.64,
+        "bnii": 73.91,
+        "snii": 73.11,
+        "retail": 16.57,
+        "total": 26.55
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-22T11:57",
+      "sub_asof": "2026-12-22T12:12",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "IIFL Capital Services Limited and Axis Capital Limited"
@@ -21002,12 +21002,21 @@
           "snii": 71.44,
           "retail": 16.17,
           "total": 24.32
+        },
+        {
+          "at": "2026-12-22T12:15+05:30",
+          "qib": 8.67,
+          "nii": 73.64,
+          "bnii": 73.91,
+          "snii": 73.11,
+          "retail": 16.57,
+          "total": 26.55
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 15039062.0,
-      "updated_on": "2026-12-22T12:01+05:30",
+      "updated_on": "2026-12-22T12:15+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/318848/IPO%20Prior/AnjaliUpdatedDraftRedHerringProspectusI_20261002123938.pdf",
       "sector": "Gems Jewellery and Watches",
       "issue_split": {
@@ -21169,13 +21178,13 @@
       "price": 108,
       "segment": "SME",
       "sub": {
-        "retail": 0.1,
+        "retail": 0.39,
         "nii": 1.0,
         "qib": 3.33,
-        "total": 0.39
+        "total": 0.61
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-22T11:56",
+      "sub_asof": "2026-12-22T12:11",
       "registrar": "Skyline Financial Services Private Limited",
       "lead_managers": [
         "Arihant Capital Markets Limited"
@@ -21200,7 +21209,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 6002400.0,
-      "updated_on": "2026-12-22T12:01+05:30",
+      "updated_on": "2026-12-22T12:15+05:30",
       "reservation": {
         "qib": 0.98,
         "nii": 33.23,
@@ -21259,7 +21268,7 @@
         {
           "source": "Tracker B",
           "gmp": 22,
-          "at": "2026-12-22T09:01"
+          "at": "2026-12-22T12:01"
         }
       ],
       "gmp_history": [
@@ -21276,10 +21285,10 @@
       "gmp_low": 10,
       "gmp_high": 22,
       "exchange": "SME",
-      "gmp": 10,
+      "gmp": 22,
       "gmp_asof": "2026-12-22T12:01",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 9.26,
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 20.37,
       "gmp_spread": {
         "min": 10,
         "max": 22,
@@ -21327,14 +21336,14 @@
       "segment": "SME",
       "sub": {
         "qib": 0.26,
-        "nii": 0.22,
-        "bnii": 0.25,
-        "snii": 0.17,
-        "retail": 0.19,
-        "total": 0.22
+        "nii": 0.24,
+        "bnii": 0.26,
+        "snii": 0.18,
+        "retail": 0.21,
+        "total": 0.23
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-22T11:57",
+      "sub_asof": "2026-12-22T12:12",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "IIFL Capital Services Limited"
@@ -21419,12 +21428,21 @@
           "snii": 0.17,
           "retail": 0.19,
           "total": 0.22
+        },
+        {
+          "at": "2026-12-22T12:15+05:30",
+          "qib": 0.26,
+          "nii": 0.24,
+          "bnii": 0.26,
+          "snii": 0.18,
+          "retail": 0.21,
+          "total": 0.23
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 20895523.0,
-      "updated_on": "2026-12-22T12:01+05:30",
+      "updated_on": "2026-12-22T12:15+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/381273/IPO%20Prior/SupreetChemicalsLimitedDRHP_20250905160106.pdf",
       "reservation": {
         "qib": 50.0,
@@ -21456,7 +21474,7 @@
         {
           "source": "Tracker D",
           "gmp": 10,
-          "at": "2026-12-22T09:15"
+          "at": "2026-12-22T12:15"
         }
       ],
       "gmp_history": [
@@ -21485,10 +21503,10 @@
       "gmp_low": 7,
       "gmp_high": 12,
       "exchange": "SME",
-      "gmp": 12,
-      "gmp_asof": "2026-12-22T09:31",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 8.45,
+      "gmp": 10,
+      "gmp_asof": "2026-12-22T12:15",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 7.04,
       "gmp_spread": {
         "min": 10,
         "max": 12,
@@ -21545,12 +21563,12 @@
         "nii": 0.04,
         "bnii": 0.02,
         "snii": 0.08,
-        "retail": 0.22,
-        "employee": 1.25,
-        "total": 0.05
+        "retail": 0.23,
+        "employee": 1.29,
+        "total": 0.06
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-22T11:57",
+      "sub_asof": "2026-12-22T12:12",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "JM Financial Limited, IIFL Capital Services Limited, Kotak Mahindra Capital Company Limited and UBS Securities India Private Limited"
@@ -21643,12 +21661,22 @@
           "retail": 0.22,
           "employee": 1.25,
           "total": 0.05
+        },
+        {
+          "at": "2026-12-22T12:15+05:30",
+          "qib": 0.0,
+          "nii": 0.04,
+          "bnii": 0.02,
+          "snii": 0.08,
+          "retail": 0.23,
+          "employee": 1.29,
+          "total": 0.06
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 204458873.0,
-      "updated_on": "2026-12-22T12:01+05:30",
+      "updated_on": "2026-12-22T12:15+05:30",
       "drhp_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sagar-defence-engineering-limited-udrhp-i_105801.html",
       "reservation": {
         "qib": 75.0,
@@ -21684,7 +21712,7 @@
         {
           "source": "Tracker D",
           "gmp": 4,
-          "at": "2026-12-22T09:15"
+          "at": "2026-12-22T12:15"
         }
       ],
       "gmp_history": [
@@ -21717,10 +21745,10 @@
       "gmp_low": 3.75,
       "gmp_high": 26.1,
       "exchange": "SME",
-      "gmp": 3.75,
-      "gmp_asof": "2026-12-22T09:31",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 3.83,
+      "gmp": 4,
+      "gmp_asof": "2026-12-22T12:15",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 4.08,
       "gmp_spread": {
         "min": 3.75,
         "max": 4,
@@ -21792,14 +21820,14 @@
       "segment": "SME",
       "sub": {
         "qib": 0.0,
-        "nii": 0.09,
-        "bnii": 0.09,
+        "nii": 0.1,
+        "bnii": 0.11,
         "snii": 0.08,
-        "retail": 0.18,
-        "total": 0.11
+        "retail": 0.2,
+        "total": 0.12
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-22T11:57",
+      "sub_asof": "2026-12-22T12:12",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Mefcom Capital Markets Limited"
@@ -21884,12 +21912,21 @@
           "snii": 0.08,
           "retail": 0.18,
           "total": 0.11
+        },
+        {
+          "at": "2026-12-22T12:15+05:30",
+          "qib": 0.0,
+          "nii": 0.1,
+          "bnii": 0.11,
+          "snii": 0.08,
+          "retail": 0.2,
+          "total": 0.12
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 6930000.0,
-      "updated_on": "2026-12-22T12:01+05:30",
+      "updated_on": "2026-12-22T12:15+05:30",
       "reservation": {
         "qib": 50.0,
         "nii": 15.0,
@@ -22188,13 +22225,13 @@
         }
       ],
       "sub": {
-        "retail": 4.69,
+        "retail": 5.12,
         "nii": 1.0,
         "qib": 1.68,
-        "total": 4.08
+        "total": 4.35
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-22T11:56",
+      "sub_asof": "2026-12-22T12:11",
       "gmp_sources": [
         {
           "source": "Tracker B",
@@ -22324,7 +22361,7 @@
       "sector": "Aerospace & Defense",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-22T12:01"
+        "at": "2026-12-22T12:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -22393,15 +22430,15 @@
         }
       ],
       "sub": {
-        "retail": 0.14,
+        "retail": 0.13,
         "nii": 1.0,
-        "total": 0.07
+        "total": 0.06
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-22T11:56",
+      "sub_asof": "2026-12-22T12:11",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-22T12:01"
+        "at": "2026-12-22T12:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -22466,7 +22503,7 @@
         {
           "source": "Tracker B",
           "gmp": 4,
-          "at": "2026-12-22T09:01"
+          "at": "2026-12-22T12:01"
         }
       ],
       "gmp_history": [
@@ -22507,7 +22544,7 @@
       "gmp_low": 3,
       "gmp_high": 12,
       "gmp": 4,
-      "gmp_asof": "2026-12-22T09:01",
+      "gmp_asof": "2026-12-22T12:01",
       "gmp_source_latest": "Tracker B",
       "gmp_pct": 5.19,
       "gmp_spread": {
@@ -22597,12 +22634,12 @@
         "ofs_cr": 300.0
       },
       "sub": {
-        "nii": 0.65,
+        "nii": 0.63,
         "qib": 0.0,
-        "total": 0.3
+        "total": 0.29
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-22T11:56",
+      "sub_asof": "2026-12-22T12:11",
       "gmp_watch": {
         "sources": 1,
         "at": "2026-12-16T23:56"
@@ -22705,16 +22742,16 @@
         }
       ],
       "sub": {
-        "retail": 0.02,
+        "retail": 0.03,
         "nii": 1.0,
         "qib": 0.0,
-        "total": 0.02
+        "total": 0.03
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-22T11:56",
+      "sub_asof": "2026-12-22T12:11",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-22T12:01"
+        "at": "2026-12-22T12:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -22727,6 +22764,55 @@
           "source": "Economic Times",
           "title": "Ecofuel Systems, Neptune Holidays to open their SME IPOs today; aim to raise Rs 98 crore. Check price bands, objectives and key dates",
           "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ecofuel-systems-neptune-holidaysto-open-their-sme-ipos-today-aim-to-raise-rs-98-crore-check-price-bands-objectives-and-key-dates/articleshow/136908227.cms"
+        }
+      ],
+      "unconfirmed": true
+    },
+    {
+      "boa": "2026-12-31",
+      "close": "2026-12-30",
+      "from_peers": true,
+      "id": "oswal-cables",
+      "listing": "2027-01-04",
+      "lot": 141,
+      "name": "Oswal Cables",
+      "open": "2026-12-28",
+      "price": 106,
+      "segment": "MAIN",
+      "size_cr": 435.0,
+      "gmp_watch": {
+        "sources": 1,
+        "at": "2026-12-22T10:54"
+      },
+      "gmp_sources": [],
+      "gmp_history": [],
+      "gmp": null,
+      "gmp_pct": null,
+      "status": "upcoming",
+      "news": [
+        {
+          "date": "2026-12-22",
+          "source": "Economic Times",
+          "title": "Oswal Cables announces IPO price band for Rs 435 crore public offer. Check dates, other important details",
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-announces-ipo-price-band-for-rs-435-crore-public-offer-check-dates-other-important-details/articleshow/136937603.cms"
+        },
+        {
+          "date": "2026-12-22",
+          "source": "cnbctv18.com",
+          "title": "Oswal Cables fixes IPO price band at ₹100-106 per share; issue to open on December 28",
+          "url": "https://www.cnbctv18.com/market/oswal-cables-fixes-ipo-price-band-subscription-to-open-on-december-28-20058531.htm"
+        },
+        {
+          "date": "2026-12-22",
+          "source": "freepressjournal.in",
+          "title": "Oswal Cables Powers Up For ₹435 Crore IPO, Public Issue Opens On December 28 At ₹100-106 Per Share",
+          "url": "https://www.freepressjournal.in/business/oswal-cables-powers-up-for-435-crore-ipo-public-issue-opens-on-december-28-at-100-106-per-share"
+        },
+        {
+          "date": "2026-12-22",
+          "source": "BusinessLine",
+          "title": "Oswal Cables to launch ₹435 crore IPO on December 28",
+          "url": "https://www.thehindubusinessline.com/markets/oswal-cables-to-launch-435-crore-ipo-on-december-28/article71843843.ece"
         }
       ],
       "unconfirmed": true
@@ -22810,7 +22896,7 @@
       "sector": "Other Food Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-22T12:01"
+        "at": "2026-12-22T12:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -22837,7 +22923,7 @@
         {
           "source": "Tracker D",
           "gmp": 18,
-          "at": "2026-12-22T09:15"
+          "at": "2026-12-22T12:15"
         }
       ],
       "gmp_history": [
@@ -22850,7 +22936,7 @@
       "gmp_low": 18,
       "gmp_high": 18,
       "gmp": 18,
-      "gmp_asof": "2026-12-22T09:15",
+      "gmp_asof": "2026-12-22T12:15",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 6.79,
       "status": "upcoming",
@@ -22866,61 +22952,6 @@
           "source": "BusinessLine",
           "title": "Transline Technologies sets price band at ₹252-265 per share; issue opens on Dec 28",
           "url": "https://www.thehindubusinessline.com/markets/transline-technologies-sets-price-band-at-252-265-per-share-issue-opens-on-dec-28/article71840037.ece"
-        }
-      ],
-      "unconfirmed": true
-    },
-    {
-      "id": "oswal-cables",
-      "name": "Oswal Cables",
-      "segment": "MAIN",
-      "price": 106,
-      "price_low": null,
-      "lot": 141,
-      "size_cr": 435.0,
-      "open": "2026-12-28",
-      "close": "2026-12-30",
-      "boa": "2026-12-31",
-      "listing": "2027-01-04",
-      "anchor": null,
-      "rating": null,
-      "sub": null,
-      "updated_on": "2026-12-22T12:01+05:30",
-      "from_peers": true,
-      "gmp_watch": {
-        "sources": 1,
-        "at": "2026-12-22T10:54"
-      },
-      "lot_basis": "tracker",
-      "gmp_sources": [],
-      "gmp_history": [],
-      "gmp": null,
-      "gmp_pct": null,
-      "status": "upcoming",
-      "news": [
-        {
-          "date": "2026-12-22",
-          "source": "Economic Times",
-          "title": "Oswal Cables announces IPO price band for Rs 435 crore public offer. Check dates, other important details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-announces-ipo-price-band-for-rs-435-crore-public-offer-check-dates-other-important-details/articleshow/136937603.cms"
-        },
-        {
-          "date": "2026-12-22",
-          "source": "cnbctv18.com",
-          "title": "Oswal Cables fixes IPO price band at ₹100-106 per share; issue to open on December 28",
-          "url": "https://www.cnbctv18.com/market/oswal-cables-fixes-ipo-price-band-subscription-to-open-on-december-28-20058531.htm"
-        },
-        {
-          "date": "2026-12-22",
-          "source": "freepressjournal.in",
-          "title": "Oswal Cables Powers Up For ₹435 Crore IPO, Public Issue Opens On December 28 At ₹100-106 Per Share",
-          "url": "https://www.freepressjournal.in/business/oswal-cables-powers-up-for-435-crore-ipo-public-issue-opens-on-december-28-at-100-106-per-share"
-        },
-        {
-          "date": "2026-12-22",
-          "source": "BusinessLine",
-          "title": "Oswal Cables to launch ₹435 crore IPO on December 28",
-          "url": "https://www.thehindubusinessline.com/markets/oswal-cables-to-launch-435-crore-ipo-on-december-28/article71843843.ece"
         }
       ],
       "unconfirmed": true
