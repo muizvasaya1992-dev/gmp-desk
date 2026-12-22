@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T00:31+05:30",
+  "generated_at": "2026-12-23T00:45+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-23T00:31+05:30",
+    "nse_ok_at": "2026-12-23T00:45+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -20131,7 +20131,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-23T00:31"
+        "at": "2026-12-23T00:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -20306,8 +20306,9 @@
         "IIFL Capital Services Limited and Axis Capital Limited"
       ],
       "reservation": {
-        "qib": 50.0,
-        "nii": 15.0
+        "qib": 28.57,
+        "nii": 21.43,
+        "retail": 50.0
       },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_ANJALILAB.zip",
       "retail_max": 200000,
@@ -21158,47 +21159,6 @@
         "ofs_cr": 175.0
       },
       "tracker_rating": 5,
-      "reservation_detail": {
-        "anchor": {
-          "pct": 30.0,
-          "shares": 6122447
-        },
-        "bnii": {
-          "pct": 10.0,
-          "shares": 2040816
-        },
-        "nii": {
-          "pct": 15.0,
-          "shares": 3061224
-        },
-        "qib": {
-          "pct": 50.0,
-          "shares": 10204081
-        },
-        "qib_ex_anchor": {
-          "pct": 20.0,
-          "shares": 4081634
-        },
-        "snii": {
-          "pct": 5.0,
-          "shares": 1020408
-        }
-      },
-      "anchor_shares": 6122447,
-      "uses": [
-        {
-          "cr": 514.97,
-          "use": "Capital Expenditure"
-        },
-        {
-          "cr": 75.0,
-          "use": "Borrowings"
-        },
-        {
-          "cr": 74.27,
-          "use": "Expenditure"
-        }
-      ],
       "gmp_sources": [
         {
           "source": "Tracker C",
@@ -23360,7 +23320,7 @@
       "sub_asof": "2026-12-22T17:21",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-23T00:31"
+        "at": "2026-12-23T00:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -23663,7 +23623,7 @@
       "sub_asof": "2026-12-22T17:23",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-23T00:31"
+        "at": "2026-12-23T00:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -23692,9 +23652,20 @@
       "price": 106,
       "segment": "MAIN",
       "size_cr": 435.0,
+      "uses": [
+        {
+          "use": "Expense",
+          "cr": 178.74
+        },
+        {
+          "use": "Debt",
+          "cr": 48.0
+        }
+      ],
+      "sector": "Cables - Electricals",
       "gmp_watch": {
-        "sources": 1,
-        "at": "2026-12-22T23:32"
+        "sources": 2,
+        "at": "2026-12-23T00:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -23785,7 +23756,7 @@
       "sector": "Other Food Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-23T00:31"
+        "at": "2026-12-23T00:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
