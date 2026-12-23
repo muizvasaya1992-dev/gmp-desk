@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-23T21:01+05:30",
+  "fetched_at": "2026-12-23T21:16+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -712,6 +712,52 @@
    },
    {
     "src": "Tracker B",
+    "slug": "maharaja-polyfab",
+    "name": "Maharaja Polyfab",
+    "segment": "SME",
+    "exchange": "BSE SME",
+    "open": "2026-12-22",
+    "close": "2026-12-24",
+    "boa": "2026-12-28",
+    "listing": "2026-12-30",
+    "price": 84.0,
+    "price_low": 84.0,
+    "size_cr": 47.47,
+    "gmp": 0.0,
+    "gmp_at": "2026-12-23T12:00",
+    "sub_total": 0.87,
+    "sub_retail": 1.03,
+    "sub_at": "2026-12-23T17:21",
+    "sub_cats": {
+     "retail": 1.03,
+     "nii": 1.0,
+     "total": 0.87
+    },
+    "gmp_days": [
+     [
+      "2026-12-22",
+      0.0
+     ],
+     [
+      "2026-12-23",
+      0.0
+     ]
+    ],
+    "rhp_url": null,
+    "drhp_url": null,
+    "lot_raw": 3200.0,
+    "sector": "Plastic Packaging",
+    "quota": {
+     "retail": 50.0
+    },
+    "fresh_cr": 38.06,
+    "ofs_cr": 9.41,
+    "registrar": "Purva Sharegistry India Private Limited",
+    "lead_manager": "Smart Horizon Capital Advisors Private Limited",
+    "live": true
+   },
+   {
+    "src": "Tracker B",
     "slug": "eco-fuel-systems",
     "name": "Eco Fuel Systems",
     "segment": "SME",
@@ -813,52 +859,6 @@
     "fresh_cr": 26.68,
     "ofs_cr": 6.5,
     "registrar": "Bigshare Services Private Limited",
-    "lead_manager": "Smart Horizon Capital Advisors Private Limited",
-    "live": true
-   },
-   {
-    "src": "Tracker B",
-    "slug": "maharaja-polyfab",
-    "name": "Maharaja Polyfab",
-    "segment": "SME",
-    "exchange": "BSE SME",
-    "open": "2026-12-22",
-    "close": "2026-12-24",
-    "boa": "2026-12-28",
-    "listing": "2026-12-30",
-    "price": 84.0,
-    "price_low": 84.0,
-    "size_cr": 47.47,
-    "gmp": 0.0,
-    "gmp_at": "2026-12-23T12:00",
-    "sub_total": 0.87,
-    "sub_retail": 1.03,
-    "sub_at": "2026-12-23T17:21",
-    "sub_cats": {
-     "retail": 1.03,
-     "nii": 1.0,
-     "total": 0.87
-    },
-    "gmp_days": [
-     [
-      "2026-12-22",
-      0.0
-     ],
-     [
-      "2026-12-23",
-      0.0
-     ]
-    ],
-    "rhp_url": null,
-    "drhp_url": null,
-    "lot_raw": 3200.0,
-    "sector": "Plastic Packaging",
-    "quota": {
-     "retail": 50.0
-    },
-    "fresh_cr": 38.06,
-    "ofs_cr": 9.41,
-    "registrar": "Purva Sharegistry India Private Limited",
     "lead_manager": "Smart Horizon Capital Advisors Private Limited",
     "live": true
    },
@@ -995,7 +995,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-23T21:01+05:30",
+  "fetched_at": "2026-12-23T21:16+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1880,7 +1880,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-23T21:01+05:30",
+  "fetched_at": "2026-12-23T21:16+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -2176,60 +2176,60 @@
     "detail_url": "https://ipoindex.in/ipo/sagar-defence-engineering-ipo/",
     "live": true,
     "detail": {
+     "sub": {
+      "total": 0.27,
+      "qib": 0.0,
+      "nii": 0.31,
+      "retail": 1.01,
+      "employee": 2.52
+     },
+     "sub_at": "2026-12-23T17:14",
      "reservation": {
-      "anchor": {
-       "pct": 44.24,
-       "shares": 153905452
-      },
-      "bnii": {
-       "pct": 9.99,
-       "shares": 34767857
-      },
-      "employee": {
-       "pct": 0.07,
-       "shares": 229591
-      },
-      "nii": {
-       "pct": 14.99,
-       "shares": 52151785
-      },
       "qib": {
-       "pct": 74.95,
-       "shares": 260758916
+       "shares": 260758916,
+       "pct": 74.95
+      },
+      "anchor": {
+       "shares": 153905452,
+       "pct": 44.24
       },
       "qib_ex_anchor": {
-       "pct": 30.71,
-       "shares": 106853464
+       "shares": 106853464,
+       "pct": 30.71
       },
-      "retail": {
-       "pct": 9.99,
-       "shares": 34767857
+      "nii": {
+       "shares": 52151785,
+       "pct": 14.99
+      },
+      "bnii": {
+       "shares": 34767857,
+       "pct": 9.99
       },
       "snii": {
-       "pct": 5.0,
-       "shares": 17383928
+       "shares": 17383928,
+       "pct": 5.0
+      },
+      "retail": {
+       "shares": 34767857,
+       "pct": 9.99
+      },
+      "employee": {
+       "shares": 229591,
+       "pct": 0.07
       }
      },
-     "sub": {
-      "employee": 2.43,
-      "nii": 0.25,
-      "qib": 0.0,
-      "retail": 0.91,
-      "total": 0.23
-     },
-     "sub_at": "2026-12-23T15:06",
      "uses": [
       {
-       "cr": 724.78,
-       "use": "Campus"
+       "use": "Campus",
+       "cr": 724.78
       },
       {
-       "cr": 82.724,
-       "use": "Machinery"
+       "use": "Machinery",
+       "cr": 82.724
       },
       {
-       "cr": 170.0,
-       "use": "Research"
+       "use": "Research",
+       "cr": 170.0
       }
      ]
     }
@@ -2257,51 +2257,51 @@
     "detail_url": "https://ipoindex.in/ipo/supreet-chemicals-limited-ipo/",
     "live": true,
     "detail": {
+     "sub": {
+      "total": 4.54,
+      "qib": 2.03,
+      "nii": 4.65,
+      "retail": 14.23
+     },
+     "sub_at": "2026-12-23T17:13",
      "reservation": {
-      "anchor": {
-       "pct": 30.0,
-       "shares": 8450703
-      },
-      "bnii": {
-       "pct": 10.0,
-       "shares": 2816902
-      },
-      "nii": {
-       "pct": 15.0,
-       "shares": 4225352
-      },
       "qib": {
-       "pct": 50.0,
-       "shares": 14084507
+       "shares": 14084507,
+       "pct": 50.0
+      },
+      "anchor": {
+       "shares": 8450703,
+       "pct": 30.0
       },
       "qib_ex_anchor": {
-       "pct": 20.0,
-       "shares": 5633804
+       "shares": 5633804,
+       "pct": 20.0
       },
-      "retail": {
-       "pct": 35.0,
-       "shares": 9859154
+      "nii": {
+       "shares": 4225352,
+       "pct": 15.0
+      },
+      "bnii": {
+       "shares": 2816902,
+       "pct": 10.0
       },
       "snii": {
-       "pct": 5.0,
-       "shares": 1408450
+       "shares": 1408450,
+       "pct": 5.0
+      },
+      "retail": {
+       "shares": 9859154,
+       "pct": 35.0
       }
      },
-     "sub": {
-      "nii": 3.15,
-      "qib": 1.94,
-      "retail": 11.33,
-      "total": 3.57
-     },
-     "sub_at": "2026-12-23T15:07",
      "uses": [
       {
-       "cr": 272.5,
-       "use": "Expense"
+       "use": "Expense",
+       "cr": 272.5
       },
       {
-       "cr": 65.0,
-       "use": "Debt"
+       "use": "Debt",
+       "cr": 65.0
       }
      ]
     }
@@ -2387,47 +2387,47 @@
     "live": true,
     "detail": {
      "reservation": {
-      "anchor": {
-       "pct": 28.29,
-       "shares": 736000
-      },
-      "bnii": {
-       "pct": 9.59,
-       "shares": 249600
-      },
-      "market_maker": {
-       "pct": 5.04,
-       "shares": 131200
-      },
-      "nii": {
-       "pct": 14.39,
-       "shares": 374400
-      },
       "qib": {
-       "pct": 47.23,
-       "shares": 1228800
+       "shares": 1228800,
+       "pct": 47.23
+      },
+      "anchor": {
+       "shares": 736000,
+       "pct": 28.29
       },
       "qib_ex_anchor": {
-       "pct": 18.94,
-       "shares": 492800
+       "shares": 492800,
+       "pct": 18.94
       },
-      "retail": {
-       "pct": 33.33,
-       "shares": 867200
+      "nii": {
+       "shares": 374400,
+       "pct": 14.39
+      },
+      "bnii": {
+       "shares": 249600,
+       "pct": 9.59
       },
       "snii": {
-       "pct": 4.8,
-       "shares": 124800
+       "shares": 124800,
+       "pct": 4.8
+      },
+      "retail": {
+       "shares": 867200,
+       "pct": 33.33
+      },
+      "market_maker": {
+       "shares": 131200,
+       "pct": 5.04
       }
      },
      "uses": [
       {
-       "cr": 9.9,
-       "use": "Capital"
+       "use": "Capital",
+       "cr": 9.9
       },
       {
-       "cr": 6.5,
-       "use": "Borrowings"
+       "use": "Borrowings",
+       "cr": 6.5
       }
      ]
     }
