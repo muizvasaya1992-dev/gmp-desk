@@ -1,7 +1,7 @@
 {
  "year": 2026,
  "bse_as_of": "2026-12-04T10:42+05:30",
- "nse_as_of": "2026-12-23T00:01+05:30",
+ "nse_as_of": "2026-12-24T00:01+05:30",
  "rows": [
   {
    "name": "Transline Technologies",
@@ -110,7 +110,7 @@
    "exchange": "SME",
    "live": true,
    "id": "supreet",
-   "status": "open",
+   "status": "closing_today",
    "open": "2026-12-22",
    "close": "2026-12-24",
    "price": 142,
@@ -124,7 +124,7 @@
    "exchange": "SME",
    "live": true,
    "id": "sde",
-   "status": "open",
+   "status": "closing_today",
    "open": "2026-12-22",
    "close": "2026-12-24",
    "price": 98,
@@ -138,7 +138,7 @@
    "exchange": "SME",
    "live": true,
    "id": "kbuild",
-   "status": "open",
+   "status": "closing_today",
    "open": "2026-12-22",
    "close": "2026-12-24",
    "price": 136,
@@ -152,7 +152,7 @@
    "exchange": "BSE SME",
    "live": true,
    "id": "maharaja-polyfab",
-   "status": "open",
+   "status": "closing_today",
    "open": "2026-12-22",
    "close": "2026-12-24",
    "price": 84,
@@ -167,7 +167,7 @@
    "exchange": "SME",
    "live": true,
    "id": "ecofuel",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-21",
    "close": "2026-12-23",
    "price": 108,
@@ -181,12 +181,11 @@
    "exchange": "BSE SME",
    "live": true,
    "id": "neptune-holidays",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-21",
    "close": "2026-12-23",
    "price": 72,
-   "price_low": null,
-   "unconfirmed": true
+   "price_low": null
   },
   {
    "name": "Anjali Labtech",
@@ -224,7 +223,7 @@
    "exchange": "SME",
    "live": true,
    "id": "carlindia",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-17",
    "close": "2026-12-21",
    "price": 425,
@@ -238,7 +237,7 @@
    "exchange": "SME",
    "live": true,
    "id": "applcontnr",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-17",
    "close": "2026-12-21",
    "price": 819,
@@ -252,7 +251,7 @@
    "exchange": "SME",
    "live": true,
    "id": "ujinpharma",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-17",
    "close": "2026-12-21",
    "price": 153,
@@ -266,7 +265,7 @@
    "exchange": "SME",
    "live": true,
    "id": "hotelpolo",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-17",
    "close": "2026-12-21",
    "price": 268,
@@ -280,7 +279,7 @@
    "exchange": "SME",
    "live": true,
    "id": "haritind",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-17",
    "close": "2026-12-21",
    "price": 120,
@@ -6481,5 +6480,5 @@
    "status": "listed"
   }
  ],
- "generated_at": "2026-12-23T16:45+05:30"
+ "generated_at": "2026-12-24T00:01+05:30"
 }
