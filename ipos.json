@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:16+05:30",
+  "generated_at": "2026-12-23T15:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-23T15:16+05:30",
+    "nse_ok_at": "2026-12-23T15:31+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -7476,10 +7476,6 @@
       ],
       "gmp_history": [
         {
-          "date": "2026-12-10",
-          "gmp": 3
-        },
-        {
           "date": "2026-12-11",
           "gmp": 2
         },
@@ -7496,7 +7492,7 @@
           "gmp": 3
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker C",
       "gmp_low": 2,
       "gmp_high": 3,
       "exchange": "SME",
@@ -17419,8 +17415,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 102,
-          "at": "2026-12-23T13:01"
+          "gmp": 104,
+          "at": "2026-12-23T15:31"
         }
       ],
       "gmp_history": [
@@ -17458,27 +17454,27 @@
         },
         {
           "date": "2026-12-23",
-          "gmp": 102
+          "gmp": 104
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 78,
       "gmp_high": 125,
       "exchange": "SME",
-      "gmp": 102,
-      "gmp_asof": "2026-12-23T13:01",
+      "gmp": 104,
+      "gmp_asof": "2026-12-23T15:31",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 24.0,
+      "gmp_pct": 24.47,
       "gmp_spread": {
         "min": 88,
-        "max": 102,
-        "diff": 14,
+        "max": 104,
+        "diff": 16,
         "n": 3,
-        "diff_pct_of_price": 3.29
+        "diff_pct_of_price": 3.76
       },
       "gmp_trend": {
-        "dir": "falling",
-        "change": -5,
+        "dir": "steady",
+        "change": -3,
         "days": 3,
         "since": "2026-12-21"
       },
@@ -18392,8 +18388,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 19.5,
-          "at": "2026-12-23T14:56"
+          "gmp": 20.75,
+          "at": "2026-12-23T15:31"
         }
       ],
       "gmp_history": [
@@ -18435,27 +18431,27 @@
         },
         {
           "date": "2026-12-23",
-          "gmp": 19.5
+          "gmp": 20.75
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 16,
       "gmp_high": 35,
       "exchange": "SME",
-      "gmp": 19.5,
-      "gmp_asof": "2026-12-23T14:56",
+      "gmp": 20.75,
+      "gmp_asof": "2026-12-23T15:31",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 2.38,
+      "gmp_pct": 2.53,
       "gmp_spread": {
-        "min": 19.5,
+        "min": 20.75,
         "max": 29,
-        "diff": 9.5,
+        "diff": 8.25,
         "n": 3,
-        "diff_pct_of_price": 1.16
+        "diff_pct_of_price": 1.01
       },
       "gmp_trend": {
         "dir": "steady",
-        "change": -1.5,
+        "change": -0.25,
         "days": 3,
         "since": "2026-12-21"
       },
@@ -21058,8 +21054,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 273,
-          "at": "2026-12-23T14:56"
+          "gmp": 272,
+          "at": "2026-12-23T15:31"
         },
         {
           "source": "Tracker D",
@@ -21098,17 +21094,17 @@
         },
         {
           "date": "2026-12-23",
-          "gmp": 273
+          "gmp": 272
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 210,
       "gmp_high": 325,
       "exchange": "SME",
-      "gmp": 273,
-      "gmp_asof": "2026-12-23T14:56",
+      "gmp": 272,
+      "gmp_asof": "2026-12-23T15:31",
       "gmp_source_latest": "Tracker B",
-      "gmp_pct": 50.65,
+      "gmp_pct": 50.46,
       "gmp_spread": {
         "min": 271,
         "max": 303,
@@ -21118,7 +21114,7 @@
       },
       "gmp_trend": {
         "dir": "rising",
-        "change": 7,
+        "change": 6,
         "days": 3,
         "since": "2026-12-21"
       },
@@ -21173,13 +21169,13 @@
       "price": 108,
       "segment": "SME",
       "sub": {
-        "retail": 2.9,
+        "retail": 1.78,
         "nii": 1.0,
         "qib": 4.35,
-        "total": 2.68
+        "total": 1.77
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-23T15:11",
+      "sub_asof": "2026-12-23T15:31",
       "registrar": "Skyline Financial Services Private Limited",
       "lead_managers": [
         "Arihant Capital Markets Limited"
@@ -21204,7 +21200,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 6002400.0,
-      "updated_on": "2026-12-23T15:15+05:30",
+      "updated_on": "2026-12-23T15:31+05:30",
       "reservation": {
         "qib": 0.98,
         "nii": 33.23,
@@ -21262,8 +21258,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 13,
-          "at": "2026-12-23T09:01"
+          "gmp": 12,
+          "at": "2026-12-23T15:31"
         }
       ],
       "gmp_history": [
@@ -21273,31 +21269,31 @@
         },
         {
           "date": "2026-12-22",
-          "gmp": 17
+          "gmp": 18
         },
         {
           "date": "2026-12-23",
-          "gmp": 17.5
+          "gmp": 12
         }
       ],
-      "history_source": "Tracker D",
+      "history_source": "Tracker B",
       "gmp_low": 10,
       "gmp_high": 23,
       "exchange": "SME",
-      "gmp": 17.5,
-      "gmp_asof": "2026-12-23T13:01",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 16.2,
+      "gmp": 12,
+      "gmp_asof": "2026-12-23T15:31",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 11.11,
       "gmp_spread": {
-        "min": 13,
+        "min": 12,
         "max": 17.5,
-        "diff": 4.5,
+        "diff": 5.5,
         "n": 2,
-        "diff_pct_of_price": 4.17
+        "diff_pct_of_price": 5.09
       },
       "gmp_trend": {
         "dir": "rising",
-        "change": 7.5,
+        "change": 2,
         "days": 3,
         "since": "2026-12-21"
       },
@@ -21329,14 +21325,14 @@
       "segment": "SME",
       "sub": {
         "qib": 1.83,
-        "nii": 3.01,
-        "bnii": 3.56,
-        "snii": 1.91,
-        "retail": 1.55,
-        "total": 1.95
+        "nii": 3.13,
+        "bnii": 3.69,
+        "snii": 2.0,
+        "retail": 1.6,
+        "total": 1.99
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-23T15:12",
+      "sub_asof": "2026-12-23T15:27",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "IIFL Capital Services Limited"
@@ -21813,12 +21809,21 @@
           "snii": 1.91,
           "retail": 1.55,
           "total": 1.95
+        },
+        {
+          "at": "2026-12-23T15:31+05:30",
+          "qib": 1.83,
+          "nii": 3.13,
+          "bnii": 3.69,
+          "snii": 2.0,
+          "retail": 1.6,
+          "total": 1.99
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 20895523.0,
-      "updated_on": "2026-12-23T15:15+05:30",
+      "updated_on": "2026-12-23T15:31+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/381273/IPO%20Prior/SupreetChemicalsLimitedDRHP_20250905160106.pdf",
       "sector": "Specialty Chemicals",
       "issue_split": {
@@ -21961,14 +21966,14 @@
       "sub": {
         "qib": 0.0,
         "nii": 0.24,
-        "bnii": 0.18,
-        "snii": 0.35,
-        "retail": 0.86,
-        "employee": 2.1,
+        "bnii": 0.19,
+        "snii": 0.36,
+        "retail": 0.87,
+        "employee": 2.11,
         "total": 0.22
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-23T15:12",
+      "sub_asof": "2026-12-23T15:27",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "JM Financial Limited, IIFL Capital Services Limited, Kotak Mahindra Capital Company Limited and UBS Securities India Private Limited"
@@ -22477,12 +22482,22 @@
           "retail": 0.86,
           "employee": 2.1,
           "total": 0.22
+        },
+        {
+          "at": "2026-12-23T15:31+05:30",
+          "qib": 0.0,
+          "nii": 0.24,
+          "bnii": 0.19,
+          "snii": 0.36,
+          "retail": 0.87,
+          "employee": 2.11,
+          "total": 0.22
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 204458873.0,
-      "updated_on": "2026-12-23T15:15+05:30",
+      "updated_on": "2026-12-23T15:31+05:30",
       "drhp_url": "https://www.sebi.gov.in/filings/public-issues/nov-2026/sagar-defence-engineering-limited-udrhp-i_105801.html",
       "sector": "Defence Technology",
       "issue_split": {
@@ -22542,8 +22557,8 @@
       "gmp_sources": [
         {
           "source": "Tracker B",
-          "gmp": 3,
-          "at": "2026-12-23T15:01"
+          "gmp": 1.75,
+          "at": "2026-12-23T15:31"
         },
         {
           "source": "Tracker D",
@@ -22578,27 +22593,27 @@
         },
         {
           "date": "2026-12-23",
-          "gmp": 3
+          "gmp": 1.75
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 1,
       "gmp_high": 26.1,
       "exchange": "SME",
-      "gmp": 1,
-      "gmp_asof": "2026-12-23T15:15",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 1.02,
+      "gmp": 1.75,
+      "gmp_asof": "2026-12-23T15:31",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 1.79,
       "gmp_spread": {
         "min": 1,
-        "max": 3,
-        "diff": 2,
+        "max": 1.75,
+        "diff": 0.75,
         "n": 2,
-        "diff_pct_of_price": 2.04
+        "diff_pct_of_price": 0.77
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": -0.75,
+        "dir": "falling",
+        "change": -2.0,
         "days": 3,
         "since": "2026-12-21"
       },
@@ -22660,14 +22675,14 @@
       "segment": "SME",
       "sub": {
         "qib": 1.0,
-        "nii": 0.5,
+        "nii": 0.51,
         "bnii": 0.49,
-        "snii": 0.51,
-        "retail": 1.03,
-        "total": 0.91
+        "snii": 0.55,
+        "retail": 1.04,
+        "total": 0.92
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-23T15:12",
+      "sub_asof": "2026-12-23T15:27",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Mefcom Capital Markets Limited"
@@ -23153,12 +23168,21 @@
           "snii": 0.51,
           "retail": 1.03,
           "total": 0.91
+        },
+        {
+          "at": "2026-12-23T15:31+05:30",
+          "qib": 1.0,
+          "nii": 0.51,
+          "bnii": 0.49,
+          "snii": 0.55,
+          "retail": 1.04,
+          "total": 0.92
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 6930000.0,
-      "updated_on": "2026-12-23T15:15+05:30",
+      "updated_on": "2026-12-23T15:31+05:30",
       "sector": "Construction and Infrastructure",
       "issue_split": {
         "fresh_cr": 122.4,
@@ -23305,7 +23329,7 @@
       "series": "Equity",
       "nse_status": "Forthcoming",
       "shares_offered": 16191500.0,
-      "updated_on": "2026-12-23T15:15+05:30",
+      "updated_on": "2026-12-23T15:31+05:30",
       "tracker_rating": 2,
       "sector": "Software Products",
       "gmp_sources": [
@@ -23376,7 +23400,7 @@
       "series": "SME",
       "nse_status": "Forthcoming",
       "shares_offered": 2601600.0,
-      "updated_on": "2026-12-23T15:15+05:30",
+      "updated_on": "2026-12-23T15:31+05:30",
       "tracker_rating": 5,
       "reservation_detail": {
         "anchor": {
@@ -23462,6 +23486,53 @@
         "days": 2,
         "since": "2026-12-22"
       },
+      "status": "upcoming",
+      "unconfirmed": false
+    },
+    {
+      "id": "sfil",
+      "name": "Shriram Food Industry",
+      "lot": 260,
+      "size_cr": 150.43,
+      "boa": "2026-12-31",
+      "listing": "2027-01-04",
+      "anchor": null,
+      "rating": null,
+      "symbol": "SFIL",
+      "official": true,
+      "open": "2026-12-28",
+      "close": "2026-12-30",
+      "price": 57,
+      "segment": "SME",
+      "registrar": "MUFG Intime India Private Limited",
+      "lead_managers": [
+        "Choice Capital Advisors Private Limited"
+      ],
+      "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_SFIL.zip",
+      "retail_max": 200000,
+      "cutoff_time": "5:00 PM",
+      "price_low": 52,
+      "sub_history": null,
+      "series": "Equity",
+      "nse_status": "Forthcoming",
+      "shares_offered": 26400000.0,
+      "updated_on": "2026-12-23T15:31+05:30",
+      "uses": [
+        {
+          "cr": 70.0,
+          "use": "Debt"
+        }
+      ],
+      "sector": "Other Food Products",
+      "gmp_watch": {
+        "sources": 2,
+        "at": "2026-12-23T15:31"
+      },
+      "gmp_sources": [],
+      "gmp_history": [],
+      "exchange": "SME",
+      "gmp": null,
+      "gmp_pct": null,
       "status": "upcoming",
       "unconfirmed": false
     },
@@ -23792,15 +23863,15 @@
         }
       ],
       "sub": {
-        "retail": 1.02,
+        "retail": 1.03,
         "nii": 1.0,
         "total": 0.86
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-23T15:11",
+      "sub_asof": "2026-12-23T15:31",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-23T15:16"
+        "at": "2026-12-23T15:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -24083,16 +24154,16 @@
         }
       ],
       "sub": {
-        "retail": 0.1,
+        "retail": 0.09,
         "nii": 1.0,
-        "qib": 2.46,
-        "total": 0.68
+        "qib": 0.0,
+        "total": 0.45
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-23T15:11",
+      "sub_asof": "2026-12-23T15:31",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-23T15:16"
+        "at": "2026-12-23T15:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -24134,7 +24205,7 @@
       "sector": "Cables - Electricals",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-23T15:16"
+        "at": "2026-12-23T15:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -24197,36 +24268,6 @@
       "gmp_pct": 16.0,
       "status": "listed",
       "unconfirmed": false
-    },
-    {
-      "boa": "2026-12-31",
-      "close": "2026-12-30",
-      "from_peers": true,
-      "id": "shriram-food-industry",
-      "listing": "2027-01-04",
-      "lot": 260,
-      "name": "Shriram Food Industry",
-      "open": "2026-12-28",
-      "price": 57,
-      "segment": "MAIN",
-      "size_cr": 150.43,
-      "uses": [
-        {
-          "cr": 70.0,
-          "use": "Debt"
-        }
-      ],
-      "sector": "Other Food Products",
-      "gmp_watch": {
-        "sources": 2,
-        "at": "2026-12-23T15:16"
-      },
-      "gmp_sources": [],
-      "gmp_history": [],
-      "gmp": null,
-      "gmp_pct": null,
-      "status": "upcoming",
-      "unconfirmed": true
     },
     {
       "boa": "2026-12-31",
