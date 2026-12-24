@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-24T11:01+05:30",
+  "fetched_at": "2026-12-24T11:15+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -17,16 +17,16 @@
     "size_cr": 400.0,
     "gmp": 5.88,
     "gmp_at": "2026-12-23T16:01",
-    "sub_total": 4.29,
-    "sub_retail": 3.43,
-    "sub_at": "2026-12-24T10:56",
+    "sub_total": 4.66,
+    "sub_retail": 3.74,
+    "sub_at": "2026-12-24T11:11",
     "sub_cats": {
-     "retail": 3.43,
-     "nii": 9.45,
-     "bnii": 10.68,
-     "snii": 6.98,
+     "retail": 3.74,
+     "nii": 10.46,
+     "bnii": 11.69,
+     "snii": 7.99,
      "qib": 1.92,
-     "total": 4.29
+     "total": 4.66
     },
     "gmp_days": [
      [
@@ -92,16 +92,16 @@
     "size_cr": 134.64,
     "gmp": 4.75,
     "gmp_at": "2026-12-23T16:01",
-    "sub_total": 1.48,
-    "sub_retail": 1.94,
-    "sub_at": "2026-12-24T10:56",
+    "sub_total": 1.57,
+    "sub_retail": 2.07,
+    "sub_at": "2026-12-24T11:11",
     "sub_cats": {
-     "retail": 1.94,
-     "nii": 1.06,
-     "bnii": 0.87,
-     "snii": 1.44,
-     "qib": 1.0,
-     "total": 1.48
+     "retail": 2.07,
+     "nii": 1.14,
+     "bnii": 0.93,
+     "snii": 1.58,
+     "qib": 1.01,
+     "total": 1.57
     },
     "gmp_days": [
      [
@@ -167,17 +167,17 @@
     "size_cr": 3409.29,
     "gmp": 1.75,
     "gmp_at": "2026-12-23T15:31",
-    "sub_total": 0.34,
-    "sub_retail": 1.25,
-    "sub_at": "2026-12-24T10:56",
+    "sub_total": 0.35,
+    "sub_retail": 1.29,
+    "sub_at": "2026-12-24T11:11",
     "sub_cats": {
-     "retail": 1.25,
-     "nii": 0.42,
+     "retail": 1.29,
+     "nii": 0.43,
      "bnii": 0.34,
-     "snii": 0.59,
-     "qib": 0.0,
-     "employee": 2.53,
-     "total": 0.34
+     "snii": 0.61,
+     "qib": 0.01,
+     "employee": 2.59,
+     "total": 0.35
     },
     "gmp_days": [
      [
@@ -731,7 +731,7 @@
     "gmp_at": "2026-12-23T12:00",
     "sub_total": 0.99,
     "sub_retail": 1.28,
-    "sub_at": "2026-12-24T10:56",
+    "sub_at": "2026-12-24T11:11",
     "sub_cats": {
      "retail": 1.28,
      "nii": 1.0,
@@ -999,7 +999,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-24T11:01+05:30",
+  "fetched_at": "2026-12-24T11:15+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1884,7 +1884,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-24T11:01+05:30",
+  "fetched_at": "2026-12-24T11:15+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1901,7 +1901,7 @@
     "size_cr": 47.47,
     "gmp": 0.0,
     "gmp_at": null,
-    "sub_total": 1.05,
+    "sub_total": 1.06,
     "sub_retail": null,
     "sub_at": null,
     "lot": 3200.0,
@@ -1964,7 +1964,7 @@
     "size_cr": 134.64,
     "gmp": 10.0,
     "gmp_at": null,
-    "sub_total": 1.48,
+    "sub_total": 1.57,
     "sub_retail": null,
     "sub_at": null,
     "lot": 110.0,
@@ -2036,7 +2036,7 @@
     "size_cr": 3409.29,
     "gmp": 1.0,
     "gmp_at": null,
-    "sub_total": 0.36,
+    "sub_total": 0.38,
     "sub_retail": null,
     "sub_at": null,
     "lot": 153.0,
@@ -2117,7 +2117,7 @@
     "size_cr": 400.0,
     "gmp": 15.0,
     "gmp_at": null,
-    "sub_total": 7.95,
+    "sub_total": 8.51,
     "sub_retail": null,
     "sub_at": null,
     "lot": 105.0,
@@ -2198,35 +2198,35 @@
     "live": true,
     "detail": {
      "reservation": {
+      "market_maker": {
+       "pct": 5.04,
+       "shares": 140000
+      },
       "nii": {
-       "shares": 1318000,
-       "pct": 47.48
+       "pct": 47.48,
+       "shares": 1318000
       },
       "retail": {
-       "shares": 1318000,
-       "pct": 47.48
-      },
-      "market_maker": {
-       "shares": 140000,
-       "pct": 5.04
+       "pct": 47.48,
+       "shares": 1318000
       }
      },
      "uses": [
       {
-       "use": "Capital",
-       "cr": 11.0
+       "cr": 11.0,
+       "use": "Capital"
       },
       {
-       "use": "Technology",
-       "cr": 0.5
+       "cr": 0.5,
+       "use": "Technology"
       },
       {
-       "use": "Other",
-       "cr": 2.62
+       "cr": 2.62,
+       "use": "Other"
       },
       {
-       "use": "Expenses",
-       "cr": 3.37
+       "cr": 3.37,
+       "use": "Expenses"
       }
      ]
     }
