@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-25T04:01+05:30",
+  "fetched_at": "2026-12-25T04:15+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -1047,7 +1047,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-25T04:01+05:30",
+  "fetched_at": "2026-12-25T04:15+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1932,7 +1932,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-25T04:01+05:30",
+  "fetched_at": "2026-12-25T04:15+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1957,42 +1957,42 @@
     "detail_url": "https://ipoindex.in/ipo/maharaja-polyfab-sme-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 1.32,
-      "nii": 0.8,
-      "retail": 1.83
-     },
-     "sub_at": "2026-12-24T17:22",
      "reservation": {
+      "market_maker": {
+       "pct": 9.63,
+       "shares": 544000
+      },
       "nii": {
-       "shares": 2547200,
-       "pct": 45.07
+       "pct": 45.07,
+       "shares": 2547200
       },
       "retail": {
-       "shares": 2560000,
-       "pct": 45.3
-      },
-      "market_maker": {
-       "shares": 544000,
-       "pct": 9.63
+       "pct": 45.3,
+       "shares": 2560000
       }
      },
+     "sub": {
+      "nii": 0.8,
+      "retail": 1.83,
+      "total": 1.32
+     },
+     "sub_at": "2026-12-24T17:22",
      "uses": [
       {
-       "use": "Expansion",
-       "cr": 22.04
+       "cr": 22.04,
+       "use": "Expansion"
       },
       {
-       "use": "Repayment",
-       "cr": 6.5
+       "cr": 6.5,
+       "use": "Repayment"
       },
       {
-       "use": "Expenses",
-       "cr": 5.77
+       "cr": 5.77,
+       "use": "Expenses"
       },
       {
-       "use": "Other",
-       "cr": 4.86
+       "cr": 4.86,
+       "use": "Other"
       }
      ]
     }
@@ -2020,51 +2020,51 @@
     "detail_url": "https://ipoindex.in/ipo/krishna-buildspace-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 6.52,
-      "qib": 1.9,
-      "nii": 10.03,
-      "retail": 7.65
-     },
-     "sub_at": "2026-12-24T17:21",
      "reservation": {
-      "qib": {
-       "shares": 4950000,
-       "pct": 50.0
-      },
       "anchor": {
-       "shares": 2970000,
-       "pct": 30.0
-      },
-      "qib_ex_anchor": {
-       "shares": 1980000,
-       "pct": 20.0
-      },
-      "nii": {
-       "shares": 1485000,
-       "pct": 15.0
+       "pct": 30.0,
+       "shares": 2970000
       },
       "bnii": {
-       "shares": 990000,
-       "pct": 10.0
+       "pct": 10.0,
+       "shares": 990000
       },
-      "snii": {
-       "shares": 495000,
-       "pct": 5.0
+      "nii": {
+       "pct": 15.0,
+       "shares": 1485000
+      },
+      "qib": {
+       "pct": 50.0,
+       "shares": 4950000
+      },
+      "qib_ex_anchor": {
+       "pct": 20.0,
+       "shares": 1980000
       },
       "retail": {
-       "shares": 3465000,
-       "pct": 35.0
+       "pct": 35.0,
+       "shares": 3465000
+      },
+      "snii": {
+       "pct": 5.0,
+       "shares": 495000
       }
      },
+     "sub": {
+      "nii": 10.03,
+      "qib": 1.9,
+      "retail": 7.65,
+      "total": 6.52
+     },
+     "sub_at": "2026-12-24T17:21",
      "uses": [
       {
-       "use": "Working",
-       "cr": 80.0
+       "cr": 80.0,
+       "use": "Working"
       },
       {
-       "use": "Machinery",
-       "cr": 5.17
+       "cr": 5.17,
+       "use": "Machinery"
       }
      ]
     }
@@ -2373,8 +2373,8 @@
     "detail": {
      "uses": [
       {
-       "use": "Debt",
-       "cr": 70.0
+       "cr": 70.0,
+       "use": "Debt"
       }
      ]
     }
@@ -2461,19 +2461,19 @@
     "live": true,
     "detail": {
      "sub": {
-      "total": 1.29,
+      "nii": 0.81,
       "qib": 1.69,
-      "nii": 0.81
+      "total": 1.29
      },
      "sub_at": "2026-12-22T17:12",
      "uses": [
       {
-       "use": "Acquisition",
-       "cr": 297.6
+       "cr": 297.6,
+       "use": "Acquisition"
       },
       {
-       "use": "Acquisition",
-       "cr": 84.2
+       "cr": 84.2,
+       "use": "Acquisition"
       }
      ]
     }
@@ -2501,47 +2501,47 @@
     "detail_url": "https://ipoindex.in/ipo/eco-fuel-systems-india-sme-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 3.89,
-      "qib": 4.35,
-      "nii": 2.84,
-      "retail": 4.46
-     },
-     "sub_at": "2026-12-23T17:13",
      "reservation": {
-      "qib": {
-       "shares": 58800,
-       "pct": 0.98
-      },
-      "nii": {
-       "shares": 1994400,
-       "pct": 33.23
-      },
       "bnii": {
-       "shares": 1329600,
-       "pct": 22.15
-      },
-      "snii": {
-       "shares": 664800,
-       "pct": 11.08
-      },
-      "retail": {
-       "shares": 3648000,
-       "pct": 60.78
+       "pct": 22.15,
+       "shares": 1329600
       },
       "market_maker": {
-       "shares": 301200,
-       "pct": 5.02
+       "pct": 5.02,
+       "shares": 301200
+      },
+      "nii": {
+       "pct": 33.23,
+       "shares": 1994400
+      },
+      "qib": {
+       "pct": 0.98,
+       "shares": 58800
+      },
+      "retail": {
+       "pct": 60.78,
+       "shares": 3648000
+      },
+      "snii": {
+       "pct": 11.08,
+       "shares": 664800
       }
      },
+     "sub": {
+      "nii": 2.84,
+      "qib": 4.35,
+      "retail": 4.46,
+      "total": 3.89
+     },
+     "sub_at": "2026-12-23T17:13",
      "uses": [
       {
-       "use": "Capex",
-       "cr": 13.01
+       "cr": 13.01,
+       "use": "Capex"
       },
       {
-       "use": "Capital",
-       "cr": 32.59
+       "cr": 32.59,
+       "use": "Capital"
       }
      ]
     }
@@ -2569,47 +2569,47 @@
     "detail_url": "https://ipoindex.in/ipo/neptune-holidays-sme-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 1.12,
-      "qib": 2.46,
-      "nii": 3.66,
-      "retail": 0.24
-     },
-     "sub_at": "2026-12-23T17:13",
      "reservation": {
-      "qib": {
-       "shares": 44800,
-       "pct": 0.97
-      },
-      "nii": {
-       "shares": 1059200,
-       "pct": 22.99
-      },
       "bnii": {
-       "shares": 705600,
-       "pct": 15.31
-      },
-      "snii": {
-       "shares": 353600,
-       "pct": 7.67
-      },
-      "retail": {
-       "shares": 3136000,
-       "pct": 68.06
+       "pct": 15.31,
+       "shares": 705600
       },
       "market_maker": {
-       "shares": 368000,
-       "pct": 7.99
+       "pct": 7.99,
+       "shares": 368000
+      },
+      "nii": {
+       "pct": 22.99,
+       "shares": 1059200
+      },
+      "qib": {
+       "pct": 0.97,
+       "shares": 44800
+      },
+      "retail": {
+       "pct": 68.06,
+       "shares": 3136000
+      },
+      "snii": {
+       "pct": 7.67,
+       "shares": 353600
       }
      },
+     "sub": {
+      "nii": 3.66,
+      "qib": 2.46,
+      "retail": 0.24,
+      "total": 1.12
+     },
+     "sub_at": "2026-12-23T17:13",
      "uses": [
       {
-       "use": "Repayment",
-       "cr": 6.56
+       "cr": 6.56,
+       "use": "Repayment"
       },
       {
-       "use": "Invest",
-       "cr": 13.3
+       "cr": 13.3,
+       "use": "Invest"
       }
      ]
     }
