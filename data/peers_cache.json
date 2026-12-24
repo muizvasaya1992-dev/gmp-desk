@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-24T17:01+05:30",
+  "fetched_at": "2026-12-24T17:15+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -17,16 +17,16 @@
     "size_cr": 400.0,
     "gmp": 4.25,
     "gmp_at": "2026-12-24T16:31",
-    "sub_total": 42.55,
-    "sub_retail": 18.71,
-    "sub_at": "2026-12-24T16:56",
+    "sub_total": 42.69,
+    "sub_retail": 18.94,
+    "sub_at": "2026-12-24T17:11",
     "sub_cats": {
-     "retail": 18.71,
-     "nii": 118.43,
+     "retail": 18.94,
+     "nii": 118.52,
      "bnii": 141.46,
-     "snii": 72.38,
+     "snii": 72.63,
      "qib": 27.38,
-     "total": 42.55
+     "total": 42.69
     },
     "gmp_days": [
      [
@@ -96,16 +96,16 @@
     "size_cr": 134.64,
     "gmp": 3.0,
     "gmp_at": "2026-12-24T16:31",
-    "sub_total": 6.47,
-    "sub_retail": 7.55,
-    "sub_at": "2026-12-24T16:56",
+    "sub_total": 6.52,
+    "sub_retail": 7.65,
+    "sub_at": "2026-12-24T17:11",
     "sub_cats": {
-     "retail": 7.55,
-     "nii": 10.01,
+     "retail": 7.65,
+     "nii": 10.03,
      "bnii": 7.95,
-     "snii": 14.15,
+     "snii": 14.2,
      "qib": 1.9,
-     "total": 6.47
+     "total": 6.52
     },
     "gmp_days": [
      [
@@ -176,15 +176,15 @@
     "gmp": 0.1,
     "gmp_at": "2026-12-24T16:31",
     "sub_total": 1.74,
-    "sub_retail": 2.79,
-    "sub_at": "2026-12-24T16:56",
+    "sub_retail": 2.81,
+    "sub_at": "2026-12-24T17:11",
     "sub_cats": {
-     "retail": 2.79,
-     "nii": 1.72,
+     "retail": 2.81,
+     "nii": 1.73,
      "bnii": 1.35,
-     "snii": 2.48,
+     "snii": 2.49,
      "qib": 1.4,
-     "employee": 3.66,
+     "employee": 3.67,
      "total": 1.74
     },
     "gmp_days": [
@@ -759,7 +759,7 @@
     "gmp_at": "2026-12-24T12:00",
     "sub_total": 1.31,
     "sub_retail": 1.83,
-    "sub_at": "2026-12-24T16:56",
+    "sub_at": "2026-12-24T17:11",
     "sub_cats": {
      "retail": 1.83,
      "nii": 1.0,
@@ -1047,7 +1047,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-24T17:01+05:30",
+  "fetched_at": "2026-12-24T17:15+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1932,7 +1932,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-24T17:01+05:30",
+  "fetched_at": "2026-12-24T17:15+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -2246,35 +2246,35 @@
     "live": true,
     "detail": {
      "reservation": {
+      "market_maker": {
+       "pct": 5.04,
+       "shares": 140000
+      },
       "nii": {
-       "shares": 1318000,
-       "pct": 47.48
+       "pct": 47.48,
+       "shares": 1318000
       },
       "retail": {
-       "shares": 1318000,
-       "pct": 47.48
-      },
-      "market_maker": {
-       "shares": 140000,
-       "pct": 5.04
+       "pct": 47.48,
+       "shares": 1318000
       }
      },
      "uses": [
       {
-       "use": "Capital",
-       "cr": 11.0
+       "cr": 11.0,
+       "use": "Capital"
       },
       {
-       "use": "Technology",
-       "cr": 0.5
+       "cr": 0.5,
+       "use": "Technology"
       },
       {
-       "use": "Other",
-       "cr": 2.62
+       "cr": 2.62,
+       "use": "Other"
       },
       {
-       "use": "Expenses",
-       "cr": 3.37
+       "cr": 3.37,
+       "use": "Expenses"
       }
      ]
     }
