@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-25T10:45+05:30",
+  "fetched_at": "2026-12-25T11:01+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -67,6 +67,89 @@
     "ofs_cr": 300.0,
     "registrar": "MUFG Intime India Pvt. Ltd.",
     "lead_manager": "ICICI Securities Ltd.",
+    "live": true
+   },
+   {
+    "src": "Tracker B",
+    "slug": "supreet-chemicals",
+    "name": "Supreet Chemicals",
+    "segment": "MAIN",
+    "exchange": null,
+    "open": "2026-12-22",
+    "close": "2026-12-24",
+    "boa": "2026-12-28",
+    "listing": "2026-12-30",
+    "price": 142.0,
+    "price_low": 134.0,
+    "size_cr": 400.0,
+    "gmp": 10.5,
+    "gmp_at": "2026-12-25T10:31",
+    "sub_total": 42.69,
+    "sub_retail": 18.94,
+    "sub_at": "2026-12-24T17:32",
+    "sub_cats": {
+     "retail": 18.94,
+     "nii": 118.52,
+     "bnii": 141.46,
+     "snii": 72.63,
+     "qib": 27.38,
+     "total": 42.69
+    },
+    "gmp_days": [
+     [
+      "2026-12-16",
+      0.0
+     ],
+     [
+      "2026-12-17",
+      0.0
+     ],
+     [
+      "2026-12-18",
+      7.0
+     ],
+     [
+      "2026-12-19",
+      7.5
+     ],
+     [
+      "2026-12-20",
+      10.0
+     ],
+     [
+      "2026-12-21",
+      12.0
+     ],
+     [
+      "2026-12-22",
+      12.0
+     ],
+     [
+      "2026-12-23",
+      5.88
+     ],
+     [
+      "2026-12-24",
+      6.0
+     ],
+     [
+      "2026-12-25",
+      10.5
+     ]
+    ],
+    "rhp_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html",
+    "drhp_url": "https://www.bseindia.com/corporates/download/381273/IPO%20Prior/SupreetChemicalsLimitedDRHP_20250905160106.pdf",
+    "lot_raw": 105.0,
+    "sector": "Specialty Chemicals",
+    "quota": {
+     "qib": 50.0,
+     "nii": 15.0,
+     "retail": 35.0
+    },
+    "fresh_cr": 400.0,
+    "ofs_cr": 0.0,
+    "registrar": "MUFG Intime India Pvt. Ltd.",
+    "lead_manager": "IIFL Capital Services Ltd.",
     "live": true
    },
    {
@@ -230,89 +313,6 @@
     "ofs_cr": 2209.5,
     "registrar": "MUFG Intime India Pvt. Ltd.",
     "lead_manager": "JM Financial Ltd.; IIFL Capital Services Ltd.; Kotak Mahindra Capital Co. Ltd.; UBS Securities India Pvt. Ltd.",
-    "live": true
-   },
-   {
-    "src": "Tracker B",
-    "slug": "supreet-chemicals",
-    "name": "Supreet Chemicals",
-    "segment": "MAIN",
-    "exchange": null,
-    "open": "2026-12-22",
-    "close": "2026-12-24",
-    "boa": "2026-12-28",
-    "listing": "2026-12-30",
-    "price": 142.0,
-    "price_low": 134.0,
-    "size_cr": 400.0,
-    "gmp": 10.5,
-    "gmp_at": "2026-12-25T10:31",
-    "sub_total": 42.69,
-    "sub_retail": 18.94,
-    "sub_at": "2026-12-24T17:32",
-    "sub_cats": {
-     "retail": 18.94,
-     "nii": 118.52,
-     "bnii": 141.46,
-     "snii": 72.63,
-     "qib": 27.38,
-     "total": 42.69
-    },
-    "gmp_days": [
-     [
-      "2026-12-16",
-      0.0
-     ],
-     [
-      "2026-12-17",
-      0.0
-     ],
-     [
-      "2026-12-18",
-      7.0
-     ],
-     [
-      "2026-12-19",
-      7.5
-     ],
-     [
-      "2026-12-20",
-      10.0
-     ],
-     [
-      "2026-12-21",
-      12.0
-     ],
-     [
-      "2026-12-22",
-      12.0
-     ],
-     [
-      "2026-12-23",
-      5.88
-     ],
-     [
-      "2026-12-24",
-      6.0
-     ],
-     [
-      "2026-12-25",
-      10.5
-     ]
-    ],
-    "rhp_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html",
-    "drhp_url": "https://www.bseindia.com/corporates/download/381273/IPO%20Prior/SupreetChemicalsLimitedDRHP_20250905160106.pdf",
-    "lot_raw": 105.0,
-    "sector": "Specialty Chemicals",
-    "quota": {
-     "qib": 50.0,
-     "nii": 15.0,
-     "retail": 35.0
-    },
-    "fresh_cr": 400.0,
-    "ofs_cr": 0.0,
-    "registrar": "MUFG Intime India Pvt. Ltd.",
-    "lead_manager": "IIFL Capital Services Ltd.",
     "live": true
    },
    {
@@ -523,63 +523,6 @@
    },
    {
     "src": "Tracker B",
-    "slug": "eco-fuel-systems",
-    "name": "Eco Fuel Systems",
-    "segment": "SME",
-    "exchange": "NSE SME",
-    "open": "2026-12-21",
-    "close": "2026-12-23",
-    "boa": "2026-12-24",
-    "listing": "2026-12-29",
-    "price": 108.0,
-    "price_low": 102.0,
-    "size_cr": 64.83,
-    "gmp": 12.0,
-    "gmp_at": "2026-12-24T12:00",
-    "sub_total": 2.64,
-    "sub_retail": 2.85,
-    "sub_at": "2026-12-23T17:21",
-    "sub_cats": {
-     "retail": 2.85,
-     "nii": 1.0,
-     "qib": 4.35,
-     "total": 2.64
-    },
-    "gmp_days": [
-     [
-      "2026-12-21",
-      10.0
-     ],
-     [
-      "2026-12-22",
-      18.0
-     ],
-     [
-      "2026-12-23",
-      12.0
-     ],
-     [
-      "2026-12-24",
-      12.0
-     ]
-    ],
-    "rhp_url": null,
-    "drhp_url": null,
-    "lot_raw": 1200.0,
-    "sector": "Alternative Fuel Systems",
-    "quota": {
-     "qib": 1.03,
-     "nii": 34.98,
-     "retail": 63.99
-    },
-    "fresh_cr": 64.83,
-    "ofs_cr": 0.0,
-    "registrar": "Skyline Financial Services Private Limited",
-    "lead_manager": "Arihant Capital Markets Limited",
-    "live": true
-   },
-   {
-    "src": "Tracker B",
     "slug": "neptune-holidays",
     "name": "Neptune Holidays",
     "segment": "SME",
@@ -634,11 +577,68 @@
     "registrar": "Bigshare Services Private Limited",
     "lead_manager": "Smart Horizon Capital Advisors Private Limited",
     "live": true
+   },
+   {
+    "src": "Tracker B",
+    "slug": "eco-fuel-systems",
+    "name": "Eco Fuel Systems",
+    "segment": "SME",
+    "exchange": "NSE SME",
+    "open": "2026-12-21",
+    "close": "2026-12-23",
+    "boa": "2026-12-24",
+    "listing": "2026-12-29",
+    "price": 108.0,
+    "price_low": 102.0,
+    "size_cr": 64.83,
+    "gmp": 12.0,
+    "gmp_at": "2026-12-24T12:00",
+    "sub_total": 2.64,
+    "sub_retail": 2.85,
+    "sub_at": "2026-12-23T17:21",
+    "sub_cats": {
+     "retail": 2.85,
+     "nii": 1.0,
+     "qib": 4.35,
+     "total": 2.64
+    },
+    "gmp_days": [
+     [
+      "2026-12-21",
+      10.0
+     ],
+     [
+      "2026-12-22",
+      18.0
+     ],
+     [
+      "2026-12-23",
+      12.0
+     ],
+     [
+      "2026-12-24",
+      12.0
+     ]
+    ],
+    "rhp_url": null,
+    "drhp_url": null,
+    "lot_raw": 1200.0,
+    "sector": "Alternative Fuel Systems",
+    "quota": {
+     "qib": 1.03,
+     "nii": 34.98,
+     "retail": 63.99
+    },
+    "fresh_cr": 64.83,
+    "ofs_cr": 0.0,
+    "registrar": "Skyline Financial Services Private Limited",
+    "lead_manager": "Arihant Capital Markets Limited",
+    "live": true
    }
   ]
  },
  "c": {
-  "fetched_at": "2026-12-25T10:45+05:30",
+  "fetched_at": "2026-12-25T11:01+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -654,34 +654,12 @@
     "price_low": null,
     "size_cr": 21.07,
     "gmp": null,
-    "gmp_at": "2026-12-25T09:37",
+    "gmp_at": "2026-12-25T10:37",
     "sub_total": null,
     "sub_retail": null,
     "sub_at": null,
     "lot": 1600.0,
     "rating": 5,
-    "live": true
-   },
-   {
-    "src": "Tracker C",
-    "slug": "transline-technologies",
-    "name": "Transline Technologies",
-    "segment": "MAIN",
-    "exchange": null,
-    "open": "2026-12-28",
-    "close": "2026-12-30",
-    "boa": "2026-12-31",
-    "listing": "2027-01-04",
-    "price": 265.0,
-    "price_low": null,
-    "size_cr": 429.07,
-    "gmp": null,
-    "gmp_at": "2026-12-25T09:37",
-    "sub_total": null,
-    "sub_retail": null,
-    "sub_at": null,
-    "lot": 56.0,
-    "rating": 2,
     "live": true
    },
    {
@@ -698,11 +676,33 @@
     "price_low": null,
     "size_cr": 435.0,
     "gmp": null,
-    "gmp_at": "2026-12-25T09:37",
+    "gmp_at": "2026-12-25T10:37",
     "sub_total": null,
     "sub_retail": null,
     "sub_at": null,
     "lot": 141.0,
+    "rating": 2,
+    "live": true
+   },
+   {
+    "src": "Tracker C",
+    "slug": "transline-technologies",
+    "name": "Transline Technologies",
+    "segment": "MAIN",
+    "exchange": null,
+    "open": "2026-12-28",
+    "close": "2026-12-30",
+    "boa": "2026-12-31",
+    "listing": "2027-01-04",
+    "price": 265.0,
+    "price_low": null,
+    "size_cr": 429.07,
+    "gmp": null,
+    "gmp_at": "2026-12-25T10:37",
+    "sub_total": null,
+    "sub_retail": null,
+    "sub_at": null,
+    "lot": 56.0,
     "rating": 2,
     "live": true
    },
@@ -720,7 +720,7 @@
     "price_low": null,
     "size_cr": 150.43,
     "gmp": null,
-    "gmp_at": "2026-12-25T09:31",
+    "gmp_at": "2026-12-25T10:29",
     "sub_total": null,
     "sub_retail": null,
     "sub_at": null,
@@ -742,7 +742,7 @@
     "price_low": null,
     "size_cr": 400.0,
     "gmp": null,
-    "gmp_at": "2026-12-25T09:37",
+    "gmp_at": "2026-12-25T10:37",
     "sub_total": 45.24,
     "sub_retail": null,
     "sub_at": null,
@@ -764,7 +764,7 @@
     "price_low": null,
     "size_cr": 47.47,
     "gmp": null,
-    "gmp_at": "2026-12-25T09:28",
+    "gmp_at": "2026-12-25T10:33",
     "sub_total": 1.32,
     "sub_retail": null,
     "sub_at": null,
@@ -786,7 +786,7 @@
     "price_low": null,
     "size_cr": 134.64,
     "gmp": null,
-    "gmp_at": "2026-12-25T09:37",
+    "gmp_at": "2026-12-25T10:37",
     "sub_total": 6.52,
     "sub_retail": null,
     "sub_at": null,
@@ -808,34 +808,12 @@
     "price_low": null,
     "size_cr": 3409.29,
     "gmp": null,
-    "gmp_at": "2026-12-25T09:37",
+    "gmp_at": "2026-12-25T10:37",
     "sub_total": 1.84,
     "sub_retail": null,
     "sub_at": null,
     "lot": 153.0,
     "rating": 1,
-    "live": true
-   },
-   {
-    "src": "Tracker C",
-    "slug": "ecofuel-systems-india",
-    "name": "Ecofuel Systems India",
-    "segment": "SME",
-    "exchange": "NSE Emerge",
-    "open": "2026-12-21",
-    "close": "2026-12-23",
-    "boa": "2026-12-24",
-    "listing": "2026-12-29",
-    "price": 108.0,
-    "price_low": null,
-    "size_cr": 64.83,
-    "gmp": null,
-    "gmp_at": "2026-12-25T09:37",
-    "sub_total": 3.89,
-    "sub_retail": null,
-    "sub_at": null,
-    "lot": 1200.0,
-    "rating": 3,
     "live": true
    },
    {
@@ -852,11 +830,77 @@
     "price_low": null,
     "size_cr": 33.18,
     "gmp": null,
-    "gmp_at": "2026-12-25T09:34",
+    "gmp_at": "2026-12-25T10:32",
     "sub_total": 1.12,
     "sub_retail": null,
     "sub_at": null,
     "lot": 1600.0,
+    "rating": null,
+    "live": true
+   },
+   {
+    "src": "Tracker C",
+    "slug": "ecofuel-systems-india",
+    "name": "Ecofuel Systems India",
+    "segment": "SME",
+    "exchange": "NSE Emerge",
+    "open": "2026-12-21",
+    "close": "2026-12-23",
+    "boa": "2026-12-24",
+    "listing": "2026-12-29",
+    "price": 108.0,
+    "price_low": null,
+    "size_cr": 64.83,
+    "gmp": null,
+    "gmp_at": "2026-12-25T10:37",
+    "sub_total": 3.89,
+    "sub_retail": null,
+    "sub_at": null,
+    "lot": 1200.0,
+    "rating": 3,
+    "live": true
+   },
+   {
+    "src": "Tracker C",
+    "slug": "anjali-labtech",
+    "name": "Anjali Labtech",
+    "segment": "MAIN",
+    "exchange": null,
+    "open": "2026-12-18",
+    "close": "2026-12-22",
+    "boa": "2026-12-23",
+    "listing": "2026-12-28",
+    "price": 539.0,
+    "price_low": null,
+    "size_cr": 1100.0,
+    "gmp": null,
+    "gmp_at": "2026-12-25T10:37",
+    "sub_total": 108.72,
+    "sub_retail": null,
+    "sub_at": null,
+    "lot": 27.0,
+    "rating": 5,
+    "live": true
+   },
+   {
+    "src": "Tracker C",
+    "slug": "ndr-invit-trust-invit",
+    "name": "NDR InvIT Trust InvIT",
+    "segment": "MAIN",
+    "exchange": null,
+    "open": "2026-12-18",
+    "close": "2026-12-22",
+    "boa": "2026-12-28",
+    "listing": "2026-12-31",
+    "price": 145.0,
+    "price_low": null,
+    "size_cr": 750.0,
+    "gmp": null,
+    "gmp_at": "2026-12-25T10:29",
+    "sub_total": 0.01,
+    "sub_retail": null,
+    "sub_at": null,
+    "lot": 103.0,
     "rating": null,
     "live": true
    },
@@ -874,56 +918,12 @@
     "price_low": null,
     "size_cr": 18.8,
     "gmp": null,
-    "gmp_at": "2026-12-25T09:37",
+    "gmp_at": "2026-12-25T10:37",
     "sub_total": 10.08,
     "sub_retail": null,
     "sub_at": null,
     "lot": 1600.0,
     "rating": null,
-    "live": true
-   },
-   {
-    "src": "Tracker C",
-    "slug": "ndr-invit-trust-invit",
-    "name": "NDR InvIT Trust InvIT",
-    "segment": "MAIN",
-    "exchange": null,
-    "open": "2026-12-18",
-    "close": "2026-12-22",
-    "boa": "2026-12-28",
-    "listing": "2026-12-31",
-    "price": 145.0,
-    "price_low": null,
-    "size_cr": 750.0,
-    "gmp": null,
-    "gmp_at": "2026-12-25T09:29",
-    "sub_total": 0.01,
-    "sub_retail": null,
-    "sub_at": null,
-    "lot": 103.0,
-    "rating": null,
-    "live": true
-   },
-   {
-    "src": "Tracker C",
-    "slug": "anjali-labtech",
-    "name": "Anjali Labtech",
-    "segment": "MAIN",
-    "exchange": null,
-    "open": "2026-12-18",
-    "close": "2026-12-22",
-    "boa": "2026-12-23",
-    "listing": "2026-12-28",
-    "price": 539.0,
-    "price_low": null,
-    "size_cr": 1100.0,
-    "gmp": null,
-    "gmp_at": "2026-12-25T09:37",
-    "sub_total": 108.72,
-    "sub_retail": null,
-    "sub_at": null,
-    "lot": 27.0,
-    "rating": 5,
     "live": true
    },
    {
@@ -972,28 +972,6 @@
    },
    {
     "src": "Tracker C",
-    "slug": "hotel-polo-towers",
-    "name": "Hotel Polo Towers",
-    "segment": "MAIN",
-    "exchange": null,
-    "open": "2026-12-17",
-    "close": "2026-12-21",
-    "boa": "2026-12-22",
-    "listing": "2026-12-24",
-    "price": 268.0,
-    "price_low": null,
-    "size_cr": 418.0,
-    "gmp": null,
-    "gmp_at": "2026-12-24T09:29",
-    "sub_total": 1.12,
-    "sub_retail": null,
-    "sub_at": null,
-    "lot": 55.0,
-    "rating": null,
-    "live": false
-   },
-   {
-    "src": "Tracker C",
     "slug": "carlsberg-india",
     "name": "Carlsberg India",
     "segment": "MAIN",
@@ -1012,6 +990,28 @@
     "sub_at": null,
     "lot": 35.0,
     "rating": 5,
+    "live": false
+   },
+   {
+    "src": "Tracker C",
+    "slug": "hotel-polo-towers",
+    "name": "Hotel Polo Towers",
+    "segment": "MAIN",
+    "exchange": null,
+    "open": "2026-12-17",
+    "close": "2026-12-21",
+    "boa": "2026-12-22",
+    "listing": "2026-12-24",
+    "price": 268.0,
+    "price_low": null,
+    "size_cr": 418.0,
+    "gmp": null,
+    "gmp_at": "2026-12-24T09:29",
+    "sub_total": 1.12,
+    "sub_retail": null,
+    "sub_at": null,
+    "lot": 55.0,
+    "rating": null,
     "live": false
    },
    {
@@ -1104,24 +1104,24 @@
    },
    {
     "src": "Tracker C",
-    "slug": "paptech-corp",
-    "name": "Paptech Corp",
+    "slug": "meta-tech-ventures",
+    "name": "Meta Tech Ventures",
     "segment": "SME",
     "exchange": "BSE SME",
     "open": "2026-12-15",
     "close": "2026-12-17",
     "boa": "2026-12-18",
     "listing": "2026-12-22",
-    "price": 100.0,
+    "price": 77.0,
     "price_low": null,
-    "size_cr": 39.96,
+    "size_cr": 16.18,
     "gmp": null,
-    "gmp_at": "2026-12-22T09:30",
-    "sub_total": 1.14,
+    "gmp_at": "2026-12-22T09:37",
+    "sub_total": 64.52,
     "sub_retail": null,
     "sub_at": null,
-    "lot": 1200.0,
-    "rating": null,
+    "lot": 1600.0,
+    "rating": 2,
     "live": false
    },
    {
@@ -1148,28 +1148,6 @@
    },
    {
     "src": "Tracker C",
-    "slug": "meta-tech-ventures",
-    "name": "Meta Tech Ventures",
-    "segment": "SME",
-    "exchange": "BSE SME",
-    "open": "2026-12-15",
-    "close": "2026-12-17",
-    "boa": "2026-12-18",
-    "listing": "2026-12-22",
-    "price": 77.0,
-    "price_low": null,
-    "size_cr": 16.18,
-    "gmp": null,
-    "gmp_at": "2026-12-22T09:37",
-    "sub_total": 64.52,
-    "sub_retail": null,
-    "sub_at": null,
-    "lot": 1600.0,
-    "rating": 2,
-    "live": false
-   },
-   {
-    "src": "Tracker C",
     "slug": "dasra-healthcare",
     "name": "Dasra Healthcare",
     "segment": "SME",
@@ -1187,6 +1165,50 @@
     "sub_retail": null,
     "sub_at": null,
     "lot": 600.0,
+    "rating": 1,
+    "live": false
+   },
+   {
+    "src": "Tracker C",
+    "slug": "paptech-corp",
+    "name": "Paptech Corp",
+    "segment": "SME",
+    "exchange": "BSE SME",
+    "open": "2026-12-15",
+    "close": "2026-12-17",
+    "boa": "2026-12-18",
+    "listing": "2026-12-22",
+    "price": 100.0,
+    "price_low": null,
+    "size_cr": 39.96,
+    "gmp": null,
+    "gmp_at": "2026-12-22T09:30",
+    "sub_total": 1.14,
+    "sub_retail": null,
+    "sub_at": null,
+    "lot": 1200.0,
+    "rating": null,
+    "live": false
+   },
+   {
+    "src": "Tracker C",
+    "slug": "govindah-nutrition",
+    "name": "Govindah Nutrition",
+    "segment": "SME",
+    "exchange": "BSE SME",
+    "open": "2026-12-11",
+    "close": "2026-12-15",
+    "boa": "2026-12-16",
+    "listing": "2026-12-18",
+    "price": 178.0,
+    "price_low": null,
+    "size_cr": 72.08,
+    "gmp": null,
+    "gmp_at": "2026-12-18T09:37",
+    "sub_total": 2.18,
+    "sub_retail": null,
+    "sub_at": null,
+    "lot": 800.0,
     "rating": 1,
     "live": false
    },
@@ -1236,24 +1258,24 @@
    },
    {
     "src": "Tracker C",
-    "slug": "govindah-nutrition",
-    "name": "Govindah Nutrition",
-    "segment": "SME",
-    "exchange": "BSE SME",
-    "open": "2026-12-11",
-    "close": "2026-12-15",
-    "boa": "2026-12-16",
-    "listing": "2026-12-18",
-    "price": 178.0,
+    "slug": "lalbaba-engineering",
+    "name": "Lalbaba Engineering",
+    "segment": "MAIN",
+    "exchange": null,
+    "open": "2026-12-10",
+    "close": "2026-12-14",
+    "boa": "2026-12-15",
+    "listing": "2026-12-17",
+    "price": 422.0,
     "price_low": null,
-    "size_cr": 72.08,
+    "size_cr": 967.0,
     "gmp": null,
-    "gmp_at": "2026-12-18T09:37",
-    "sub_total": 2.18,
+    "gmp_at": "2026-12-17T09:37",
+    "sub_total": 66.16,
     "sub_retail": null,
     "sub_at": null,
-    "lot": 800.0,
-    "rating": 1,
+    "lot": 35.0,
+    "rating": 4,
     "live": false
    },
    {
@@ -1276,28 +1298,6 @@
     "sub_at": null,
     "lot": 83.0,
     "rating": 1,
-    "live": false
-   },
-   {
-    "src": "Tracker C",
-    "slug": "lalbaba-engineering",
-    "name": "Lalbaba Engineering",
-    "segment": "MAIN",
-    "exchange": null,
-    "open": "2026-12-10",
-    "close": "2026-12-14",
-    "boa": "2026-12-15",
-    "listing": "2026-12-17",
-    "price": 422.0,
-    "price_low": null,
-    "size_cr": 967.0,
-    "gmp": null,
-    "gmp_at": "2026-12-17T09:37",
-    "sub_total": 66.16,
-    "sub_retail": null,
-    "sub_at": null,
-    "lot": 35.0,
-    "rating": 4,
     "live": false
    },
    {
@@ -1368,6 +1368,28 @@
    },
    {
     "src": "Tracker C",
+    "slug": "mother-agri-food",
+    "name": "Mother Agri Food",
+    "segment": "SME",
+    "exchange": "BSE SME",
+    "open": "2026-12-08",
+    "close": "2026-12-10",
+    "boa": "2026-12-11",
+    "listing": "2026-12-15",
+    "price": 42.0,
+    "price_low": null,
+    "size_cr": 26.57,
+    "gmp": null,
+    "gmp_at": "2026-12-15T09:29",
+    "sub_total": 3.79,
+    "sub_retail": null,
+    "sub_at": null,
+    "lot": 3000.0,
+    "rating": null,
+    "live": false
+   },
+   {
+    "src": "Tracker C",
     "slug": "mehta-hitech",
     "name": "Mehta Hitech",
     "segment": "MAIN",
@@ -1412,45 +1434,23 @@
    },
    {
     "src": "Tracker C",
-    "slug": "mother-agri-food",
-    "name": "Mother Agri Food",
-    "segment": "SME",
-    "exchange": "BSE SME",
-    "open": "2026-12-08",
-    "close": "2026-12-10",
-    "boa": "2026-12-11",
-    "listing": "2026-12-15",
-    "price": 42.0,
-    "price_low": null,
-    "size_cr": 26.57,
-    "gmp": null,
-    "gmp_at": "2026-12-15T09:29",
-    "sub_total": 3.79,
-    "sub_retail": null,
-    "sub_at": null,
-    "lot": 3000.0,
-    "rating": null,
-    "live": false
-   },
-   {
-    "src": "Tracker C",
-    "slug": "yogiraj-powertech",
-    "name": "Yogiraj Powertech",
+    "slug": "shreyas-fabtech",
+    "name": "Shreyas Fabtech",
     "segment": "SME",
     "exchange": "NSE Emerge",
     "open": "2026-12-07",
     "close": "2026-12-09",
     "boa": "2026-12-10",
     "listing": "2026-12-14",
-    "price": 81.0,
+    "price": 70.0,
     "price_low": null,
-    "size_cr": 52.73,
+    "size_cr": 40.4,
     "gmp": null,
     "gmp_at": "2026-12-14T09:37",
-    "sub_total": 1.75,
+    "sub_total": 7.69,
     "sub_retail": null,
     "sub_at": null,
-    "lot": 1600.0,
+    "lot": 2000.0,
     "rating": 1,
     "live": false
    },
@@ -1478,23 +1478,23 @@
    },
    {
     "src": "Tracker C",
-    "slug": "shreyas-fabtech",
-    "name": "Shreyas Fabtech",
+    "slug": "yogiraj-powertech",
+    "name": "Yogiraj Powertech",
     "segment": "SME",
     "exchange": "NSE Emerge",
     "open": "2026-12-07",
     "close": "2026-12-09",
     "boa": "2026-12-10",
     "listing": "2026-12-14",
-    "price": 70.0,
+    "price": 81.0,
     "price_low": null,
-    "size_cr": 40.4,
+    "size_cr": 52.73,
     "gmp": null,
     "gmp_at": "2026-12-14T09:37",
-    "sub_total": 7.69,
+    "sub_total": 1.75,
     "sub_retail": null,
     "sub_at": null,
-    "lot": 2000.0,
+    "lot": 1600.0,
     "rating": 1,
     "live": false
    },
@@ -1523,7 +1523,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-25T10:45+05:30",
+  "fetched_at": "2026-12-25T11:01+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1549,35 +1549,35 @@
     "live": true,
     "detail": {
      "reservation": {
-      "market_maker": {
-       "pct": 5.04,
-       "shares": 140000
-      },
       "nii": {
-       "pct": 47.48,
-       "shares": 1318000
+       "shares": 1318000,
+       "pct": 47.48
       },
       "retail": {
-       "pct": 47.48,
-       "shares": 1318000
+       "shares": 1318000,
+       "pct": 47.48
+      },
+      "market_maker": {
+       "shares": 140000,
+       "pct": 5.04
       }
      },
      "uses": [
       {
-       "cr": 11.0,
-       "use": "Capital"
+       "use": "Capital",
+       "cr": 11.0
       },
       {
-       "cr": 0.5,
-       "use": "Technology"
+       "use": "Technology",
+       "cr": 0.5
       },
       {
-       "cr": 2.62,
-       "use": "Other"
+       "use": "Other",
+       "cr": 2.62
       },
       {
-       "cr": 3.37,
-       "use": "Expenses"
+       "use": "Expenses",
+       "cr": 3.37
       }
      ]
     }
@@ -1718,7 +1718,7 @@
     "price": 106.0,
     "price_low": 100.0,
     "size_cr": 435.0,
-    "gmp": 0.0,
+    "gmp": 1.0,
     "gmp_at": null,
     "sub_total": null,
     "sub_retail": null,
@@ -2071,29 +2071,6 @@
    },
    {
     "src": "Tracker D",
-    "slug": "ujin-pharma",
-    "name": "Ujin Pharma",
-    "segment": "MAIN",
-    "exchange": null,
-    "open": null,
-    "close": null,
-    "boa": null,
-    "listing": null,
-    "price": 153.0,
-    "price_low": 145.0,
-    "size_cr": 293.02,
-    "gmp": 12.25,
-    "gmp_at": null,
-    "sub_total": null,
-    "sub_retail": null,
-    "sub_at": null,
-    "lot": 90.0,
-    "sector": "Specialty Chemicals",
-    "detail_url": "https://ipoindex.in/ipo/ujin-pharma-ipo/",
-    "live": false
-   },
-   {
-    "src": "Tracker D",
     "slug": "apar-advertisers",
     "name": "Apar Advertisers",
     "segment": "SME",
@@ -2113,6 +2090,29 @@
     "lot": 3200.0,
     "sector": "Outdoor Advertising",
     "detail_url": "https://ipoindex.in/ipo/apar-advertisers-sme-ipo/",
+    "live": false
+   },
+   {
+    "src": "Tracker D",
+    "slug": "anjali-labtech",
+    "name": "Anjali Labtech",
+    "segment": "MAIN",
+    "exchange": null,
+    "open": null,
+    "close": null,
+    "boa": null,
+    "listing": null,
+    "price": 539.0,
+    "price_low": 512.0,
+    "size_cr": 1100.0,
+    "gmp": 271.0,
+    "gmp_at": null,
+    "sub_total": null,
+    "sub_retail": null,
+    "sub_at": null,
+    "lot": 27.0,
+    "sector": "Gems, Jewellery And Watches",
+    "detail_url": "https://ipoindex.in/ipo/anjali-labtech-ipo/",
     "live": false
    }
   ]
