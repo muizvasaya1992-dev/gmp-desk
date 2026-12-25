@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-25T22:01+05:30",
+  "fetched_at": "2026-12-25T22:15+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -82,8 +82,8 @@
     "price": 142.0,
     "price_low": 134.0,
     "size_cr": 400.0,
-    "gmp": 6.0,
-    "gmp_at": "2026-12-25T11:01",
+    "gmp": 10.5,
+    "gmp_at": "2026-12-25T22:01",
     "sub_total": 42.69,
     "sub_retail": 18.94,
     "sub_at": "2026-12-24T17:32",
@@ -134,7 +134,7 @@
      ],
      [
       "2026-12-25",
-      6.0
+      10.5
      ]
     ],
     "rhp_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/supreet-chemicals-limited-rhp_106294.html",
@@ -165,8 +165,8 @@
     "price": 98.0,
     "price_low": 93.0,
     "size_cr": 3409.29,
-    "gmp": 0.45,
-    "gmp_at": "2026-12-25T11:01",
+    "gmp": 1.73,
+    "gmp_at": "2026-12-25T22:01",
     "sub_total": 1.74,
     "sub_retail": 2.81,
     "sub_at": "2026-12-24T17:21",
@@ -214,7 +214,7 @@
      ],
      [
       "2026-12-25",
-      0.45
+      1.73
      ]
     ],
     "rhp_url": "https://live.jmfl.com/od/UploadedFiles/48F6B055-33A2-40A5-B3E0-5029D1F8A256.pdf",
@@ -245,8 +245,8 @@
     "price": 136.0,
     "price_low": 129.0,
     "size_cr": 134.64,
-    "gmp": 3.0,
-    "gmp_at": "2026-12-25T11:01",
+    "gmp": 4.5,
+    "gmp_at": "2026-12-25T22:01",
     "sub_total": 6.52,
     "sub_retail": 7.65,
     "sub_at": "2026-12-24T17:32",
@@ -297,7 +297,7 @@
      ],
      [
       "2026-12-25",
-      3.0
+      4.5
      ]
     ],
     "rhp_url": "https://www.sebi.gov.in/filings/public-issues/dec-2026/krishna-buildspace-limited-rhp_106295.html",
@@ -328,8 +328,8 @@
     "price": 539.0,
     "price_low": 512.0,
     "size_cr": 1100.0,
-    "gmp": 264.5,
-    "gmp_at": "2026-12-25T12:00",
+    "gmp": 264.0,
+    "gmp_at": "2026-12-25T22:01",
     "sub_total": 103.27,
     "sub_retail": 25.2,
     "sub_at": "2026-12-22T17:21",
@@ -388,7 +388,7 @@
      ],
      [
       "2026-12-25",
-      264.5
+      264.0
      ]
     ],
     "rhp_url": "https://www.iiflcapital.com/institutional-equities/upload/investmentbanking/prospects/anjali_labtech_limited_-_red_herring_prospectus.pdf",
@@ -650,7 +650,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-25T22:01+05:30",
+  "fetched_at": "2026-12-25T22:15+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1535,7 +1535,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-25T22:01+05:30",
+  "fetched_at": "2026-12-25T22:15+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1631,8 +1631,8 @@
     "detail": {
      "uses": [
       {
-       "use": "Debt",
-       "cr": 70.0
+       "cr": 70.0,
+       "use": "Debt"
       }
      ]
     }
@@ -1719,19 +1719,19 @@
     "live": true,
     "detail": {
      "sub": {
-      "total": 1.29,
+      "nii": 0.81,
       "qib": 1.69,
-      "nii": 0.81
+      "total": 1.29
      },
      "sub_at": "2026-12-22T17:12",
      "uses": [
       {
-       "use": "Acquisition",
-       "cr": 297.6
+       "cr": 297.6,
+       "use": "Acquisition"
       },
       {
-       "use": "Acquisition",
-       "cr": 84.2
+       "cr": 84.2,
+       "use": "Acquisition"
       }
      ]
     }
@@ -1759,42 +1759,42 @@
     "detail_url": "https://ipoindex.in/ipo/maharaja-polyfab-sme-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 1.32,
-      "nii": 0.8,
-      "retail": 1.83
-     },
-     "sub_at": "2026-12-24T17:22",
      "reservation": {
+      "market_maker": {
+       "pct": 9.63,
+       "shares": 544000
+      },
       "nii": {
-       "shares": 2547200,
-       "pct": 45.07
+       "pct": 45.07,
+       "shares": 2547200
       },
       "retail": {
-       "shares": 2560000,
-       "pct": 45.3
-      },
-      "market_maker": {
-       "shares": 544000,
-       "pct": 9.63
+       "pct": 45.3,
+       "shares": 2560000
       }
      },
+     "sub": {
+      "nii": 0.8,
+      "retail": 1.83,
+      "total": 1.32
+     },
+     "sub_at": "2026-12-24T17:22",
      "uses": [
       {
-       "use": "Expansion",
-       "cr": 22.04
+       "cr": 22.04,
+       "use": "Expansion"
       },
       {
-       "use": "Repayment",
-       "cr": 6.5
+       "cr": 6.5,
+       "use": "Repayment"
       },
       {
-       "use": "Expenses",
-       "cr": 5.77
+       "cr": 5.77,
+       "use": "Expenses"
       },
       {
-       "use": "Other",
-       "cr": 4.86
+       "cr": 4.86,
+       "use": "Other"
       }
      ]
     }
@@ -1822,51 +1822,51 @@
     "detail_url": "https://ipoindex.in/ipo/krishna-buildspace-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 6.52,
-      "qib": 1.9,
-      "nii": 10.03,
-      "retail": 7.65
-     },
-     "sub_at": "2026-12-24T17:21",
      "reservation": {
-      "qib": {
-       "shares": 4950000,
-       "pct": 50.0
-      },
       "anchor": {
-       "shares": 2970000,
-       "pct": 30.0
-      },
-      "qib_ex_anchor": {
-       "shares": 1980000,
-       "pct": 20.0
-      },
-      "nii": {
-       "shares": 1485000,
-       "pct": 15.0
+       "pct": 30.0,
+       "shares": 2970000
       },
       "bnii": {
-       "shares": 990000,
-       "pct": 10.0
+       "pct": 10.0,
+       "shares": 990000
       },
-      "snii": {
-       "shares": 495000,
-       "pct": 5.0
+      "nii": {
+       "pct": 15.0,
+       "shares": 1485000
+      },
+      "qib": {
+       "pct": 50.0,
+       "shares": 4950000
+      },
+      "qib_ex_anchor": {
+       "pct": 20.0,
+       "shares": 1980000
       },
       "retail": {
-       "shares": 3465000,
-       "pct": 35.0
+       "pct": 35.0,
+       "shares": 3465000
+      },
+      "snii": {
+       "pct": 5.0,
+       "shares": 495000
       }
      },
+     "sub": {
+      "nii": 10.03,
+      "qib": 1.9,
+      "retail": 7.65,
+      "total": 6.52
+     },
+     "sub_at": "2026-12-24T17:21",
      "uses": [
       {
-       "use": "Working",
-       "cr": 80.0
+       "cr": 80.0,
+       "use": "Working"
       },
       {
-       "use": "Machinery",
-       "cr": 5.17
+       "cr": 5.17,
+       "use": "Machinery"
       }
      ]
     }
