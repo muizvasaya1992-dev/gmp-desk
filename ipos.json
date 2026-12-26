@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:45+05:30",
+  "generated_at": "2026-12-26T16:01+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-26T15:45+05:30",
+    "nse_ok_at": "2026-12-26T16:01+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -19805,18 +19805,18 @@
       "updated_on": "2026-12-22T19:15+05:30",
       "uses": [
         {
-          "cr": 297.6,
-          "use": "Acquisition"
+          "use": "Acquisition",
+          "cr": 297.6
         },
         {
-          "cr": 84.2,
-          "use": "Acquisition"
+          "use": "Acquisition",
+          "cr": 84.2
         }
       ],
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-26T15:45"
+        "at": "2026-12-26T16:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -23938,44 +23938,44 @@
       },
       "tracker_rating": 1,
       "reservation_detail": {
-        "anchor": {
-          "pct": 30.0,
-          "shares": 2970000
-        },
-        "bnii": {
-          "pct": 10.0,
-          "shares": 990000
-        },
-        "nii": {
-          "pct": 15.0,
-          "shares": 1485000
-        },
         "qib": {
-          "pct": 50.0,
-          "shares": 4950000
+          "shares": 4950000,
+          "pct": 50.0
+        },
+        "anchor": {
+          "shares": 2970000,
+          "pct": 30.0
         },
         "qib_ex_anchor": {
-          "pct": 20.0,
-          "shares": 1980000
+          "shares": 1980000,
+          "pct": 20.0
         },
-        "retail": {
-          "pct": 35.0,
-          "shares": 3465000
+        "nii": {
+          "shares": 1485000,
+          "pct": 15.0
+        },
+        "bnii": {
+          "shares": 990000,
+          "pct": 10.0
         },
         "snii": {
-          "pct": 5.0,
-          "shares": 495000
+          "shares": 495000,
+          "pct": 5.0
+        },
+        "retail": {
+          "shares": 3465000,
+          "pct": 35.0
         }
       },
       "anchor_shares": 2970000,
       "uses": [
         {
-          "cr": 80.0,
-          "use": "Working"
+          "use": "Working",
+          "cr": 80.0
         },
         {
-          "cr": 5.17,
-          "use": "Machinery"
+          "use": "Machinery",
+          "cr": 5.17
         }
       ],
       "gmp_sources": [
@@ -24323,14 +24323,14 @@
       "updated_on": "2026-12-26T00:01+05:30",
       "uses": [
         {
-          "cr": 70.0,
-          "use": "Debt"
+          "use": "Debt",
+          "cr": 70.0
         }
       ],
       "sector": "Other Food Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-26T15:45"
+        "at": "2026-12-26T16:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -24703,35 +24703,35 @@
         "ofs_cr": 9.41
       },
       "reservation_detail": {
-        "market_maker": {
-          "pct": 9.63,
-          "shares": 544000
-        },
         "nii": {
-          "pct": 45.07,
-          "shares": 2547200
+          "shares": 2547200,
+          "pct": 45.07
         },
         "retail": {
-          "pct": 45.3,
-          "shares": 2560000
+          "shares": 2560000,
+          "pct": 45.3
+        },
+        "market_maker": {
+          "shares": 544000,
+          "pct": 9.63
         }
       },
       "uses": [
         {
-          "cr": 22.04,
-          "use": "Expansion"
+          "use": "Expansion",
+          "cr": 22.04
         },
         {
-          "cr": 6.5,
-          "use": "Repayment"
+          "use": "Repayment",
+          "cr": 6.5
         },
         {
-          "cr": 5.77,
-          "use": "Expenses"
+          "use": "Expenses",
+          "cr": 5.77
         },
         {
-          "cr": 4.86,
-          "use": "Other"
+          "use": "Other",
+          "cr": 4.86
         }
       ],
       "sub": {
@@ -24743,7 +24743,7 @@
       "sub_asof": "2026-12-25T13:38",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-26T15:45"
+        "at": "2026-12-26T16:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -24779,7 +24779,7 @@
       "sub_asof": null,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-26T13:59"
+        "at": "2026-12-26T14:37"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -24935,7 +24935,7 @@
       "sub_asof": "2026-12-23T17:21",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-26T13:53"
+        "at": "2026-12-26T14:29"
       },
       "gmp_sources": [],
       "gmp_history": [],
