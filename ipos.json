@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T12:01+05:30",
+  "generated_at": "2026-12-27T12:15+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-27T12:01+05:30",
+    "nse_ok_at": "2026-12-27T12:15+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -2713,10 +2713,10 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-11-18",
-          "source": "valueresearchonline.com",
           "title": "Crystal Crop Protection IPO: margins up, returns waiting",
-          "url": "https://www.valueresearchonline.com/stories/230242/crystal-crop-protection-ipo-review/"
+          "url": "https://www.valueresearchonline.com/stories/230242/crystal-crop-protection-ipo-review/",
+          "source": "valueresearchonline.com",
+          "date": "2026-11-18"
         }
       ],
       "unconfirmed": false
@@ -4267,10 +4267,10 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-02",
-          "source": "valueresearchonline.com",
           "title": "Swara Baby IPO: FirstCry's diaper maker faces a profit test",
-          "url": "https://www.valueresearchonline.com/stories/230403/swara-baby-products-ipo-review/"
+          "url": "https://www.valueresearchonline.com/stories/230403/swara-baby-products-ipo-review/",
+          "source": "valueresearchonline.com",
+          "date": "2026-12-02"
         }
       ],
       "unconfirmed": false
@@ -4670,10 +4670,10 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-03",
-          "source": "valueresearchonline.com",
           "title": "Encube Ethicals IPO: Indian costs, American prices",
-          "url": "https://www.valueresearchonline.com/stories/230419/encube-ethicals-ipo-review/"
+          "url": "https://www.valueresearchonline.com/stories/230419/encube-ethicals-ipo-review/",
+          "source": "valueresearchonline.com",
+          "date": "2026-12-03"
         }
       ],
       "unconfirmed": false
@@ -5343,10 +5343,10 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-04",
-          "source": "valueresearchonline.com",
           "title": "TMC Transformers IPO: Strong margin, growing working-capital",
-          "url": "https://www.valueresearchonline.com/stories/230435/tmc-transformers-ipo-review/"
+          "url": "https://www.valueresearchonline.com/stories/230435/tmc-transformers-ipo-review/",
+          "source": "valueresearchonline.com",
+          "date": "2026-12-04"
         }
       ],
       "unconfirmed": false
@@ -5845,10 +5845,10 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-03",
-          "source": "valueresearchonline.com",
           "title": "Travelstack Tech IPO: growing fast, earning less",
-          "url": "https://www.valueresearchonline.com/stories/230427/travelstack-tech-ipo-review/"
+          "url": "https://www.valueresearchonline.com/stories/230427/travelstack-tech-ipo-review/",
+          "source": "valueresearchonline.com",
+          "date": "2026-12-03"
         }
       ],
       "unconfirmed": false
@@ -6464,10 +6464,10 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-04",
-          "source": "valueresearchonline.com",
           "title": "Integris Medtech IPO: the profit is smaller than it looks",
-          "url": "https://www.valueresearchonline.com/stories/230448/integris-medtech-ipo-review/"
+          "url": "https://www.valueresearchonline.com/stories/230448/integris-medtech-ipo-review/",
+          "source": "valueresearchonline.com",
+          "date": "2026-12-04"
         }
       ],
       "unconfirmed": false
@@ -7307,14 +7307,14 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 0.5,
-          "at": "2026-12-14T09:11"
-        },
-        {
           "source": "Tracker C",
           "gmp": 0.5,
           "at": "2026-12-14T09:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 0.5,
+          "at": "2026-12-14T09:11"
         }
       ],
       "gmp_history": [
@@ -9099,14 +9099,14 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 6,
-          "at": "2026-12-15T15:11"
-        },
-        {
           "source": "Tracker C",
           "gmp": 6,
           "at": "2026-12-15T09:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 6,
+          "at": "2026-12-15T15:11"
         }
       ],
       "gmp_history": [
@@ -9714,27 +9714,15 @@
       "nse_status": "Active",
       "shares_offered": 24443185.0,
       "updated_on": "2026-12-11T23:31+05:30",
-      "gmp_sources": [
-        {
-          "source": "Tracker B",
-          "gmp": 2,
-          "at": "2026-12-12T06:10"
-        }
-      ],
-      "gmp_history": [
-        {
-          "date": "2026-12-12",
-          "gmp": 2
-        }
-      ],
-      "history_source": "Tracker B",
-      "gmp_low": 2,
-      "gmp_high": 2,
+      "gmp_watch": {
+        "sources": 1,
+        "at": "2026-12-16T09:37"
+      },
+      "gmp_sources": [],
+      "gmp_history": [],
       "exchange": "SME",
-      "gmp": 2,
-      "gmp_asof": "2026-12-12T06:10",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 0.57,
+      "gmp": null,
+      "gmp_pct": null,
       "status": "listed",
       "unconfirmed": false
     },
@@ -10480,11 +10468,6 @@
       "updated_on": "2026-12-11T23:31+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": -3,
-          "at": "2026-12-16T09:11"
-        },
-        {
           "source": "Tracker D",
           "gmp": 0.9,
           "at": "2026-12-14T06:15"
@@ -10493,6 +10476,11 @@
           "source": "Tracker C",
           "gmp": -3,
           "at": "2026-12-16T09:02"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": -3,
+          "at": "2026-12-16T09:11"
         }
       ],
       "gmp_history": [
@@ -10519,7 +10507,7 @@
       ],
       "history_source": "Tracker B",
       "gmp_low": -3,
-      "gmp_high": 1.43,
+      "gmp_high": 0.9,
       "exchange": "SME",
       "gmp": -3,
       "gmp_asof": "2026-12-16T09:11",
@@ -12246,11 +12234,6 @@
       "tracker_rating": 1,
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 1.5,
-          "at": "2026-12-16T23:56"
-        },
-        {
           "source": "Tracker D",
           "gmp": 1.75,
           "at": "2026-12-15T09:15"
@@ -12259,6 +12242,11 @@
           "source": "Tracker C",
           "gmp": 3,
           "at": "2026-12-17T06:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 1.5,
+          "at": "2026-12-16T23:56"
         }
       ],
       "gmp_history": [
@@ -12351,40 +12339,40 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-27",
-          "source": "Mint",
           "title": "Stocks to buy this week for short term: Gokaldas Exports, Natco Pharma, Engineers India, Adani Power",
-          "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html"
+          "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-this-week-for-short-term-gokaldas-exports-natco-pharma-engineers-india-adani-power-11798338198064.html",
+          "source": "Mint",
+          "date": "2026-12-27"
         },
         {
-          "date": "2026-12-26",
-          "source": "Economic Times",
           "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms"
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+          "source": "Economic Times",
+          "date": "2026-12-26"
         },
         {
-          "date": "2026-12-25",
-          "source": "Economic Times",
           "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms"
-        },
-        {
-          "date": "2026-12-24",
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/top-nifty-stocks-of-2026-eternal-adani-ports-8-others-defy-weakness-as-nifty-dips-almost-4/slideshow/137036594.cms",
           "source": "Economic Times",
+          "date": "2026-12-25"
+        },
+        {
           "title": "Emkay’s top stock picks for 2027: HDFC Bank, Adani Ports, 9 others with up to 37% upside potential",
-          "url": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms"
+          "url": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms",
+          "source": "Economic Times",
+          "date": "2026-12-24"
         },
         {
-          "date": "2026-12-24",
-          "source": "cnbctv18.com",
           "title": "Rewind 2026: Adani Enterprises, Bajaj Finance lead India's mega fundraises",
-          "url": "https://www.cnbctv18.com/market/adani-bajaj-finance-jsw-infrastructure-biggest-qip-fundraises-block-deals-2026-alpha-article-20060255.htm"
+          "url": "https://www.cnbctv18.com/market/adani-bajaj-finance-jsw-infrastructure-biggest-qip-fundraises-block-deals-2026-alpha-article-20060255.htm",
+          "source": "cnbctv18.com",
+          "date": "2026-12-24"
         },
         {
-          "date": "2026-12-24",
-          "source": "cnbctv18.com",
           "title": "Dipan Mehta prefers large NBFCs over smaller lenders; sees opportunities in Adani, pharma stocks",
-          "url": "https://www.cnbctv18.com/videos/market/dipan-mehta-paisasmart-multi-product-nbfcs-adani-pharma-stock-outlook-market-analysts-20060006.htm"
+          "url": "https://www.cnbctv18.com/videos/market/dipan-mehta-paisasmart-multi-product-nbfcs-adani-pharma-stock-outlook-market-analysts-20060006.htm",
+          "source": "cnbctv18.com",
+          "date": "2026-12-24"
         }
       ],
       "unconfirmed": false
@@ -13205,11 +13193,6 @@
       "tracker_rating": 4,
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 102,
-          "at": "2026-12-16T23:56"
-        },
-        {
           "source": "Tracker D",
           "gmp": 94,
           "at": "2026-12-15T09:15"
@@ -13218,6 +13201,11 @@
           "source": "Tracker C",
           "gmp": 114,
           "at": "2026-12-17T06:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 102,
+          "at": "2026-12-16T23:56"
         }
       ],
       "gmp_history": [
@@ -14173,11 +14161,6 @@
       "tracker_rating": 5,
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 49,
-          "at": "2026-12-18T17:01"
-        },
-        {
           "source": "Tracker D",
           "gmp": 46,
           "at": "2026-12-16T09:15"
@@ -14186,6 +14169,11 @@
           "source": "Tracker C",
           "gmp": 49,
           "at": "2026-12-17T06:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 49,
+          "at": "2026-12-18T17:01"
         }
       ],
       "gmp_history": [
@@ -19772,7 +19760,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-27T12:01"
+        "at": "2026-12-27T12:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -19782,16 +19770,16 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-25",
-          "source": "cnbctv18.com",
           "title": "Vertis Infrastructure Trust files draft papers with SEBI for public InvIT IPO",
-          "url": "https://www.cnbctv18.com/market/vertis-infrastructure-trust-files-draft-papers-with-sebi-for-public-invit-ipo-20060781.htm"
+          "url": "https://www.cnbctv18.com/market/vertis-infrastructure-trust-files-draft-papers-with-sebi-for-public-invit-ipo-20060781.htm",
+          "source": "cnbctv18.com",
+          "date": "2026-12-25"
         },
         {
-          "date": "2026-12-21",
-          "source": "Economic Times",
           "title": "APPL Containers, Hotel Polo Towers, Ujin Pharma and NDR InvIT IPOs Day 3: Check subscription status, objectives and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/appl-containers-hotel-polo-towers-ujin-pharma-and-ndr-invit-ipos-day-3-check-subscription-status-objectives-and-key-dates/articleshow/136915176.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/appl-containers-hotel-polo-towers-ujin-pharma-and-ndr-invit-ipos-day-3-check-subscription-status-objectives-and-key-dates/articleshow/136915176.cms",
+          "source": "Economic Times",
+          "date": "2026-12-21"
         }
       ],
       "unconfirmed": false
@@ -20793,7 +20781,7 @@
         {
           "source": "Tracker D",
           "gmp": 271,
-          "at": "2026-12-27T09:15"
+          "at": "2026-12-27T12:15"
         }
       ],
       "gmp_history": [
@@ -20850,10 +20838,10 @@
       "gmp_low": 210,
       "gmp_high": 325,
       "exchange": "SME",
-      "gmp": 263,
-      "gmp_asof": "2026-12-27T11:30",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 48.79,
+      "gmp": 271,
+      "gmp_asof": "2026-12-27T12:15",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 50.28,
       "gmp_spread": {
         "min": 263,
         "max": 303,
@@ -20870,16 +20858,16 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-21",
-          "source": "Economic Times",
           "title": "Can Anjali Labtech IPO deliver long-term growth for high-risk investors?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-anjali-labtech-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136907247.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/can-anjali-labtech-ipo-deliver-long-term-growth-for-high-risk-investors/articleshow/136907247.cms",
+          "source": "Economic Times",
+          "date": "2026-12-21"
         },
         {
-          "date": "2026-12-17",
-          "source": "valueresearchonline.com",
           "title": "Anjali LabTech IPO: the shovel-seller digs in",
-          "url": "https://www.valueresearchonline.com/stories/230538/anjali-labtech-ipo-review/"
+          "url": "https://www.valueresearchonline.com/stories/230538/anjali-labtech-ipo-review/",
+          "source": "valueresearchonline.com",
+          "date": "2026-12-17"
         }
       ],
       "unconfirmed": false
@@ -20948,7 +20936,7 @@
         {
           "source": "Tracker D",
           "gmp": 18,
-          "at": "2026-12-27T09:15"
+          "at": "2026-12-27T12:15"
         },
         {
           "source": "Tracker B",
@@ -20963,37 +20951,37 @@
         },
         {
           "date": "2026-12-22",
-          "gmp": 18
+          "gmp": 17
         },
         {
           "date": "2026-12-23",
-          "gmp": 12
+          "gmp": 18
         },
         {
           "date": "2026-12-24",
-          "gmp": 12
+          "gmp": 18
         },
         {
           "date": "2026-12-25",
-          "gmp": 12
+          "gmp": 18
         },
         {
           "date": "2026-12-26",
-          "gmp": 12
+          "gmp": 18
         },
         {
           "date": "2026-12-27",
-          "gmp": 6
+          "gmp": 18
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 6,
       "gmp_high": 23,
       "exchange": "SME",
-      "gmp": 6,
-      "gmp_asof": "2026-12-27T11:30",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 5.56,
+      "gmp": 18,
+      "gmp_asof": "2026-12-27T12:15",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 16.67,
       "gmp_spread": {
         "min": 6,
         "max": 18,
@@ -21002,18 +20990,18 @@
         "diff_pct_of_price": 11.11
       },
       "gmp_trend": {
-        "dir": "falling",
-        "change": -6,
+        "dir": "steady",
+        "change": 0,
         "days": 3,
         "since": "2026-12-25"
       },
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-21",
-          "source": "Economic Times",
           "title": "Ecofuel Systems, Neptune Holidays to open their SME IPOs today; aim to raise Rs 98 crore. Check price bands, objectives and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ecofuel-systems-neptune-holidaysto-open-their-sme-ipos-today-aim-to-raise-rs-98-crore-check-price-bands-objectives-and-key-dates/articleshow/136908227.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ecofuel-systems-neptune-holidaysto-open-their-sme-ipos-today-aim-to-raise-rs-98-crore-check-price-bands-objectives-and-key-dates/articleshow/136908227.cms",
+          "source": "Economic Times",
+          "date": "2026-12-21"
         }
       ],
       "unconfirmed": false
@@ -21915,7 +21903,7 @@
         {
           "source": "Tracker D",
           "gmp": 15,
-          "at": "2026-12-27T09:15"
+          "at": "2026-12-27T12:15"
         }
       ],
       "gmp_history": [
@@ -21961,7 +21949,7 @@
       "gmp_high": 16,
       "exchange": "SME",
       "gmp": 15,
-      "gmp_asof": "2026-12-27T09:15",
+      "gmp_asof": "2026-12-27T12:15",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 10.56,
       "gmp_spread": {
@@ -21980,28 +21968,28 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-24",
-          "source": "Economic Times",
           "title": "Supreet Chemicals and Krishna Buildspace IPOs Day 3: Check subscription status and other key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-and-krishna-buildspace-ipos-day-3-check-subscription-status-and-other-key-details/articleshow/137012268.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-and-krishna-buildspace-ipos-day-3-check-subscription-status-and-other-key-details/articleshow/137012268.cms",
+          "source": "Economic Times",
+          "date": "2026-12-24"
         },
         {
-          "date": "2026-12-24",
-          "source": "BusinessLine",
           "title": "Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through",
-          "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece"
+          "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece",
+          "source": "BusinessLine",
+          "date": "2026-12-24"
         },
         {
-          "date": "2026-12-23",
-          "source": "Economic Times",
           "title": "Supreet Chemicals and Krishna Buildspace IPOs Day 2: Check subscription status and other key details about the issues",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-and-krishna-buildspace-ipos-day-2-check-subscription-status-and-other-key-details-about-the-issues/articleshow/136980057.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-and-krishna-buildspace-ipos-day-2-check-subscription-status-and-other-key-details-about-the-issues/articleshow/136980057.cms",
+          "source": "Economic Times",
+          "date": "2026-12-23"
         },
         {
-          "date": "2026-12-22",
-          "source": "Economic Times",
           "title": "Supreet Chemicals IPO booked 76% on Day 1. Should you apply for the Rs 400 cr issue? Check valuations, growth prospects and brokerage views",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-ipo-opens-today-should-you-apply-for-the-rs-400-cr-issue-check-valuations-growth-prospects-and-brokerage-views/articleshow/136937030.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-ipo-opens-today-should-you-apply-for-the-rs-400-cr-issue-check-valuations-growth-prospects-and-brokerage-views/articleshow/136937030.cms",
+          "source": "Economic Times",
+          "date": "2026-12-22"
         }
       ],
       "unconfirmed": false
@@ -22960,7 +22948,7 @@
         {
           "source": "Tracker D",
           "gmp": 1,
-          "at": "2026-12-27T09:15"
+          "at": "2026-12-27T12:15"
         }
       ],
       "gmp_history": [
@@ -23010,7 +22998,7 @@
       "gmp_high": 26.1,
       "exchange": "SME",
       "gmp": 1,
-      "gmp_asof": "2026-12-27T09:15",
+      "gmp_asof": "2026-12-27T12:15",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 1.02,
       "gmp_spread": {
@@ -23029,40 +23017,40 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-24",
-          "source": "Economic Times",
           "title": "Sagar Defence Engineering IPO fully booked on Day 3. Check price band, brokerage views on Rs 3,410 crore issue",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-fully-booked-on-day-3-check-price-band-brokerage-views-on-rs-3410-crore-issue/articleshow/137009698.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-fully-booked-on-day-3-check-price-band-brokerage-views-on-rs-3410-crore-issue/articleshow/137009698.cms",
+          "source": "Economic Times",
+          "date": "2026-12-24"
         },
         {
-          "date": "2026-12-24",
-          "source": "BusinessLine",
           "title": "Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through",
-          "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece"
+          "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece",
+          "source": "BusinessLine",
+          "date": "2026-12-24"
         },
         {
-          "date": "2026-12-23",
-          "source": "Economic Times",
           "title": "Sagar Defence Engineering IPO booked 21% so far on Day 2. Check price band, objectives and brokerage views",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms",
+          "source": "Economic Times",
+          "date": "2026-12-23"
         },
         {
-          "date": "2026-12-23",
-          "source": "Economic Times",
           "title": "Sagar Defence IPO prospects are good, but valuations are stretched, says Elara. Should you subscribe?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-ipo-prospects-are-good-but-valuations-are-stretched-says-elara-should-you-subscribe/articleshow/136977262.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-ipo-prospects-are-good-but-valuations-are-stretched-says-elara-should-you-subscribe/articleshow/136977262.cms",
+          "source": "Economic Times",
+          "date": "2026-12-23"
         },
         {
-          "date": "2026-12-23",
-          "source": "Economic Times",
           "title": "Sebi probes MF managers’ play in Sagar Defence IPO",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-probes-mf-managers-play-in-sagar-defence-ipo/articleshow/136966312.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-probes-mf-managers-play-in-sagar-defence-ipo/articleshow/136966312.cms",
+          "source": "Economic Times",
+          "date": "2026-12-23"
         },
         {
-          "date": "2026-12-22",
-          "source": "Economic Times",
           "title": "Sagar Defence raises Rs 1,508 crore via anchor book; Goldman Sachs, Nippon Life India among subscribers",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-raises-rs-1508-crore-via-anchor-book-goldman-sachs-nippon-life-india-among-subscribers/articleshow/136945639.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-raises-rs-1508-crore-via-anchor-book-goldman-sachs-nippon-life-india-among-subscribers/articleshow/136945639.cms",
+          "source": "Economic Times",
+          "date": "2026-12-22"
         }
       ],
       "unconfirmed": false
@@ -23949,7 +23937,7 @@
         {
           "source": "Tracker D",
           "gmp": 10,
-          "at": "2026-12-27T09:15"
+          "at": "2026-12-27T12:15"
         },
         {
           "source": "Tracker B",
@@ -23996,7 +23984,7 @@
       "gmp_high": 11,
       "exchange": "SME",
       "gmp": 10,
-      "gmp_asof": "2026-12-27T09:15",
+      "gmp_asof": "2026-12-27T12:15",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 7.35,
       "gmp_spread": {
@@ -24015,28 +24003,28 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-24",
-          "source": "Economic Times",
           "title": "Supreet Chemicals and Krishna Buildspace IPOs Day 3: Check subscription status and other key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-and-krishna-buildspace-ipos-day-3-check-subscription-status-and-other-key-details/articleshow/137012268.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-and-krishna-buildspace-ipos-day-3-check-subscription-status-and-other-key-details/articleshow/137012268.cms",
+          "source": "Economic Times",
+          "date": "2026-12-24"
         },
         {
-          "date": "2026-12-24",
-          "source": "BusinessLine",
           "title": "Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through",
-          "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece"
+          "url": "https://www.thehindubusinessline.com/markets/supreet-chemicals-ipo-leads-subscription-bids-on-closing-day-krishna-buildspace-over-3x-sagar-defence-sails-through/article71852176.ece",
+          "source": "BusinessLine",
+          "date": "2026-12-24"
         },
         {
-          "date": "2026-12-23",
-          "source": "Economic Times",
           "title": "Supreet Chemicals and Krishna Buildspace IPOs Day 2: Check subscription status and other key details about the issues",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-and-krishna-buildspace-ipos-day-2-check-subscription-status-and-other-key-details-about-the-issues/articleshow/136980057.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-and-krishna-buildspace-ipos-day-2-check-subscription-status-and-other-key-details-about-the-issues/articleshow/136980057.cms",
+          "source": "Economic Times",
+          "date": "2026-12-23"
         },
         {
-          "date": "2026-12-22",
-          "source": "Economic Times",
           "title": "Krishna Buildspace IPO booked 53% on Day 1. From price band to key dates, all you need to know about the Rs 135 crore issue",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/krishna-buildspace-ipo-opens-today-from-price-band-to-key-dates-all-you-need-to-know-about-the-rs-135-crore-issue/articleshow/136937070.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/krishna-buildspace-ipo-opens-today-from-price-band-to-key-dates-all-you-need-to-know-about-the-rs-135-crore-issue/articleshow/136937070.cms",
+          "source": "Economic Times",
+          "date": "2026-12-22"
         }
       ],
       "unconfirmed": false
@@ -24075,7 +24063,7 @@
         {
           "source": "Tracker D",
           "gmp": 14,
-          "at": "2026-12-27T09:15"
+          "at": "2026-12-27T12:15"
         }
       ],
       "gmp_history": [
@@ -24109,7 +24097,7 @@
       "gmp_high": 19,
       "exchange": "SME",
       "gmp": 14,
-      "gmp_asof": "2026-12-27T09:15",
+      "gmp_asof": "2026-12-27T12:15",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 5.28,
       "gmp_trend": {
@@ -24121,22 +24109,22 @@
       "status": "upcoming",
       "news": [
         {
-          "date": "2026-12-26",
-          "source": "Mint",
           "title": "Transline Technologies IPO opens soon: Key dates, price band, review, other news as AI company cash flow turns positive",
-          "url": "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html"
+          "url": "https://www.livemint.com/market/ipo/transline-technologies-ipo-opens-soon-key-dates-price-band-review-other-news-as-ai-company-cash-flow-turns-positive-11798262533274.html",
+          "source": "Mint",
+          "date": "2026-12-26"
         },
         {
-          "date": "2026-12-25",
-          "source": "Economic Times",
           "title": "Transline Technologies IPO: Samsung entities among 12 anchor investors as firm raises Rs 129 crore",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-ipo-samsung-entities-among-12-anchor-investors-as-firm-raises-rs-129-crore/articleshow/137032834.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-ipo-samsung-entities-among-12-anchor-investors-as-firm-raises-rs-129-crore/articleshow/137032834.cms",
+          "source": "Economic Times",
+          "date": "2026-12-25"
         },
         {
-          "date": "2026-12-21",
-          "source": "Economic Times",
           "title": "Transline Technologies fixes IPO price band at Rs 252-265; issue to open on December 28",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-fixes-ipo-price-band-at-rs-252-265-issue-to-open-on-december-28/articleshow/136920724.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/transline-technologies-fixes-ipo-price-band-at-rs-252-265-issue-to-open-on-december-28/articleshow/136920724.cms",
+          "source": "Economic Times",
+          "date": "2026-12-21"
         }
       ],
       "unconfirmed": false
@@ -24226,7 +24214,7 @@
         {
           "source": "Tracker D",
           "gmp": 25,
-          "at": "2026-12-27T09:15"
+          "at": "2026-12-27T12:15"
         }
       ],
       "gmp_history": [
@@ -24260,7 +24248,7 @@
       "gmp_high": 25,
       "exchange": "SME",
       "gmp": 25,
-      "gmp_asof": "2026-12-27T09:15",
+      "gmp_asof": "2026-12-27T12:15",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 30.86,
       "gmp_trend": {
@@ -24310,7 +24298,7 @@
       "sector": "Other Food Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-27T12:01"
+        "at": "2026-12-27T12:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -24372,7 +24360,7 @@
         {
           "source": "Tracker D",
           "gmp": 4.94,
-          "at": "2026-12-27T09:15"
+          "at": "2026-12-27T12:15"
         }
       ],
       "gmp_history": [
@@ -24394,7 +24382,7 @@
       "gmp_high": 4.94,
       "exchange": "SME",
       "gmp": 4.94,
-      "gmp_asof": "2026-12-27T09:15",
+      "gmp_asof": "2026-12-27T12:15",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 4.66,
       "gmp_trend": {
@@ -24406,16 +24394,16 @@
       "status": "upcoming",
       "news": [
         {
-          "date": "2026-12-24",
-          "source": "Economic Times",
           "title": "Vikas Khemani-backed Carnelian picks up stake worth Rs 35 crore in IPO-bound Oswal Cables",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/vikas-khemani-backed-carnelian-picks-up-stake-worth-rs-35-crore-in-ipo-bound-oswal-cables/articleshow/137019364.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/vikas-khemani-backed-carnelian-picks-up-stake-worth-rs-35-crore-in-ipo-bound-oswal-cables/articleshow/137019364.cms",
+          "source": "Economic Times",
+          "date": "2026-12-24"
         },
         {
-          "date": "2026-12-22",
-          "source": "Economic Times",
           "title": "Oswal Cables announces IPO price band for Rs 435 crore public offer. Check dates, other important details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-announces-ipo-price-band-for-rs-435-crore-public-offer-check-dates-other-important-details/articleshow/136937603.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/oswal-cables-announces-ipo-price-band-for-rs-435-crore-public-offer-check-dates-other-important-details/articleshow/136937603.cms",
+          "source": "Economic Times",
+          "date": "2026-12-22"
         }
       ],
       "unconfirmed": false
@@ -24599,7 +24587,7 @@
         {
           "source": "Tracker D",
           "gmp": 1,
-          "at": "2026-12-27T09:15"
+          "at": "2026-12-27T12:15"
         }
       ],
       "gmp_history": [
@@ -24636,7 +24624,7 @@
       "gmp_low": 1,
       "gmp_high": 3,
       "gmp": 1,
-      "gmp_asof": "2026-12-27T09:15",
+      "gmp_asof": "2026-12-27T12:15",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 1.33,
       "gmp_spread": {
@@ -24731,7 +24719,7 @@
       "sub_asof": "2026-12-25T13:38",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-27T12:01"
+        "at": "2026-12-27T12:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -24740,10 +24728,10 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-22",
-          "source": "Economic Times",
           "title": "Maharaja Polyfab IPO opens for subscription. All you need to know",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/maharaja-polyfab-ipo-hits-the-market-today-from-issue-size-to-minimum-investment-all-you-need-to-know/articleshow/136937244.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/maharaja-polyfab-ipo-hits-the-market-today-from-issue-size-to-minimum-investment-all-you-need-to-know/articleshow/136937244.cms",
+          "source": "Economic Times",
+          "date": "2026-12-22"
         }
       ],
       "unconfirmed": false
@@ -24776,28 +24764,28 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-27",
-          "source": "freepressjournal.in",
           "title": "Salman Khan Birthday: Long Before Stardom, Actor Was Just A Boy Who Invited Seven Less Privileged Classmates Home For Lunch",
-          "url": "https://www.freepressjournal.in/entertainment/salman-khan-birthday-long-before-stardom-actor-was-just-a-boy-who-invited-seven-less-privileged-classmates-home-for-lunch"
+          "url": "https://www.freepressjournal.in/entertainment/salman-khan-birthday-long-before-stardom-actor-was-just-a-boy-who-invited-seven-less-privileged-classmates-home-for-lunch",
+          "source": "freepressjournal.in",
+          "date": "2026-12-27"
         },
         {
-          "date": "2026-12-25",
-          "source": "cnbctv18.com",
           "title": "Vertis Infrastructure Trust files draft papers with SEBI for public InvIT IPO",
-          "url": "https://www.cnbctv18.com/market/vertis-infrastructure-trust-files-draft-papers-with-sebi-for-public-invit-ipo-20060781.htm"
+          "url": "https://www.cnbctv18.com/market/vertis-infrastructure-trust-files-draft-papers-with-sebi-for-public-invit-ipo-20060781.htm",
+          "source": "cnbctv18.com",
+          "date": "2026-12-25"
         },
         {
-          "date": "2026-12-25",
-          "source": "BusinessLine",
           "title": "SEBI recruitment 2027: Regulator invites applications for 184 Officer Grade A posts",
-          "url": "https://www.thehindubusinessline.com/markets/sebi-recruitment-2027-regulator-invites-applications-for-184-officer-grade-a-posts/article71855795.ece"
+          "url": "https://www.thehindubusinessline.com/markets/sebi-recruitment-2027-regulator-invites-applications-for-184-officer-grade-a-posts/article71855795.ece",
+          "source": "BusinessLine",
+          "date": "2026-12-25"
         },
         {
-          "date": "2026-12-21",
-          "source": "Economic Times",
           "title": "APPL Containers, Hotel Polo Towers, Ujin Pharma and NDR InvIT IPOs Day 3: Check subscription status, objectives and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/appl-containers-hotel-polo-towers-ujin-pharma-and-ndr-invit-ipos-day-3-check-subscription-status-objectives-and-key-dates/articleshow/136915176.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/appl-containers-hotel-polo-towers-ujin-pharma-and-ndr-invit-ipos-day-3-check-subscription-status-objectives-and-key-dates/articleshow/136915176.cms",
+          "source": "Economic Times",
+          "date": "2026-12-21"
         }
       ],
       "unconfirmed": false
@@ -24848,40 +24836,40 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-27",
-          "source": "freepressjournal.in",
           "title": "AI Alone Cannot Build A Nation: Former AICTE Chief TG Sitharam Stresses Manufacturing, Core Engineering And Skill-Based Education In Indore",
-          "url": "https://www.freepressjournal.in/indore/ai-alone-cannot-build-a-nation-former-aicte-chief-tg-sitharam-stresses-manufacturing-core-engineering-and-skill-based-education-in-indore"
-        },
-        {
-          "date": "2026-12-27",
+          "url": "https://www.freepressjournal.in/indore/ai-alone-cannot-build-a-nation-former-aicte-chief-tg-sitharam-stresses-manufacturing-core-engineering-and-skill-based-education-in-indore",
           "source": "freepressjournal.in",
+          "date": "2026-12-27"
+        },
+        {
           "title": "Salman Khan Birthday: Long Before Stardom, Actor Was Just A Boy Who Invited Seven Less Privileged Classmates Home For Lunch",
-          "url": "https://www.freepressjournal.in/entertainment/salman-khan-birthday-long-before-stardom-actor-was-just-a-boy-who-invited-seven-less-privileged-classmates-home-for-lunch"
+          "url": "https://www.freepressjournal.in/entertainment/salman-khan-birthday-long-before-stardom-actor-was-just-a-boy-who-invited-seven-less-privileged-classmates-home-for-lunch",
+          "source": "freepressjournal.in",
+          "date": "2026-12-27"
         },
         {
-          "date": "2026-12-26",
-          "source": "cnbctv18.com",
           "title": "Mahindra Holidays gets ₹60 crore tax demand for AY23-24; sees no material impact",
-          "url": "https://www.cnbctv18.com/market/stocks/mahindra-holidays-and-resorts-share-price-gets-rs-60-crore-tax-demand-for-ay23-24-sees-no-material-impact-20060947.htm"
+          "url": "https://www.cnbctv18.com/market/stocks/mahindra-holidays-and-resorts-share-price-gets-rs-60-crore-tax-demand-for-ay23-24-sees-no-material-impact-20060947.htm",
+          "source": "cnbctv18.com",
+          "date": "2026-12-26"
         },
         {
-          "date": "2026-12-25",
-          "source": "cnbctv18.com",
           "title": "Vertis Infrastructure Trust files draft papers with SEBI for public InvIT IPO",
-          "url": "https://www.cnbctv18.com/market/vertis-infrastructure-trust-files-draft-papers-with-sebi-for-public-invit-ipo-20060781.htm"
-        },
-        {
-          "date": "2026-12-25",
-          "source": "BusinessLine",
-          "title": "SEBI recruitment 2027: Regulator invites applications for 184 Officer Grade A posts",
-          "url": "https://www.thehindubusinessline.com/markets/sebi-recruitment-2027-regulator-invites-applications-for-184-officer-grade-a-posts/article71855795.ece"
-        },
-        {
-          "date": "2026-12-24",
+          "url": "https://www.cnbctv18.com/market/vertis-infrastructure-trust-files-draft-papers-with-sebi-for-public-invit-ipo-20060781.htm",
           "source": "cnbctv18.com",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "SEBI recruitment 2027: Regulator invites applications for 184 Officer Grade A posts",
+          "url": "https://www.thehindubusinessline.com/markets/sebi-recruitment-2027-regulator-invites-applications-for-184-officer-grade-a-posts/article71855795.ece",
+          "source": "BusinessLine",
+          "date": "2026-12-25"
+        },
+        {
           "title": "SEBI plans automatic trading curbs for employees ahead of mergers, fundraises and probes",
-          "url": "https://www.cnbctv18.com/market/sebi-plans-automatic-trading-curbs-for-employees-ahead-of-mergers-fundraises-and-probes-20060518.htm"
+          "url": "https://www.cnbctv18.com/market/sebi-plans-automatic-trading-curbs-for-employees-ahead-of-mergers-fundraises-and-probes-20060518.htm",
+          "source": "cnbctv18.com",
+          "date": "2026-12-24"
         }
       ],
       "unconfirmed": false
@@ -24923,7 +24911,7 @@
       "sub_asof": "2026-12-23T17:21",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-27T11:01"
+        "at": "2026-12-27T12:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -24932,10 +24920,10 @@
       "status": "closed",
       "news": [
         {
-          "date": "2026-12-21",
-          "source": "Economic Times",
           "title": "Ecofuel Systems, Neptune Holidays to open their SME IPOs today; aim to raise Rs 98 crore. Check price bands, objectives and key dates",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ecofuel-systems-neptune-holidaysto-open-their-sme-ipos-today-aim-to-raise-rs-98-crore-check-price-bands-objectives-and-key-dates/articleshow/136908227.cms"
+          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/ecofuel-systems-neptune-holidaysto-open-their-sme-ipos-today-aim-to-raise-rs-98-crore-check-price-bands-objectives-and-key-dates/articleshow/136908227.cms",
+          "source": "Economic Times",
+          "date": "2026-12-21"
         }
       ],
       "unconfirmed": false
