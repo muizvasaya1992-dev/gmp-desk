@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:15+05:30",
+  "generated_at": "2026-12-27T11:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-27T11:15+05:30",
+    "nse_ok_at": "2026-12-27T11:31+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -14173,14 +14173,14 @@
       "tracker_rating": 5,
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 46,
-          "at": "2026-12-16T09:15"
-        },
-        {
           "source": "Tracker B",
           "gmp": 49,
           "at": "2026-12-18T17:01"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 46,
+          "at": "2026-12-16T09:15"
         },
         {
           "source": "Tracker C",
@@ -19772,7 +19772,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-27T11:15"
+        "at": "2026-12-27T11:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -20787,8 +20787,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 264.5,
-          "at": "2026-12-26T17:00"
+          "gmp": 263,
+          "at": "2026-12-27T11:30"
         },
         {
           "source": "Tracker D",
@@ -20840,28 +20840,32 @@
         {
           "date": "2026-12-26",
           "gmp": 264.5
+        },
+        {
+          "date": "2026-12-27",
+          "gmp": 263
         }
       ],
       "history_source": "Tracker B",
       "gmp_low": 210,
       "gmp_high": 325,
       "exchange": "SME",
-      "gmp": 271,
-      "gmp_asof": "2026-12-27T09:15",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 50.28,
+      "gmp": 263,
+      "gmp_asof": "2026-12-27T11:30",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 48.79,
       "gmp_spread": {
-        "min": 264.5,
+        "min": 263,
         "max": 303,
-        "diff": 38.5,
+        "diff": 40,
         "n": 3,
-        "diff_pct_of_price": 7.14
+        "diff_pct_of_price": 7.42
       },
       "gmp_trend": {
         "dir": "steady",
         "change": -1.5,
         "days": 3,
-        "since": "2026-12-24"
+        "since": "2026-12-25"
       },
       "status": "closed",
       "news": [
@@ -20948,8 +20952,8 @@
         },
         {
           "source": "Tracker B",
-          "gmp": 12,
-          "at": "2026-12-26T12:00"
+          "gmp": 6,
+          "at": "2026-12-27T11:30"
         }
       ],
       "gmp_history": [
@@ -20959,47 +20963,47 @@
         },
         {
           "date": "2026-12-22",
-          "gmp": 17
+          "gmp": 18
         },
         {
           "date": "2026-12-23",
-          "gmp": 18
+          "gmp": 12
         },
         {
           "date": "2026-12-24",
-          "gmp": 18
+          "gmp": 12
         },
         {
           "date": "2026-12-25",
-          "gmp": 18
+          "gmp": 12
         },
         {
           "date": "2026-12-26",
-          "gmp": 18
+          "gmp": 12
         },
         {
           "date": "2026-12-27",
-          "gmp": 18
+          "gmp": 6
         }
       ],
-      "history_source": "Tracker D",
-      "gmp_low": 10,
+      "history_source": "Tracker B",
+      "gmp_low": 6,
       "gmp_high": 23,
       "exchange": "SME",
-      "gmp": 18,
-      "gmp_asof": "2026-12-27T09:15",
-      "gmp_source_latest": "Tracker D",
-      "gmp_pct": 16.67,
+      "gmp": 6,
+      "gmp_asof": "2026-12-27T11:30",
+      "gmp_source_latest": "Tracker B",
+      "gmp_pct": 5.56,
       "gmp_spread": {
-        "min": 12,
+        "min": 6,
         "max": 18,
-        "diff": 6,
+        "diff": 12,
         "n": 2,
-        "diff_pct_of_price": 5.56
+        "diff_pct_of_price": 11.11
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": 0,
+        "dir": "falling",
+        "change": -6,
         "days": 3,
         "since": "2026-12-25"
       },
@@ -24306,7 +24310,7 @@
       "sector": "Other Food Products",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-27T11:15"
+        "at": "2026-12-27T11:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -24727,7 +24731,7 @@
       "sub_asof": "2026-12-25T13:38",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-27T11:15"
+        "at": "2026-12-27T11:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -24763,7 +24767,7 @@
       "sub_asof": null,
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-27T10:28"
+        "at": "2026-12-27T11:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -24919,7 +24923,7 @@
       "sub_asof": "2026-12-23T17:21",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-27T10:31"
+        "at": "2026-12-27T11:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
