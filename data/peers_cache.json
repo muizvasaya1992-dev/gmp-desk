@@ -1,7 +1,78 @@
 {
  "b": {
-  "fetched_at": "2026-12-28T22:01+05:30",
+  "fetched_at": "2026-12-28T22:16+05:30",
   "records": [
+   {
+    "src": "Tracker B",
+    "slug": "oswal-cables",
+    "name": "Oswal Cables",
+    "segment": "MAIN",
+    "exchange": null,
+    "open": "2026-12-28",
+    "close": "2026-12-30",
+    "boa": "2026-12-31",
+    "listing": "2027-01-04",
+    "price": 106.0,
+    "price_low": 100.0,
+    "size_cr": 435.0,
+    "gmp": 4.0,
+    "gmp_at": "2026-12-28T15:30",
+    "sub_total": 0.42,
+    "sub_retail": 0.56,
+    "sub_at": "2026-12-28T17:20",
+    "sub_cats": {
+     "retail": 0.56,
+     "nii": 0.41,
+     "bnii": 0.36,
+     "snii": 0.52,
+     "qib": 0.17,
+     "total": 0.42
+    },
+    "gmp_days": [
+     [
+      "2026-12-22",
+      0.0
+     ],
+     [
+      "2026-12-23",
+      0.0
+     ],
+     [
+      "2026-12-24",
+      1.75
+     ],
+     [
+      "2026-12-25",
+      5.47
+     ],
+     [
+      "2026-12-26",
+      5.47
+     ],
+     [
+      "2026-12-27",
+      5.47
+     ],
+     [
+      "2026-12-28",
+      4.0
+     ]
+    ],
+    "rhp_url": "https://oswalcables.com/wp-content/uploads/2026/12/RHP.pdf",
+    "drhp_url": "https://www.bseindia.com/corporates/download/301711/IPO%20Prior/DRHPREVISED_20250930234426.pdf",
+    "lot_raw": 141.0,
+    "sector": "Electrical Cables and Conductors",
+    "quota": {
+     "qib": 50.0,
+     "nii": 15.0,
+     "retail": 35.0
+    },
+    "fresh_cr": 300.0,
+    "ofs_cr": 135.0,
+    "registrar": "MUFG Intime India Private Limited",
+    "lead_manager": "Pantomath Capital Advisors Private Limited",
+    "live": true
+   },
    {
     "src": "Tracker B",
     "slug": "transline-technologies",
@@ -79,77 +150,6 @@
     "ofs_cr": 429.07,
     "registrar": "Bigshare Services Private Limited",
     "lead_manager": "Motilal Oswal Investment Advisors Limited",
-    "live": true
-   },
-   {
-    "src": "Tracker B",
-    "slug": "oswal-cables",
-    "name": "Oswal Cables",
-    "segment": "MAIN",
-    "exchange": null,
-    "open": "2026-12-28",
-    "close": "2026-12-30",
-    "boa": "2026-12-31",
-    "listing": "2027-01-04",
-    "price": 106.0,
-    "price_low": 100.0,
-    "size_cr": 435.0,
-    "gmp": 4.0,
-    "gmp_at": "2026-12-28T15:30",
-    "sub_total": 0.42,
-    "sub_retail": 0.56,
-    "sub_at": "2026-12-28T17:20",
-    "sub_cats": {
-     "retail": 0.56,
-     "nii": 0.41,
-     "bnii": 0.36,
-     "snii": 0.52,
-     "qib": 0.17,
-     "total": 0.42
-    },
-    "gmp_days": [
-     [
-      "2026-12-22",
-      0.0
-     ],
-     [
-      "2026-12-23",
-      0.0
-     ],
-     [
-      "2026-12-24",
-      1.75
-     ],
-     [
-      "2026-12-25",
-      5.47
-     ],
-     [
-      "2026-12-26",
-      5.47
-     ],
-     [
-      "2026-12-27",
-      5.47
-     ],
-     [
-      "2026-12-28",
-      4.0
-     ]
-    ],
-    "rhp_url": "https://oswalcables.com/wp-content/uploads/2026/12/RHP.pdf",
-    "drhp_url": "https://www.bseindia.com/corporates/download/301711/IPO%20Prior/DRHPREVISED_20250930234426.pdf",
-    "lot_raw": 141.0,
-    "sector": "Electrical Cables and Conductors",
-    "quota": {
-     "qib": 50.0,
-     "nii": 15.0,
-     "retail": 35.0
-    },
-    "fresh_cr": 300.0,
-    "ofs_cr": 135.0,
-    "registrar": "MUFG Intime India Private Limited",
-    "lead_manager": "Pantomath Capital Advisors Private Limited",
     "live": true
    },
    {
@@ -818,7 +818,7 @@
   ]
  },
  "c": {
-  "fetched_at": "2026-12-28T22:01+05:30",
+  "fetched_at": "2026-12-28T22:16+05:30",
   "records": [
    {
     "src": "Tracker C",
@@ -1703,7 +1703,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-28T22:01+05:30",
+  "fetched_at": "2026-12-28T22:16+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1804,17 +1804,17 @@
     "live": true,
     "detail": {
      "sub": {
-      "total": 0.65,
-      "qib": 7.82,
+      "employee": 0.33,
       "nii": 1.66,
+      "qib": 7.82,
       "retail": 0.12,
-      "employee": 0.33
+      "total": 0.65
      },
      "sub_at": "2026-12-28T11:41",
      "uses": [
       {
-       "use": "Debt",
-       "cr": 70.0
+       "cr": 70.0,
+       "use": "Debt"
       }
      ]
     }
@@ -1916,19 +1916,19 @@
     "live": true,
     "detail": {
      "sub": {
-      "total": 1.29,
+      "nii": 0.81,
       "qib": 1.69,
-      "nii": 0.81
+      "total": 1.29
      },
      "sub_at": "2026-12-22T17:12",
      "uses": [
       {
-       "use": "Acquisition",
-       "cr": 297.6
+       "cr": 297.6,
+       "use": "Acquisition"
       },
       {
-       "use": "Acquisition",
-       "cr": 84.2
+       "cr": 84.2,
+       "use": "Acquisition"
       }
      ]
     }
@@ -1956,42 +1956,42 @@
     "detail_url": "https://ipoindex.in/ipo/maharaja-polyfab-sme-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 1.32,
-      "nii": 0.8,
-      "retail": 1.83
-     },
-     "sub_at": "2026-12-24T17:22",
      "reservation": {
+      "market_maker": {
+       "pct": 9.63,
+       "shares": 544000
+      },
       "nii": {
-       "shares": 2547200,
-       "pct": 45.07
+       "pct": 45.07,
+       "shares": 2547200
       },
       "retail": {
-       "shares": 2560000,
-       "pct": 45.3
-      },
-      "market_maker": {
-       "shares": 544000,
-       "pct": 9.63
+       "pct": 45.3,
+       "shares": 2560000
       }
      },
+     "sub": {
+      "nii": 0.8,
+      "retail": 1.83,
+      "total": 1.32
+     },
+     "sub_at": "2026-12-24T17:22",
      "uses": [
       {
-       "use": "Expansion",
-       "cr": 22.04
+       "cr": 22.04,
+       "use": "Expansion"
       },
       {
-       "use": "Repayment",
-       "cr": 6.5
+       "cr": 6.5,
+       "use": "Repayment"
       },
       {
-       "use": "Expenses",
-       "cr": 5.77
+       "cr": 5.77,
+       "use": "Expenses"
       },
       {
-       "use": "Other",
-       "cr": 4.86
+       "cr": 4.86,
+       "use": "Other"
       }
      ]
     }
@@ -2019,51 +2019,51 @@
     "detail_url": "https://ipoindex.in/ipo/krishna-buildspace-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 6.52,
-      "qib": 1.9,
-      "nii": 10.03,
-      "retail": 7.65
-     },
-     "sub_at": "2026-12-24T17:21",
      "reservation": {
-      "qib": {
-       "shares": 4950000,
-       "pct": 50.0
-      },
       "anchor": {
-       "shares": 2970000,
-       "pct": 30.0
-      },
-      "qib_ex_anchor": {
-       "shares": 1980000,
-       "pct": 20.0
-      },
-      "nii": {
-       "shares": 1485000,
-       "pct": 15.0
+       "pct": 30.0,
+       "shares": 2970000
       },
       "bnii": {
-       "shares": 990000,
-       "pct": 10.0
+       "pct": 10.0,
+       "shares": 990000
       },
-      "snii": {
-       "shares": 495000,
-       "pct": 5.0
+      "nii": {
+       "pct": 15.0,
+       "shares": 1485000
+      },
+      "qib": {
+       "pct": 50.0,
+       "shares": 4950000
+      },
+      "qib_ex_anchor": {
+       "pct": 20.0,
+       "shares": 1980000
       },
       "retail": {
-       "shares": 3465000,
-       "pct": 35.0
+       "pct": 35.0,
+       "shares": 3465000
+      },
+      "snii": {
+       "pct": 5.0,
+       "shares": 495000
       }
      },
+     "sub": {
+      "nii": 10.03,
+      "qib": 1.9,
+      "retail": 7.65,
+      "total": 6.52
+     },
+     "sub_at": "2026-12-24T17:21",
      "uses": [
       {
-       "use": "Working",
-       "cr": 80.0
+       "cr": 80.0,
+       "use": "Working"
       },
       {
-       "use": "Machinery",
-       "cr": 5.17
+       "cr": 5.17,
+       "use": "Machinery"
       }
      ]
     }
