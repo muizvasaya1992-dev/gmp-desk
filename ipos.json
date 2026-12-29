@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:45+05:30",
+  "generated_at": "2026-12-29T16:01+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-29T15:45+05:30",
+    "nse_ok_at": "2026-12-29T16:01+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -7404,14 +7404,14 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 3,
-          "at": "2026-12-14T09:11"
-        },
-        {
           "source": "Tracker C",
           "gmp": 3,
           "at": "2026-12-14T09:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 3,
+          "at": "2026-12-14T09:11"
         }
       ],
       "gmp_history": [
@@ -7546,14 +7546,14 @@
       "lot_basis": "tracker",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 1,
-          "at": "2026-12-13T00:01"
-        },
-        {
           "source": "Tracker C",
           "gmp": 1,
           "at": "2026-12-14T09:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 1,
+          "at": "2026-12-13T00:01"
         }
       ],
       "gmp_history": [
@@ -10468,14 +10468,14 @@
       "updated_on": "2026-12-11T23:31+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": -3,
-          "at": "2026-12-16T09:11"
-        },
-        {
           "source": "Tracker C",
           "gmp": -3,
           "at": "2026-12-16T09:02"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": -3,
+          "at": "2026-12-16T09:11"
         },
         {
           "source": "Tracker D",
@@ -19750,7 +19750,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-29T15:45"
+        "at": "2026-12-29T16:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -22829,7 +22829,7 @@
         {
           "source": "Tracker D",
           "gmp": 0.5,
-          "at": "2026-12-29T13:00"
+          "at": "2026-12-29T16:01"
         }
       ],
       "gmp_history": [
@@ -22887,7 +22887,7 @@
       "gmp_high": 26.1,
       "exchange": "SME",
       "gmp": 0.5,
-      "gmp_asof": "2026-12-29T13:00",
+      "gmp_asof": "2026-12-29T16:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 0.51,
       "gmp_spread": {
@@ -23785,7 +23785,7 @@
         {
           "source": "Tracker D",
           "gmp": 2,
-          "at": "2026-12-29T13:00"
+          "at": "2026-12-29T16:01"
         },
         {
           "source": "Tracker B",
@@ -23840,7 +23840,7 @@
       "gmp_high": 11,
       "exchange": "SME",
       "gmp": 2,
-      "gmp_asof": "2026-12-29T13:00",
+      "gmp_asof": "2026-12-29T16:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 1.47,
       "gmp_spread": {
@@ -23896,14 +23896,14 @@
       "segment": "SME",
       "sub": {
         "qib": 0.78,
-        "nii": 8.14,
-        "bnii": 10.3,
-        "snii": 3.82,
-        "retail": 2.03,
-        "total": 2.98
+        "nii": 8.27,
+        "bnii": 10.44,
+        "snii": 3.94,
+        "retail": 2.07,
+        "total": 3.03
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-29T15:42",
+      "sub_asof": "2026-12-29T15:57",
       "registrar": "Bigshare Services Private Limited",
       "lead_managers": [
         "Motilal Oswal Investment Advisors Limited"
@@ -24371,12 +24371,21 @@
           "snii": 3.82,
           "retail": 2.03,
           "total": 2.98
+        },
+        {
+          "at": "2026-12-29T16:01+05:30",
+          "qib": 0.78,
+          "nii": 8.27,
+          "bnii": 10.44,
+          "snii": 3.94,
+          "retail": 2.07,
+          "total": 3.03
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 11334050.0,
-      "updated_on": "2026-12-29T15:45+05:30",
+      "updated_on": "2026-12-29T16:01+05:30",
       "drhp_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/transline-technologies-limited_96056.html",
       "sector": "IT Solutions / Security and Surveillance",
       "issue_split": {
@@ -24537,13 +24546,13 @@
       "price": 81,
       "segment": "SME",
       "sub": {
-        "retail": 211.61,
+        "retail": 209.27,
         "nii": 1.0,
         "qib": 0.01,
-        "total": 159.59
+        "total": 158.06
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-29T15:40",
+      "sub_asof": "2026-12-29T15:55",
       "registrar": "Integrated Registry Management Services Private Limited",
       "lead_managers": [
         "GYR Capital Advisors Private Limited"
@@ -24568,7 +24577,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 1865600.0,
-      "updated_on": "2026-12-29T15:45+05:30",
+      "updated_on": "2026-12-29T16:01+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/emerge/corporates/content/AD_IPO_7799_30092026011058.zip",
       "reservation": {
         "qib": 47.23,
@@ -24631,8 +24640,8 @@
       "gmp_sources": [
         {
           "source": "Tracker D",
-          "gmp": 50,
-          "at": "2026-12-29T13:45"
+          "gmp": 46,
+          "at": "2026-12-29T16:01"
         },
         {
           "source": "Tracker B",
@@ -24671,27 +24680,27 @@
         },
         {
           "date": "2026-12-29",
-          "gmp": 50
+          "gmp": 46
         }
       ],
       "history_source": "Tracker D",
       "gmp_low": 20,
       "gmp_high": 50,
       "exchange": "SME",
-      "gmp": 45,
-      "gmp_asof": "2026-12-29T15:30",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 55.56,
+      "gmp": 46,
+      "gmp_asof": "2026-12-29T16:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 56.79,
       "gmp_spread": {
         "min": 45,
-        "max": 50,
-        "diff": 5,
+        "max": 46,
+        "diff": 1,
         "n": 2,
-        "diff_pct_of_price": 6.17
+        "diff_pct_of_price": 1.23
       },
       "gmp_trend": {
         "dir": "rising",
-        "change": 25,
+        "change": 21,
         "days": 3,
         "since": "2026-12-27"
       },
@@ -24723,15 +24732,15 @@
       "segment": "SME",
       "sub": {
         "qib": 15.74,
-        "nii": 12.53,
-        "bnii": 17.47,
-        "snii": 2.65,
-        "retail": 2.0,
-        "employee": 3.62,
-        "total": 5.19
+        "nii": 12.67,
+        "bnii": 17.65,
+        "snii": 2.71,
+        "retail": 2.04,
+        "employee": 3.67,
+        "total": 5.25
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-29T15:42",
+      "sub_asof": "2026-12-29T15:57",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Choice Capital Advisors Private Limited"
@@ -25260,12 +25269,22 @@
           "retail": 2.0,
           "employee": 3.62,
           "total": 5.19
+        },
+        {
+          "at": "2026-12-29T16:01+05:30",
+          "qib": 15.74,
+          "nii": 12.67,
+          "bnii": 17.65,
+          "snii": 2.71,
+          "retail": 2.04,
+          "employee": 3.67,
+          "total": 5.25
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 26400000.0,
-      "updated_on": "2026-12-29T15:45+05:30",
+      "updated_on": "2026-12-29T16:01+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_11092025222348_SFIL_DRHP_11092025.pdf",
       "sector": "Rice Processing and Exports",
       "issue_split": {
@@ -25273,10 +25292,36 @@
         "ofs_cr": 29.64
       },
       "tracker_rating": 2,
+      "reservation_detail": {
+        "qib": {
+          "shares": 263000,
+          "pct": 1.0
+        },
+        "nii": {
+          "shares": 7627000,
+          "pct": 28.89
+        },
+        "bnii": {
+          "shares": 5084667,
+          "pct": 19.26
+        },
+        "snii": {
+          "shares": 2542333,
+          "pct": 9.63
+        },
+        "retail": {
+          "shares": 18410000,
+          "pct": 69.73
+        },
+        "employee": {
+          "shares": 100000,
+          "pct": 0.38
+        }
+      },
       "uses": [
         {
-          "cr": 70.0,
-          "use": "Debt"
+          "use": "Debt",
+          "cr": 70.0
         }
       ],
       "gmp_sources": [
@@ -25333,15 +25378,15 @@
       "price": 106,
       "segment": "SME",
       "sub": {
-        "qib": 0.34,
-        "nii": 1.37,
-        "bnii": 1.12,
-        "snii": 1.87,
-        "retail": 1.53,
-        "total": 1.16
+        "qib": 0.46,
+        "nii": 1.44,
+        "bnii": 1.2,
+        "snii": 1.93,
+        "retail": 1.56,
+        "total": 1.23
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-29T15:42",
+      "sub_asof": "2026-12-29T15:57",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Pantomath Capital Advisors Private Limited"
@@ -25800,12 +25845,21 @@
           "snii": 1.87,
           "retail": 1.53,
           "total": 1.16
+        },
+        {
+          "at": "2026-12-29T16:01+05:30",
+          "qib": 0.46,
+          "nii": 1.44,
+          "bnii": 1.2,
+          "snii": 1.93,
+          "retail": 1.56,
+          "total": 1.23
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 29685953.0,
-      "updated_on": "2026-12-29T15:45+05:30",
+      "updated_on": "2026-12-29T16:01+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/301711/IPO%20Prior/DRHPREVISED_20250930234426.pdf",
       "sector": "Electrical Cables and Conductors",
       "issue_split": {
@@ -26202,7 +26256,7 @@
       "sub_asof": "2026-12-25T13:38",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-29T15:45"
+        "at": "2026-12-29T16:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -26358,7 +26412,7 @@
       "sub_asof": "2026-12-23T17:21",
       "gmp_watch": {
         "sources": 3,
-        "at": "2026-12-29T15:45"
+        "at": "2026-12-29T16:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
