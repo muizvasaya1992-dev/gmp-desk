@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T23:46+05:30",
+  "generated_at": "2026-12-30T00:01+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-29T23:46+05:30",
+    "nse_ok_at": "2026-12-30T00:01+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -3665,27 +3665,11 @@
       "shares_offered": 18909900.0,
       "updated_on": "2026-12-04T19:15+05:30",
       "bse_ipo_no": "8102",
-      "gmp_sources": [
-        {
-          "source": "Tracker C",
-          "gmp": 12.75,
-          "at": "2026-12-09T09:37"
-        }
-      ],
-      "gmp_history": [
-        {
-          "date": "2026-12-09",
-          "gmp": 12.75
-        }
-      ],
-      "history_source": "Tracker C",
-      "gmp_low": 12.75,
-      "gmp_high": 12.75,
+      "gmp_sources": [],
+      "gmp_history": [],
       "exchange": "SME",
-      "gmp": 12.75,
-      "gmp_asof": "2026-12-09T09:37",
-      "gmp_source_latest": "Tracker C",
-      "gmp_pct": 19.62,
+      "gmp": null,
+      "gmp_pct": null,
       "status": "closed",
       "unconfirmed": false
     },
@@ -7306,21 +7290,17 @@
       "bse_ipo_no": "8117",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 0.5,
-          "at": "2026-12-14T09:11"
-        },
-        {
           "source": "Tracker C",
           "gmp": 0.5,
           "at": "2026-12-14T09:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 0.5,
+          "at": "2026-12-14T09:11"
         }
       ],
       "gmp_history": [
-        {
-          "date": "2026-12-12",
-          "gmp": 0.5
-        },
         {
           "date": "2026-12-13",
           "gmp": 0.5
@@ -7330,7 +7310,7 @@
           "gmp": 0.5
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker C",
       "gmp_low": 0.5,
       "gmp_high": 0.5,
       "exchange": "SME",
@@ -7348,8 +7328,8 @@
       "gmp_trend": {
         "dir": "steady",
         "change": 0.0,
-        "days": 3,
-        "since": "2026-12-12"
+        "days": 2,
+        "since": "2026-12-13"
       },
       "status": "closed",
       "unconfirmed": false
@@ -8533,21 +8513,17 @@
       "updated_on": "2026-12-10T22:31+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 26,
-          "at": "2026-12-15T15:11"
-        },
-        {
           "source": "Tracker C",
           "gmp": 26,
           "at": "2026-12-15T09:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 26,
+          "at": "2026-12-15T15:11"
         }
       ],
       "gmp_history": [
-        {
-          "date": "2026-12-12",
-          "gmp": 24
-        },
         {
           "date": "2026-12-13",
           "gmp": 24
@@ -9094,21 +9070,17 @@
       "updated_on": "2026-12-10T22:31+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 6,
-          "at": "2026-12-15T15:11"
-        },
-        {
           "source": "Tracker C",
           "gmp": 6,
           "at": "2026-12-15T09:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 6,
+          "at": "2026-12-15T15:11"
         }
       ],
       "gmp_history": [
-        {
-          "date": "2026-12-12",
-          "gmp": 1.25
-        },
         {
           "date": "2026-12-13",
           "gmp": 4.25
@@ -10477,11 +10449,6 @@
       "updated_on": "2026-12-11T23:31+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": -3,
-          "at": "2026-12-16T09:11"
-        },
-        {
           "source": "Tracker D",
           "gmp": 0.9,
           "at": "2026-12-14T06:15"
@@ -10490,13 +10457,14 @@
           "source": "Tracker C",
           "gmp": -3,
           "at": "2026-12-16T09:02"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": -3,
+          "at": "2026-12-16T09:11"
         }
       ],
       "gmp_history": [
-        {
-          "date": "2026-12-12",
-          "gmp": 0.75
-        },
         {
           "date": "2026-12-13",
           "gmp": 0.5
@@ -11455,10 +11423,6 @@
       ],
       "gmp_history": [
         {
-          "date": "2026-12-12",
-          "gmp": 0.55
-        },
-        {
           "date": "2026-12-13",
           "gmp": 0.5
         },
@@ -12250,11 +12214,6 @@
       "updated_on": "2026-12-14T18:15+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 1.5,
-          "at": "2026-12-16T23:56"
-        },
-        {
           "source": "Tracker D",
           "gmp": 1.75,
           "at": "2026-12-15T09:15"
@@ -12263,6 +12222,11 @@
           "source": "Tracker C",
           "gmp": 3,
           "at": "2026-12-17T06:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 1.5,
+          "at": "2026-12-16T23:56"
         }
       ],
       "gmp_history": [
@@ -13198,11 +13162,6 @@
       "updated_on": "2026-12-14T18:15+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 102,
-          "at": "2026-12-16T23:56"
-        },
-        {
           "source": "Tracker D",
           "gmp": 94,
           "at": "2026-12-15T09:15"
@@ -13211,6 +13170,11 @@
           "source": "Tracker C",
           "gmp": 114,
           "at": "2026-12-17T06:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 102,
+          "at": "2026-12-16T23:56"
         }
       ],
       "gmp_history": [
@@ -19799,7 +19763,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-29T23:46"
+        "at": "2026-12-30T00:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -20980,7 +20944,7 @@
         {
           "source": "Tracker D",
           "gmp": 3,
-          "at": "2026-12-29T21:46"
+          "at": "2026-12-30T00:01"
         },
         {
           "source": "Tracker B",
@@ -21024,6 +20988,10 @@
         {
           "date": "2026-12-29",
           "gmp": 3
+        },
+        {
+          "date": "2026-12-30",
+          "gmp": 3
         }
       ],
       "history_source": "Tracker D",
@@ -21031,7 +20999,7 @@
       "gmp_high": 23,
       "exchange": "SME",
       "gmp": 3,
-      "gmp_asof": "2026-12-29T21:46",
+      "gmp_asof": "2026-12-30T00:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 2.78,
       "gmp_spread": {
@@ -21045,7 +21013,7 @@
         "dir": "falling",
         "change": -15,
         "days": 3,
-        "since": "2026-12-27"
+        "since": "2026-12-28"
       },
       "status": "listed",
       "unconfirmed": false
@@ -21905,7 +21873,7 @@
         {
           "source": "Tracker D",
           "gmp": 8,
-          "at": "2026-12-29T22:31"
+          "at": "2026-12-30T00:01"
         }
       ],
       "gmp_history": [
@@ -21958,10 +21926,10 @@
       "gmp_low": 4,
       "gmp_high": 16,
       "exchange": "SME",
-      "gmp": 11,
-      "gmp_asof": "2026-12-29T23:00",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 7.75,
+      "gmp": 8,
+      "gmp_asof": "2026-12-30T00:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 5.63,
       "gmp_spread": {
         "min": 8,
         "max": 11,
@@ -21975,27 +21943,7 @@
         "days": 3,
         "since": "2026-12-26"
       },
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-24",
-          "source": "Economic Times",
-          "title": "Supreet Chemicals and Krishna Buildspace IPOs Day 3: Check subscription status and other key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-and-krishna-buildspace-ipos-day-3-check-subscription-status-and-other-key-details/articleshow/137012268.cms"
-        },
-        {
-          "date": "2026-12-23",
-          "source": "Economic Times",
-          "title": "Supreet Chemicals and Krishna Buildspace IPOs Day 2: Check subscription status and other key details about the issues",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-and-krishna-buildspace-ipos-day-2-check-subscription-status-and-other-key-details-about-the-issues/articleshow/136980057.cms"
-        },
-        {
-          "date": "2026-12-22",
-          "source": "Economic Times",
-          "title": "Supreet Chemicals IPO booked 76% on Day 1. Should you apply for the Rs 400 cr issue? Check valuations, growth prospects and brokerage views",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-ipo-opens-today-should-you-apply-for-the-rs-400-cr-issue-check-valuations-growth-prospects-and-brokerage-views/articleshow/136937030.cms"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -22903,7 +22851,7 @@
         {
           "source": "Tracker D",
           "gmp": 0.5,
-          "at": "2026-12-29T22:01"
+          "at": "2026-12-30T00:01"
         }
       ],
       "gmp_history": [
@@ -22960,10 +22908,10 @@
       "gmp_low": 0.1,
       "gmp_high": 26.1,
       "exchange": "SME",
-      "gmp": 1.5,
-      "gmp_asof": "2026-12-29T23:00",
-      "gmp_source_latest": "Tracker B",
-      "gmp_pct": 1.53,
+      "gmp": 0.5,
+      "gmp_asof": "2026-12-30T00:01",
+      "gmp_source_latest": "Tracker D",
+      "gmp_pct": 0.51,
       "gmp_spread": {
         "min": 0.5,
         "max": 1.5,
@@ -22977,45 +22925,7 @@
         "days": 3,
         "since": "2026-12-26"
       },
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-24",
-          "source": "Economic Times",
-          "title": "Sagar Defence Engineering IPO fully booked on Day 3. Check price band, brokerage views on Rs 3,410 crore issue",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-fully-booked-on-day-3-check-price-band-brokerage-views-on-rs-3410-crore-issue/articleshow/137009698.cms"
-        },
-        {
-          "date": "2026-12-23",
-          "source": "Economic Times",
-          "title": "Sagar Defence Engineering IPO booked 21% so far on Day 2. Check price band, objectives and brokerage views",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-engineering-ipo-booked-21-so-far-on-day-2-check-price-band-objectives-and-brokerage-views/articleshow/136980731.cms"
-        },
-        {
-          "date": "2026-12-23",
-          "source": "Economic Times",
-          "title": "Sagar Defence IPO prospects are good, but valuations are stretched, says Elara. Should you subscribe?",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-ipo-prospects-are-good-but-valuations-are-stretched-says-elara-should-you-subscribe/articleshow/136977262.cms"
-        },
-        {
-          "date": "2026-12-23",
-          "source": "Economic Times",
-          "title": "Sebi probes MF managers’ play in Sagar Defence IPO",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sebi-probes-mf-managers-play-in-sagar-defence-ipo/articleshow/136966312.cms"
-        },
-        {
-          "date": "2026-12-22",
-          "source": "Economic Times",
-          "title": "Sagar Defence raises Rs 1,508 crore via anchor book; Goldman Sachs, Nippon Life India among subscribers",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/sagar-defence-raises-rs-1508-crore-via-anchor-book-goldman-sachs-nippon-life-india-among-subscribers/articleshow/136945639.cms"
-        },
-        {
-          "date": "2026-12-22",
-          "source": "Economic Times",
-          "title": "From Rs 4.5 crore to Rs 1,753 crore! ONGC’s bet set to deliver eye-popping 386x return in Sagar Defence IPO",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/from-rs-4-5-crore-to-rs-1753-crore-ongcs-bet-delivers-eye-popping-386x-return-in-sagar-defence-ipo/articleshow/136945091.cms"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -23858,7 +23768,7 @@
         {
           "source": "Tracker D",
           "gmp": 2,
-          "at": "2026-12-29T22:01"
+          "at": "2026-12-30T00:01"
         },
         {
           "source": "Tracker B",
@@ -23867,14 +23777,6 @@
         }
       ],
       "gmp_history": [
-        {
-          "date": "2026-12-19",
-          "gmp": 7
-        },
-        {
-          "date": "2026-12-20",
-          "gmp": 7
-        },
         {
           "date": "2026-12-21",
           "gmp": 7
@@ -23885,35 +23787,43 @@
         },
         {
           "date": "2026-12-23",
-          "gmp": 4.75
+          "gmp": 11
         },
         {
           "date": "2026-12-24",
-          "gmp": 3
+          "gmp": 10
         },
         {
           "date": "2026-12-25",
-          "gmp": 3
+          "gmp": 10
         },
         {
           "date": "2026-12-26",
-          "gmp": 3
+          "gmp": 10
+        },
+        {
+          "date": "2026-12-27",
+          "gmp": 10
         },
         {
           "date": "2026-12-28",
-          "gmp": 2
+          "gmp": 10
         },
         {
           "date": "2026-12-29",
-          "gmp": 3
+          "gmp": 2
+        },
+        {
+          "date": "2026-12-30",
+          "gmp": 2
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 2,
       "gmp_high": 11,
       "exchange": "SME",
       "gmp": 2,
-      "gmp_asof": "2026-12-29T22:01",
+      "gmp_asof": "2026-12-30T00:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 1.47,
       "gmp_spread": {
@@ -23924,32 +23834,12 @@
         "diff_pct_of_price": 0.74
       },
       "gmp_trend": {
-        "dir": "steady",
-        "change": 0,
+        "dir": "falling",
+        "change": -8,
         "days": 3,
-        "since": "2026-12-26"
+        "since": "2026-12-28"
       },
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-24",
-          "source": "Economic Times",
-          "title": "Supreet Chemicals and Krishna Buildspace IPOs Day 3: Check subscription status and other key details",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-and-krishna-buildspace-ipos-day-3-check-subscription-status-and-other-key-details/articleshow/137012268.cms"
-        },
-        {
-          "date": "2026-12-23",
-          "source": "Economic Times",
-          "title": "Supreet Chemicals and Krishna Buildspace IPOs Day 2: Check subscription status and other key details about the issues",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/supreet-chemicals-and-krishna-buildspace-ipos-day-2-check-subscription-status-and-other-key-details-about-the-issues/articleshow/136980057.cms"
-        },
-        {
-          "date": "2026-12-22",
-          "source": "Economic Times",
-          "title": "Krishna Buildspace IPO booked 53% on Day 1. From price band to key dates, all you need to know about the Rs 135 crore issue",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/krishna-buildspace-ipo-opens-today-from-price-band-to-key-dates-all-you-need-to-know-about-the-rs-135-crore-issue/articleshow/136937070.cms"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -24512,7 +24402,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 11334050.0,
-      "updated_on": "2026-12-29T17:15+05:30",
+      "updated_on": "2026-12-30T00:01+05:30",
       "drhp_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/transline-technologies-limited_96056.html",
       "sector": "IT Solutions / Security and Surveillance",
       "issue_split": {
@@ -24554,7 +24444,7 @@
         {
           "source": "Tracker D",
           "gmp": 5,
-          "at": "2026-12-29T23:46"
+          "at": "2026-12-30T00:01"
         },
         {
           "source": "Tracker B",
@@ -24564,48 +24454,48 @@
       ],
       "gmp_history": [
         {
-          "date": "2026-12-21",
-          "gmp": 18
-        },
-        {
           "date": "2026-12-22",
           "gmp": 18
         },
         {
           "date": "2026-12-23",
-          "gmp": 18
+          "gmp": 19
         },
         {
           "date": "2026-12-24",
-          "gmp": 16
+          "gmp": 19
         },
         {
           "date": "2026-12-25",
-          "gmp": 16
+          "gmp": 14
         },
         {
           "date": "2026-12-26",
-          "gmp": 14.5
+          "gmp": 14
         },
         {
           "date": "2026-12-27",
-          "gmp": 14.25
+          "gmp": 14
         },
         {
           "date": "2026-12-28",
-          "gmp": 5
+          "gmp": 11
         },
         {
           "date": "2026-12-29",
-          "gmp": 2.75
+          "gmp": 5
+        },
+        {
+          "date": "2026-12-30",
+          "gmp": 5
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 2.75,
       "gmp_high": 19,
       "exchange": "SME",
       "gmp": 5,
-      "gmp_asof": "2026-12-29T23:46",
+      "gmp_asof": "2026-12-30T00:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 1.89,
       "gmp_spread": {
@@ -24617,11 +24507,11 @@
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -11.5,
+        "change": -6,
         "days": 3,
-        "since": "2026-12-27"
+        "since": "2026-12-28"
       },
-      "status": "open",
+      "status": "closing_today",
       "news": [
         {
           "date": "2026-12-29",
@@ -24691,7 +24581,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 1865600.0,
-      "updated_on": "2026-12-29T17:15+05:30",
+      "updated_on": "2026-12-30T00:01+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/emerge/corporates/content/AD_IPO_7799_30092026011058.zip",
       "reservation": {
         "qib": 47.23,
@@ -24754,7 +24644,7 @@
         {
           "source": "Tracker D",
           "gmp": 46,
-          "at": "2026-12-29T22:01"
+          "at": "2026-12-30T00:01"
         },
         {
           "source": "Tracker B",
@@ -24794,6 +24684,10 @@
         {
           "date": "2026-12-29",
           "gmp": 46
+        },
+        {
+          "date": "2026-12-30",
+          "gmp": 46
         }
       ],
       "history_source": "Tracker D",
@@ -24801,7 +24695,7 @@
       "gmp_high": 50,
       "exchange": "SME",
       "gmp": 46,
-      "gmp_asof": "2026-12-29T22:01",
+      "gmp_asof": "2026-12-30T00:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 56.79,
       "gmp_spread": {
@@ -24812,12 +24706,12 @@
         "diff_pct_of_price": 1.23
       },
       "gmp_trend": {
-        "dir": "rising",
-        "change": 21,
+        "dir": "falling",
+        "change": -4,
         "days": 3,
-        "since": "2026-12-27"
+        "since": "2026-12-28"
       },
-      "status": "open",
+      "status": "closing_today",
       "news": [
         {
           "date": "2026-12-28",
@@ -25457,7 +25351,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 26400000.0,
-      "updated_on": "2026-12-29T17:15+05:30",
+      "updated_on": "2026-12-30T00:01+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_11092025222348_SFIL_DRHP_11092025.pdf",
       "sector": "Rice Processing and Exports",
       "issue_split": {
@@ -25517,7 +25411,7 @@
       "gmp_asof": "2026-12-28T18:00",
       "gmp_source_latest": "Tracker B",
       "gmp_pct": 5.26,
-      "status": "open",
+      "status": "closing_today",
       "news": [
         {
           "date": "2026-12-29",
@@ -26085,7 +25979,7 @@
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 29685953.0,
-      "updated_on": "2026-12-29T17:15+05:30",
+      "updated_on": "2026-12-30T00:01+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/301711/IPO%20Prior/DRHPREVISED_20250930234426.pdf",
       "sector": "Electrical Cables and Conductors",
       "issue_split": {
@@ -26137,7 +26031,7 @@
         {
           "source": "Tracker D",
           "gmp": 2,
-          "at": "2026-12-29T23:15"
+          "at": "2026-12-30T00:01"
         },
         {
           "source": "Tracker B",
@@ -26147,36 +26041,36 @@
       ],
       "gmp_history": [
         {
-          "date": "2026-12-24",
-          "gmp": 1.75
-        },
-        {
           "date": "2026-12-25",
-          "gmp": 5.47
+          "gmp": 4.94
         },
         {
           "date": "2026-12-26",
-          "gmp": 5.47
+          "gmp": 4.94
         },
         {
           "date": "2026-12-27",
-          "gmp": 5.47
+          "gmp": 4.94
         },
         {
           "date": "2026-12-28",
-          "gmp": 4
+          "gmp": 6
         },
         {
           "date": "2026-12-29",
           "gmp": 2
+        },
+        {
+          "date": "2026-12-30",
+          "gmp": 2
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 1,
       "gmp_high": 6.74,
       "exchange": "SME",
       "gmp": 2,
-      "gmp_asof": "2026-12-29T23:15",
+      "gmp_asof": "2026-12-30T00:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 1.89,
       "gmp_spread": {
@@ -26188,11 +26082,11 @@
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -3.47,
+        "change": -4,
         "days": 3,
-        "since": "2026-12-27"
+        "since": "2026-12-28"
       },
-      "status": "open",
+      "status": "closing_today",
       "news": [
         {
           "date": "2026-12-29",
@@ -26466,21 +26360,13 @@
       "sub_asof": "2026-12-25T13:38",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-29T23:46"
+        "at": "2026-12-30T00:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
       "gmp": null,
       "gmp_pct": null,
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-22",
-          "source": "Economic Times",
-          "title": "Maharaja Polyfab IPO opens for subscription. All you need to know",
-          "url": "https://economictimes.indiatimes.com/markets/ipos/fpos/maharaja-polyfab-ipo-hits-the-market-today-from-issue-size-to-minimum-investment-all-you-need-to-know/articleshow/136937244.cms"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -26601,7 +26487,7 @@
       "sub_asof": "2026-12-23T17:21",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-29T23:46"
+        "at": "2026-12-30T00:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -26657,7 +26543,7 @@
         "days": 3,
         "since": "2026-12-23"
       },
-      "status": "open",
+      "status": "closing_today",
       "unconfirmed": true
     }
   ]

@@ -1,7 +1,7 @@
 {
  "year": 2026,
  "bse_as_of": "2026-12-04T10:42+05:30",
- "nse_as_of": "2026-12-29T00:01+05:30",
+ "nse_as_of": "2026-12-30T00:01+05:30",
  "rows": [
   {
    "name": "Conceptia Technologies",
@@ -11,7 +11,7 @@
    "exchange": "SME",
    "live": true,
    "id": "conceptia",
-   "status": "open",
+   "status": "closing_today",
    "open": "2026-12-28",
    "close": "2026-12-30",
    "price": 81,
@@ -25,7 +25,7 @@
    "exchange": "SME",
    "live": true,
    "id": "transline",
-   "status": "open",
+   "status": "closing_today",
    "open": "2026-12-28",
    "close": "2026-12-30",
    "price": 265,
@@ -39,7 +39,7 @@
    "exchange": "SME",
    "live": true,
    "id": "sfil",
-   "status": "open",
+   "status": "closing_today",
    "open": "2026-12-28",
    "close": "2026-12-30",
    "price": 57,
@@ -53,7 +53,7 @@
    "exchange": "SME",
    "live": true,
    "id": "oswalcable",
-   "status": "open",
+   "status": "closing_today",
    "open": "2026-12-28",
    "close": "2026-12-30",
    "price": 106,
@@ -67,7 +67,7 @@
    "exchange": "BSE SME",
    "live": true,
    "id": "utazzo-services",
-   "status": "open",
+   "status": "closing_today",
    "open": "2026-12-28",
    "close": "2026-12-30",
    "price": 63,
@@ -110,7 +110,7 @@
    "exchange": "SME",
    "live": true,
    "id": "supreet",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-22",
    "close": "2026-12-24",
    "price": 142,
@@ -124,7 +124,7 @@
    "exchange": "SME",
    "live": true,
    "id": "sde",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-22",
    "close": "2026-12-24",
    "price": 98,
@@ -138,7 +138,7 @@
    "exchange": "SME",
    "live": true,
    "id": "kbuild",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-22",
    "close": "2026-12-24",
    "price": 136,
@@ -152,7 +152,7 @@
    "exchange": "BSE SME",
    "live": true,
    "id": "maharaja-polyfab",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-22",
    "close": "2026-12-24",
    "price": 84,
@@ -162,15 +162,15 @@
    "name": "Eco Fuel Systems (India)",
    "segment": "SME",
    "symbol": "ECOFUEL",
-   "listing": "2026-12-29",
-   "exchange": "SME",
-   "live": true,
-   "id": "ecofuel",
-   "status": "listed",
    "open": "2026-12-21",
    "close": "2026-12-23",
+   "listing": "2026-12-29",
    "price": 108,
-   "price_low": 102
+   "price_low": 102,
+   "exchange": "NSE Emerge",
+   "live": true,
+   "id": "ecofuel",
+   "status": "listed"
   },
   {
    "name": "Neptune Holidays",
@@ -6451,5 +6451,5 @@
    "status": "listed"
   }
  ],
- "generated_at": "2026-12-29T22:15+05:30"
+ "generated_at": "2026-12-30T00:01+05:30"
 }
