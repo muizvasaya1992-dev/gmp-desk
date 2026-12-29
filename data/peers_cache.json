@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-29T12:46+05:30",
+  "fetched_at": "2026-12-29T13:01+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -17,16 +17,16 @@
     "size_cr": 435.0,
     "gmp": 3.0,
     "gmp_at": "2026-12-29T12:00",
-    "sub_total": 0.87,
-    "sub_retail": 1.16,
-    "sub_at": "2026-12-29T12:45",
+    "sub_total": 0.89,
+    "sub_retail": 1.19,
+    "sub_at": "2026-12-29T12:55",
     "sub_cats": {
-     "retail": 1.16,
-     "nii": 0.95,
-     "bnii": 0.77,
-     "snii": 1.33,
+     "retail": 1.19,
+     "nii": 0.99,
+     "bnii": 0.8,
+     "snii": 1.36,
      "qib": 0.28,
-     "total": 0.87
+     "total": 0.89
     },
     "gmp_days": [
      [
@@ -92,17 +92,17 @@
     "size_cr": 150.43,
     "gmp": 0.0,
     "gmp_at": "2026-12-29T12:00",
-    "sub_total": 4.32,
-    "sub_retail": 1.4,
-    "sub_at": "2026-12-29T12:45",
+    "sub_total": 4.4,
+    "sub_retail": 1.44,
+    "sub_at": "2026-12-29T12:55",
     "sub_cats": {
-     "retail": 1.4,
-     "nii": 10.99,
-     "bnii": 15.49,
-     "snii": 1.98,
+     "retail": 1.44,
+     "nii": 11.19,
+     "bnii": 15.76,
+     "snii": 2.04,
      "qib": 15.69,
-     "employee": 2.88,
-     "total": 4.32
+     "employee": 2.95,
+     "total": 4.4
     },
     "gmp_days": [
      [
@@ -169,16 +169,16 @@
     "size_cr": 429.07,
     "gmp": 4.0,
     "gmp_at": "2026-12-29T12:30",
-    "sub_total": 2.44,
-    "sub_retail": 1.5,
-    "sub_at": "2026-12-29T12:45",
+    "sub_total": 2.48,
+    "sub_retail": 1.54,
+    "sub_at": "2026-12-29T12:55",
     "sub_cats": {
-     "retail": 1.5,
-     "nii": 6.98,
-     "bnii": 9.11,
-     "snii": 2.73,
+     "retail": 1.54,
+     "nii": 7.09,
+     "bnii": 9.23,
+     "snii": 2.82,
      "qib": 0.66,
-     "total": 2.44
+     "total": 2.48
     },
     "gmp_days": [
      [
@@ -609,14 +609,14 @@
     "size_cr": 21.07,
     "gmp": 47.5,
     "gmp_at": "2026-12-29T12:00",
-    "sub_total": 39.21,
-    "sub_retail": 53.62,
-    "sub_at": "2026-12-29T12:45",
+    "sub_total": 78.73,
+    "sub_retail": 102.83,
+    "sub_at": "2026-12-29T12:55",
     "sub_cats": {
-     "retail": 53.62,
+     "retail": 102.83,
      "nii": 1.0,
      "qib": 0.01,
-     "total": 39.21
+     "total": 78.73
     },
     "gmp_days": [
      [
@@ -1747,7 +1747,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-29T12:46+05:30",
+  "fetched_at": "2026-12-29T13:01+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1764,7 +1764,7 @@
     "size_cr": 21.07,
     "gmp": 50.0,
     "gmp_at": null,
-    "sub_total": 104.7,
+    "sub_total": 114.62,
     "sub_retail": null,
     "sub_at": null,
     "lot": 3200.0,
@@ -1839,7 +1839,7 @@
     "size_cr": 150.43,
     "gmp": 0.0,
     "gmp_at": null,
-    "sub_total": 4.3,
+    "sub_total": 4.44,
     "sub_retail": null,
     "sub_at": null,
     "lot": 260.0,
@@ -1878,7 +1878,7 @@
     "size_cr": 429.07,
     "gmp": 5.0,
     "gmp_at": null,
-    "sub_total": 2.42,
+    "sub_total": 2.49,
     "sub_retail": null,
     "sub_at": null,
     "lot": 56.0,
@@ -1910,7 +1910,7 @@
     "size_cr": 435.0,
     "gmp": 3.0,
     "gmp_at": null,
-    "sub_total": 0.78,
+    "sub_total": 0.81,
     "sub_retail": null,
     "sub_at": null,
     "lot": 141.0,
@@ -1919,19 +1919,50 @@
     "live": true,
     "detail": {
      "sub": {
-      "nii": 0.12,
-      "retail": 0.25,
-      "total": 0.13
+      "total": 0.81,
+      "qib": 0.19,
+      "nii": 1.04,
+      "retail": 1.25
      },
-     "sub_at": "2026-12-28T11:41",
+     "sub_at": "2026-12-29T13:00",
+     "reservation": {
+      "qib": {
+       "shares": 24622730,
+       "pct": 54.55
+      },
+      "anchor": {
+       "shares": 12311365,
+       "pct": 27.27
+      },
+      "qib_ex_anchor": {
+       "shares": 12311365,
+       "pct": 27.27
+      },
+      "nii": {
+       "shares": 6155682,
+       "pct": 13.64
+      },
+      "bnii": {
+       "shares": 4103788,
+       "pct": 9.09
+      },
+      "snii": {
+       "shares": 2051894,
+       "pct": 4.55
+      },
+      "retail": {
+       "shares": 14363260,
+       "pct": 31.82
+      }
+     },
      "uses": [
       {
-       "cr": 178.74,
-       "use": "Expense"
+       "use": "Expense",
+       "cr": 178.74
       },
       {
-       "cr": 48.0,
-       "use": "Debt"
+       "use": "Debt",
+       "cr": 48.0
       }
      ]
     }
