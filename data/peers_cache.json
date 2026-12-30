@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2026-12-30T07:01+05:30",
+  "fetched_at": "2026-12-30T07:16+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -1747,7 +1747,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2026-12-30T07:01+05:30",
+  "fetched_at": "2026-12-30T07:16+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1975,51 +1975,51 @@
     "detail_url": "https://ipoindex.in/ipo/oswal-cables-limited-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 1.23,
-      "qib": 0.31,
-      "nii": 1.83,
-      "retail": 1.76
-     },
-     "sub_at": "2026-12-29T18:15",
      "reservation": {
-      "qib": {
-       "shares": 24622730,
-       "pct": 54.55
-      },
       "anchor": {
-       "shares": 12311365,
-       "pct": 27.27
-      },
-      "qib_ex_anchor": {
-       "shares": 12311365,
-       "pct": 27.27
-      },
-      "nii": {
-       "shares": 6155682,
-       "pct": 13.64
+       "pct": 27.27,
+       "shares": 12311365
       },
       "bnii": {
-       "shares": 4103788,
-       "pct": 9.09
+       "pct": 9.09,
+       "shares": 4103788
       },
-      "snii": {
-       "shares": 2051894,
-       "pct": 4.55
+      "nii": {
+       "pct": 13.64,
+       "shares": 6155682
+      },
+      "qib": {
+       "pct": 54.55,
+       "shares": 24622730
+      },
+      "qib_ex_anchor": {
+       "pct": 27.27,
+       "shares": 12311365
       },
       "retail": {
-       "shares": 14363260,
-       "pct": 31.82
+       "pct": 31.82,
+       "shares": 14363260
+      },
+      "snii": {
+       "pct": 4.55,
+       "shares": 2051894
       }
      },
+     "sub": {
+      "nii": 1.83,
+      "qib": 0.31,
+      "retail": 1.76,
+      "total": 1.23
+     },
+     "sub_at": "2026-12-29T18:15",
      "uses": [
       {
-       "use": "Expense",
-       "cr": 178.74
+       "cr": 178.74,
+       "use": "Expense"
       },
       {
-       "use": "Debt",
-       "cr": 48.0
+       "cr": 48.0,
+       "use": "Debt"
       }
      ]
     }
