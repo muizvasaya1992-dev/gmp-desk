@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:15+05:30",
+  "generated_at": "2026-12-30T15:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-30T15:15+05:30",
+    "nse_ok_at": "2026-12-30T15:31+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -19761,7 +19761,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-30T15:15"
+        "at": "2026-12-30T15:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -23856,15 +23856,15 @@
       "price": 265,
       "segment": "SME",
       "sub": {
-        "qib": 1.23,
-        "nii": 30.74,
-        "bnii": 36.18,
-        "snii": 19.86,
-        "retail": 6.1,
-        "total": 9.99
+        "qib": 1.42,
+        "nii": 34.25,
+        "bnii": 40.42,
+        "snii": 21.9,
+        "retail": 6.41,
+        "total": 10.95
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-30T15:12",
+      "sub_asof": "2026-12-30T15:27",
       "registrar": "Bigshare Services Private Limited",
       "lead_managers": [
         "Motilal Oswal Investment Advisors Limited"
@@ -24584,12 +24584,21 @@
           "snii": 19.86,
           "retail": 6.1,
           "total": 9.99
+        },
+        {
+          "at": "2026-12-30T15:31+05:30",
+          "qib": 1.42,
+          "nii": 34.25,
+          "bnii": 40.42,
+          "snii": 21.9,
+          "retail": 6.41,
+          "total": 10.95
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 11334050.0,
-      "updated_on": "2026-12-30T15:15+05:30",
+      "updated_on": "2026-12-30T15:31+05:30",
       "drhp_url": "https://www.sebi.gov.in/filings/public-issues/aug-2025/transline-technologies-limited_96056.html",
       "sector": "IT Solutions / Security and Surveillance",
       "issue_split": {
@@ -24597,33 +24606,33 @@
         "ofs_cr": 429.07
       },
       "reservation_detail": {
-        "anchor": {
-          "pct": 30.0,
-          "shares": 4857450
-        },
-        "bnii": {
-          "pct": 10.0,
-          "shares": 1619150
-        },
-        "nii": {
-          "pct": 15.0,
-          "shares": 2428725
-        },
         "qib": {
-          "pct": 50.0,
-          "shares": 8095750
+          "shares": 8095750,
+          "pct": 50.0
+        },
+        "anchor": {
+          "shares": 4857450,
+          "pct": 30.0
         },
         "qib_ex_anchor": {
-          "pct": 20.0,
-          "shares": 3238300
+          "shares": 3238300,
+          "pct": 20.0
         },
-        "retail": {
-          "pct": 35.0,
-          "shares": 5667025
+        "nii": {
+          "shares": 2428725,
+          "pct": 15.0
+        },
+        "bnii": {
+          "shares": 1619150,
+          "pct": 10.0
         },
         "snii": {
-          "pct": 5.0,
-          "shares": 809575
+          "shares": 809575,
+          "pct": 5.0
+        },
+        "retail": {
+          "shares": 5667025,
+          "pct": 35.0
         }
       },
       "anchor_shares": 4857450,
@@ -24747,13 +24756,12 @@
       "price": 81,
       "segment": "SME",
       "sub": {
-        "retail": 598.72,
-        "nii": 1.0,
-        "qib": 30.95,
-        "total": 508.25
+        "total": 974.56,
+        "qib": 195.28,
+        "retail": 997.9
       },
-      "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-30T15:10",
+      "sub_basis": "Tracker D",
+      "sub_asof": "2026-12-30T15:31",
       "registrar": "Integrated Registry Management Services Private Limited",
       "lead_managers": [
         "GYR Capital Advisors Private Limited"
@@ -24778,7 +24786,7 @@
       "series": "SME",
       "nse_status": "Active",
       "shares_offered": 1865600.0,
-      "updated_on": "2026-12-30T15:15+05:30",
+      "updated_on": "2026-12-30T15:31+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/emerge/corporates/content/AD_IPO_7799_30092026011058.zip",
       "reservation": {
         "qib": 47.23,
@@ -24792,48 +24800,48 @@
         "ofs_cr": 0.0
       },
       "reservation_detail": {
-        "anchor": {
-          "pct": 28.29,
-          "shares": 736000
-        },
-        "bnii": {
-          "pct": 9.59,
-          "shares": 249600
-        },
-        "market_maker": {
-          "pct": 5.04,
-          "shares": 131200
-        },
-        "nii": {
-          "pct": 14.39,
-          "shares": 374400
-        },
         "qib": {
-          "pct": 47.23,
-          "shares": 1228800
+          "shares": 1228800,
+          "pct": 47.23
+        },
+        "anchor": {
+          "shares": 736000,
+          "pct": 28.29
         },
         "qib_ex_anchor": {
-          "pct": 18.94,
-          "shares": 492800
+          "shares": 492800,
+          "pct": 18.94
         },
-        "retail": {
-          "pct": 33.33,
-          "shares": 867200
+        "nii": {
+          "shares": 374400,
+          "pct": 14.39
+        },
+        "bnii": {
+          "shares": 249600,
+          "pct": 9.59
         },
         "snii": {
-          "pct": 4.8,
-          "shares": 124800
+          "shares": 124800,
+          "pct": 4.8
+        },
+        "retail": {
+          "shares": 867200,
+          "pct": 33.33
+        },
+        "market_maker": {
+          "shares": 131200,
+          "pct": 5.04
         }
       },
       "anchor_shares": 736000,
       "uses": [
         {
-          "cr": 9.9,
-          "use": "Capital"
+          "use": "Capital",
+          "cr": 9.9
         },
         {
-          "cr": 6.5,
-          "use": "Borrowings"
+          "use": "Borrowings",
+          "cr": 6.5
         }
       ],
       "lot_basis": "tracker",
@@ -24935,16 +24943,16 @@
       "price": 57,
       "segment": "SME",
       "sub": {
-        "qib": 18.97,
-        "nii": 22.78,
-        "bnii": 28.14,
-        "snii": 12.07,
-        "retail": 5.96,
-        "employee": 8.05,
-        "total": 10.96
+        "qib": 19.53,
+        "nii": 23.52,
+        "bnii": 28.91,
+        "snii": 12.76,
+        "retail": 6.21,
+        "employee": 8.31,
+        "total": 11.35
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-30T15:12",
+      "sub_asof": "2026-12-30T15:27",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Choice Capital Advisors Private Limited"
@@ -25753,12 +25761,22 @@
           "retail": 5.96,
           "employee": 8.05,
           "total": 10.96
+        },
+        {
+          "at": "2026-12-30T15:31+05:30",
+          "qib": 19.53,
+          "nii": 23.52,
+          "bnii": 28.91,
+          "snii": 12.76,
+          "retail": 6.21,
+          "employee": 8.31,
+          "total": 11.35
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 26400000.0,
-      "updated_on": "2026-12-30T15:15+05:30",
+      "updated_on": "2026-12-30T15:31+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/corporate/Registration_11092025222348_SFIL_DRHP_11092025.pdf",
       "sector": "Rice Processing and Exports",
       "issue_split": {
@@ -25851,15 +25869,15 @@
       "price": 106,
       "segment": "SME",
       "sub": {
-        "qib": 0.89,
-        "nii": 10.68,
-        "bnii": 10.74,
-        "snii": 10.56,
-        "retail": 3.98,
-        "total": 4.56
+        "qib": 1.1,
+        "nii": 12.67,
+        "bnii": 13.1,
+        "snii": 11.81,
+        "retail": 4.16,
+        "total": 5.14
       },
       "sub_basis": "NSE+BSE",
-      "sub_asof": "2026-12-30T15:12",
+      "sub_asof": "2026-12-30T15:27",
       "registrar": "MUFG Intime India Private Limited",
       "lead_managers": [
         "Pantomath Capital Advisors Private Limited"
@@ -26570,12 +26588,21 @@
           "snii": 10.56,
           "retail": 3.98,
           "total": 4.56
+        },
+        {
+          "at": "2026-12-30T15:31+05:30",
+          "qib": 1.1,
+          "nii": 12.67,
+          "bnii": 13.1,
+          "snii": 11.81,
+          "retail": 4.16,
+          "total": 5.14
         }
       ],
       "series": "EQ",
       "nse_status": "Active",
       "shares_offered": 29685953.0,
-      "updated_on": "2026-12-30T15:15+05:30",
+      "updated_on": "2026-12-30T15:31+05:30",
       "drhp_url": "https://www.bseindia.com/corporates/download/301711/IPO%20Prior/DRHPREVISED_20250930234426.pdf",
       "sector": "Electrical Cables and Conductors",
       "issue_split": {
@@ -26960,7 +26987,7 @@
       "sub_asof": "2026-12-25T13:38",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-30T15:15"
+        "at": "2026-12-30T15:31"
       },
       "gmp_sources": [],
       "gmp_history": [],
