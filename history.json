@@ -1,7 +1,7 @@
 {
  "year": 2026,
  "bse_as_of": "2026-12-04T10:42+05:30",
- "nse_as_of": "2026-12-30T00:01+05:30",
+ "nse_as_of": "2026-12-31T00:01+05:30",
  "rows": [
   {
    "name": "Conceptia Technologies",
@@ -11,7 +11,7 @@
    "exchange": "SME",
    "live": true,
    "id": "conceptia",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-28",
    "close": "2026-12-30",
    "price": 81,
@@ -25,7 +25,7 @@
    "exchange": "SME",
    "live": true,
    "id": "transline",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-28",
    "close": "2026-12-30",
    "price": 265,
@@ -39,7 +39,7 @@
    "exchange": "SME",
    "live": true,
    "id": "sfil",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-28",
    "close": "2026-12-30",
    "price": 57,
@@ -53,7 +53,7 @@
    "exchange": "SME",
    "live": true,
    "id": "oswalcable",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-28",
    "close": "2026-12-30",
    "price": 106,
@@ -67,12 +67,11 @@
    "exchange": "BSE SME",
    "live": true,
    "id": "utazzo-services",
-   "status": "closing_today",
+   "status": "closed",
    "open": "2026-12-28",
    "close": "2026-12-30",
    "price": 63,
-   "price_low": null,
-   "unconfirmed": true
+   "price_low": null
   },
   {
    "name": "NDR InvIT Trust InvIT",
@@ -82,7 +81,7 @@
    "exchange": "NSE · BSE",
    "live": true,
    "id": "ndr-invit-trust-invit",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "price": 145,
@@ -96,7 +95,7 @@
    "exchange": "NSE · BSE",
    "live": true,
    "id": "ndr-invit-trust-not-for-retails",
-   "status": "closed",
+   "status": "listed",
    "open": "2026-12-18",
    "close": "2026-12-22",
    "price": 145,
@@ -215,20 +214,6 @@
    "status": "listed"
   },
   {
-   "name": "Dasra Healthcare",
-   "segment": "SME",
-   "symbol": "DASRA",
-   "open": "2026-12-15",
-   "close": "2026-12-17",
-   "listing": "2026-12-22",
-   "price": 194,
-   "price_low": 184,
-   "exchange": "NSE Emerge",
-   "live": true,
-   "id": "dasra",
-   "status": "listed"
-  },
-  {
    "name": "Alps Digital Devices",
    "segment": "SME",
    "symbol": "ADD",
@@ -240,6 +225,20 @@
    "exchange": "NSE Emerge",
    "live": true,
    "id": "add",
+   "status": "listed"
+  },
+  {
+   "name": "Dasra Healthcare",
+   "segment": "SME",
+   "symbol": "DASRA",
+   "open": "2026-12-15",
+   "close": "2026-12-17",
+   "listing": "2026-12-22",
+   "price": 194,
+   "price_low": 184,
+   "exchange": "NSE Emerge",
+   "live": true,
+   "id": "dasra",
    "status": "listed"
   },
   {
@@ -2275,19 +2274,6 @@
    "status": "listed"
   },
   {
-   "name": "Kheria Autocomp",
-   "segment": "SME",
-   "symbol": "KHERIAAUTO",
-   "open": "2026-09-17",
-   "close": "2026-09-21",
-   "listing": "2026-09-24",
-   "price": 101,
-   "price_low": 96,
-   "exchange": "NSE Emerge",
-   "id": "kheria-autocomp",
-   "status": "listed"
-  },
-  {
    "name": "SpectraA Technology Solutions",
    "segment": "SME",
    "symbol": "SPECTRAA",
@@ -2298,6 +2284,19 @@
    "price_low": 112,
    "exchange": "NSE Emerge",
    "id": "spectraa-technology-solutions",
+   "status": "listed"
+  },
+  {
+   "name": "Kheria Autocomp",
+   "segment": "SME",
+   "symbol": "KHERIAAUTO",
+   "open": "2026-09-17",
+   "close": "2026-09-21",
+   "listing": "2026-09-24",
+   "price": 101,
+   "price_low": 96,
+   "exchange": "NSE Emerge",
+   "id": "kheria-autocomp",
    "status": "listed"
   },
   {
@@ -2987,19 +2986,6 @@
    "status": "listed"
   },
   {
-   "name": "Ashutosh Fibre",
-   "segment": "SME",
-   "symbol": "ASHUTOSH",
-   "open": "2026-08-31",
-   "close": "2026-09-02",
-   "listing": "2026-09-07",
-   "price": 92,
-   "price_low": 87,
-   "exchange": "NSE Emerge",
-   "id": "ashutosh-fibre",
-   "status": "listed"
-  },
-  {
    "name": "Shanti Inorganics",
    "segment": "SME",
    "symbol": "SHANTIINOR",
@@ -3010,6 +2996,19 @@
    "price_low": 79,
    "exchange": "NSE Emerge",
    "id": "shanti-inorganics",
+   "status": "listed"
+  },
+  {
+   "name": "Ashutosh Fibre",
+   "segment": "SME",
+   "symbol": "ASHUTOSH",
+   "open": "2026-08-31",
+   "close": "2026-09-02",
+   "listing": "2026-09-07",
+   "price": 92,
+   "price_low": 87,
+   "exchange": "NSE Emerge",
+   "id": "ashutosh-fibre",
    "status": "listed"
   },
   {
@@ -3206,19 +3205,6 @@
    "status": "listed"
   },
   {
-   "name": "Madhur Knit Crafts",
-   "segment": "SME",
-   "symbol": "MADHURKNIT",
-   "open": "2026-08-24",
-   "close": "2026-08-27",
-   "listing": "2026-09-01",
-   "price": 100,
-   "price_low": 95,
-   "exchange": "NSE Emerge",
-   "id": "madhur-knit-crafts",
-   "status": "listed"
-  },
-  {
    "name": "ABH Healthcare",
    "segment": "SME",
    "symbol": "ABH",
@@ -3229,6 +3215,19 @@
    "price_low": 96,
    "exchange": "NSE Emerge",
    "id": "abh-healthcare",
+   "status": "listed"
+  },
+  {
+   "name": "Madhur Knit Crafts",
+   "segment": "SME",
+   "symbol": "MADHURKNIT",
+   "open": "2026-08-24",
+   "close": "2026-08-27",
+   "listing": "2026-09-01",
+   "price": 100,
+   "price_low": 95,
+   "exchange": "NSE Emerge",
+   "id": "madhur-knit-crafts",
    "status": "listed"
   },
   {
@@ -6451,5 +6450,5 @@
    "status": "listed"
   }
  ],
- "generated_at": "2026-12-30T00:01+05:30"
+ "generated_at": "2026-12-31T00:01+05:30"
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T23:45+05:30",
+  "generated_at": "2026-12-31T00:01+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-30T23:45+05:30",
+    "nse_ok_at": "2026-12-31T00:01+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -12206,9 +12206,9 @@
       "updated_on": "2026-12-14T18:15+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 1.75,
-          "at": "2026-12-15T09:15"
+          "source": "Tracker C",
+          "gmp": 3,
+          "at": "2026-12-17T06:37"
         },
         {
           "source": "Tracker B",
@@ -12216,9 +12216,9 @@
           "at": "2026-12-16T23:56"
         },
         {
-          "source": "Tracker C",
-          "gmp": 3,
-          "at": "2026-12-17T06:37"
+          "source": "Tracker D",
+          "gmp": 1.75,
+          "at": "2026-12-15T09:15"
         }
       ],
       "gmp_history": [
@@ -13160,9 +13160,9 @@
       "updated_on": "2026-12-14T18:15+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 94,
-          "at": "2026-12-15T09:15"
+          "source": "Tracker B",
+          "gmp": 102,
+          "at": "2026-12-16T23:56"
         },
         {
           "source": "Tracker C",
@@ -13170,9 +13170,9 @@
           "at": "2026-12-17T06:37"
         },
         {
-          "source": "Tracker B",
-          "gmp": 102,
-          "at": "2026-12-16T23:56"
+          "source": "Tracker D",
+          "gmp": 94,
+          "at": "2026-12-15T09:15"
         }
       ],
       "gmp_history": [
@@ -14123,6 +14123,11 @@
       "updated_on": "2026-12-15T21:45+05:30",
       "gmp_sources": [
         {
+          "source": "Tracker B",
+          "gmp": 49,
+          "at": "2026-12-18T17:01"
+        },
+        {
           "source": "Tracker D",
           "gmp": 46,
           "at": "2026-12-16T09:15"
@@ -14131,11 +14136,6 @@
           "source": "Tracker C",
           "gmp": 49,
           "at": "2026-12-17T06:37"
-        },
-        {
-          "source": "Tracker B",
-          "gmp": 49,
-          "at": "2026-12-18T17:01"
         }
       ],
       "gmp_history": [
@@ -19767,7 +19767,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-30T23:45"
+        "at": "2026-12-31T00:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -21865,7 +21865,7 @@
         {
           "source": "Tracker D",
           "gmp": 7.75,
-          "at": "2026-12-30T22:01"
+          "at": "2026-12-31T00:01"
         }
       ],
       "gmp_history": [
@@ -21923,7 +21923,7 @@
       "gmp_high": 16,
       "exchange": "SME",
       "gmp": 7.75,
-      "gmp_asof": "2026-12-30T22:01",
+      "gmp_asof": "2026-12-31T00:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 5.46,
       "gmp_spread": {
@@ -22847,7 +22847,7 @@
         {
           "source": "Tracker D",
           "gmp": 1.5,
-          "at": "2026-12-30T22:01"
+          "at": "2026-12-31T00:01"
         }
       ],
       "gmp_history": [
@@ -22909,7 +22909,7 @@
       "gmp_high": 26.1,
       "exchange": "SME",
       "gmp": 1.5,
-      "gmp_asof": "2026-12-30T22:01",
+      "gmp_asof": "2026-12-31T00:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 1.53,
       "gmp_spread": {
@@ -23768,7 +23768,7 @@
         {
           "source": "Tracker D",
           "gmp": 3,
-          "at": "2026-12-30T22:01"
+          "at": "2026-12-31T00:01"
         },
         {
           "source": "Tracker B",
@@ -23777,14 +23777,6 @@
         }
       ],
       "gmp_history": [
-        {
-          "date": "2026-12-19",
-          "gmp": 7
-        },
-        {
-          "date": "2026-12-20",
-          "gmp": 7
-        },
         {
           "date": "2026-12-21",
           "gmp": 7
@@ -23795,39 +23787,47 @@
         },
         {
           "date": "2026-12-23",
-          "gmp": 4.75
+          "gmp": 11
         },
         {
           "date": "2026-12-24",
-          "gmp": 3
+          "gmp": 10
         },
         {
           "date": "2026-12-25",
-          "gmp": 3
+          "gmp": 10
         },
         {
           "date": "2026-12-26",
-          "gmp": 3
+          "gmp": 10
+        },
+        {
+          "date": "2026-12-27",
+          "gmp": 10
         },
         {
           "date": "2026-12-28",
-          "gmp": 2
+          "gmp": 10
         },
         {
           "date": "2026-12-29",
-          "gmp": 3
+          "gmp": 2
         },
         {
           "date": "2026-12-30",
           "gmp": 3
+        },
+        {
+          "date": "2026-12-31",
+          "gmp": 3
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 2,
       "gmp_high": 11,
       "exchange": "SME",
       "gmp": 3,
-      "gmp_asof": "2026-12-30T22:01",
+      "gmp_asof": "2026-12-31T00:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 2.21,
       "gmp_spread": {
@@ -23841,7 +23841,7 @@
         "dir": "steady",
         "change": 1,
         "days": 3,
-        "since": "2026-12-28"
+        "since": "2026-12-29"
       },
       "status": "listed",
       "unconfirmed": false
@@ -24718,7 +24718,7 @@
         {
           "source": "Tracker D",
           "gmp": 2.75,
-          "at": "2026-12-30T22:01"
+          "at": "2026-12-31T00:01"
         },
         {
           "source": "Tracker B",
@@ -24728,52 +24728,52 @@
       ],
       "gmp_history": [
         {
-          "date": "2026-12-21",
-          "gmp": 18
-        },
-        {
           "date": "2026-12-22",
           "gmp": 18
         },
         {
           "date": "2026-12-23",
-          "gmp": 18
+          "gmp": 19
         },
         {
           "date": "2026-12-24",
-          "gmp": 16
+          "gmp": 19
         },
         {
           "date": "2026-12-25",
-          "gmp": 16
+          "gmp": 14
         },
         {
           "date": "2026-12-26",
-          "gmp": 14.5
+          "gmp": 14
         },
         {
           "date": "2026-12-27",
-          "gmp": 14.25
+          "gmp": 14
         },
         {
           "date": "2026-12-28",
-          "gmp": 5
+          "gmp": 11
         },
         {
           "date": "2026-12-29",
-          "gmp": 2.75
+          "gmp": 5
         },
         {
           "date": "2026-12-30",
           "gmp": 2.75
+        },
+        {
+          "date": "2026-12-31",
+          "gmp": 2.75
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 2.5,
       "gmp_high": 19,
       "exchange": "SME",
       "gmp": 2.75,
-      "gmp_asof": "2026-12-30T22:01",
+      "gmp_asof": "2026-12-31T00:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 1.04,
       "gmp_spread": {
@@ -24787,9 +24787,9 @@
         "dir": "steady",
         "change": -2.25,
         "days": 3,
-        "since": "2026-12-28"
+        "since": "2026-12-29"
       },
-      "status": "closing_today",
+      "status": "closed",
       "news": [
         {
           "date": "2026-12-30",
@@ -24936,7 +24936,7 @@
         {
           "source": "Tracker D",
           "gmp": 45,
-          "at": "2026-12-30T21:45"
+          "at": "2026-12-31T00:01"
         },
         {
           "source": "Tracker B",
@@ -24980,6 +24980,10 @@
         {
           "date": "2026-12-30",
           "gmp": 45
+        },
+        {
+          "date": "2026-12-31",
+          "gmp": 45
         }
       ],
       "history_source": "Tracker D",
@@ -24987,7 +24991,7 @@
       "gmp_high": 50,
       "exchange": "SME",
       "gmp": 45,
-      "gmp_asof": "2026-12-30T21:45",
+      "gmp_asof": "2026-12-31T00:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 55.56,
       "gmp_spread": {
@@ -24999,11 +25003,11 @@
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -5,
+        "change": -1,
         "days": 3,
-        "since": "2026-12-28"
+        "since": "2026-12-29"
       },
-      "status": "closing_today",
+      "status": "closed",
       "news": [
         {
           "date": "2026-12-28",
@@ -25993,7 +25997,7 @@
       "gmp_asof": "2026-12-28T18:00",
       "gmp_source_latest": "Tracker B",
       "gmp_pct": 5.26,
-      "status": "closing_today",
+      "status": "closed",
       "news": [
         {
           "date": "2026-12-30",
@@ -26904,7 +26908,7 @@
         {
           "source": "Tracker D",
           "gmp": 2,
-          "at": "2026-12-30T21:01"
+          "at": "2026-12-31T00:01"
         },
         {
           "source": "Tracker B",
@@ -26914,24 +26918,20 @@
       ],
       "gmp_history": [
         {
-          "date": "2026-12-24",
-          "gmp": 1.75
-        },
-        {
           "date": "2026-12-25",
-          "gmp": 5.47
+          "gmp": 4.94
         },
         {
           "date": "2026-12-26",
-          "gmp": 5.47
+          "gmp": 4.94
         },
         {
           "date": "2026-12-27",
-          "gmp": 5.47
+          "gmp": 4.94
         },
         {
           "date": "2026-12-28",
-          "gmp": 4
+          "gmp": 6
         },
         {
           "date": "2026-12-29",
@@ -26939,15 +26939,19 @@
         },
         {
           "date": "2026-12-30",
-          "gmp": 1.5
+          "gmp": 2
+        },
+        {
+          "date": "2026-12-31",
+          "gmp": 2
         }
       ],
-      "history_source": "Tracker B",
+      "history_source": "Tracker D",
       "gmp_low": 1,
       "gmp_high": 6.74,
       "exchange": "SME",
       "gmp": 2,
-      "gmp_asof": "2026-12-30T21:01",
+      "gmp_asof": "2026-12-31T00:01",
       "gmp_source_latest": "Tracker D",
       "gmp_pct": 1.89,
       "gmp_spread": {
@@ -26958,12 +26962,12 @@
         "diff_pct_of_price": 0.47
       },
       "gmp_trend": {
-        "dir": "falling",
-        "change": -2.5,
+        "dir": "steady",
+        "change": 0,
         "days": 3,
-        "since": "2026-12-28"
+        "since": "2026-12-29"
       },
-      "status": "closing_today",
+      "status": "closed",
       "news": [
         {
           "date": "2026-12-30",
@@ -27249,7 +27253,7 @@
       "sub_asof": "2026-12-25T13:38",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-30T23:45"
+        "at": "2026-12-31T00:01"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -27274,27 +27278,7 @@
       "gmp_history": [],
       "gmp": null,
       "gmp_pct": null,
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-30",
-          "source": "cnbctv18.com",
-          "title": "NDR InvIT Trust aims to sustain 20% returns through distributions, asset growth",
-          "url": "https://www.cnbctv18.com/market/ndr-invit-trust-targets-returns-through-distributions-asset-growth-amrutesh-reddy-alpha-article-20062622.htm"
-        },
-        {
-          "date": "2026-12-30",
-          "source": "cnbctv18.com",
-          "title": "Warehousing demand to support NDR InvIT growth as trust expands asset base: Director Amrutesh Reddy",
-          "url": "https://www.cnbctv18.com/videos/market/ndr-invit-trust-warehousing-aum-growth-amrutesh-reddy-20062641.htm"
-        },
-        {
-          "date": "2026-12-30",
-          "source": "freepressjournal.in",
-          "title": "Palghar Farmer Awards 2027: ATMA Invites Applications From Farmers For Agricultural Excellence, Deadline January 30",
-          "url": "https://www.freepressjournal.in/mumbai/palghar-farmer-awards-2027-atma-invites-applications-from-farmers-for-agricultural-excellence-deadline-january-30"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -27340,33 +27324,7 @@
       "gmp_history": [],
       "gmp": null,
       "gmp_pct": null,
-      "status": "closed",
-      "news": [
-        {
-          "date": "2026-12-30",
-          "source": "cnbctv18.com",
-          "title": "NDR InvIT Trust aims to sustain 20% returns through distributions, asset growth",
-          "url": "https://www.cnbctv18.com/market/ndr-invit-trust-targets-returns-through-distributions-asset-growth-amrutesh-reddy-alpha-article-20062622.htm"
-        },
-        {
-          "date": "2026-12-30",
-          "source": "cnbctv18.com",
-          "title": "Warehousing demand to support NDR InvIT growth as trust expands asset base: Director Amrutesh Reddy",
-          "url": "https://www.cnbctv18.com/videos/market/ndr-invit-trust-warehousing-aum-growth-amrutesh-reddy-20062641.htm"
-        },
-        {
-          "date": "2026-12-30",
-          "source": "freepressjournal.in",
-          "title": "Palghar Farmer Awards 2027: ATMA Invites Applications From Farmers For Agricultural Excellence, Deadline January 30",
-          "url": "https://www.freepressjournal.in/mumbai/palghar-farmer-awards-2027-atma-invites-applications-from-farmers-for-agricultural-excellence-deadline-january-30"
-        },
-        {
-          "date": "2026-12-30",
-          "source": "Mint",
-          "title": "Yes Bank shares: How fundraise plan and SMFG stake hike are impacting the stock and what’s next for investors? Decoded",
-          "url": "https://www.livemint.com/market/stock-market-news/yes-bank-shares-how-fundraise-plan-and-smfg-stake-hike-are-impacting-the-stock-and-what-s-next-for-investors-decoded-11798622475657.html"
-        }
-      ],
+      "status": "listed",
       "unconfirmed": false
     },
     {
@@ -27462,8 +27420,8 @@
         "days": 3,
         "since": "2026-12-23"
       },
-      "status": "closing_today",
-      "unconfirmed": true
+      "status": "closed",
+      "unconfirmed": false
     }
   ]
 }
