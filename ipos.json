@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T09:31+05:30",
+  "generated_at": "2026-12-30T09:45+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-30T09:31+05:30",
+    "nse_ok_at": "2026-12-30T09:45+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -9173,11 +9173,6 @@
       "updated_on": "2026-12-11T23:31+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 0.5,
-          "at": "2026-12-14T06:15"
-        },
-        {
           "source": "Tracker C",
           "gmp": 0.5,
           "at": "2026-12-16T09:02"
@@ -9186,6 +9181,11 @@
           "source": "Tracker B",
           "gmp": 0.5,
           "at": "2026-12-16T18:41"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 0.5,
+          "at": "2026-12-14T06:15"
         }
       ],
       "gmp_history": [
@@ -10441,11 +10441,6 @@
       "updated_on": "2026-12-11T23:31+05:30",
       "gmp_sources": [
         {
-          "source": "Tracker D",
-          "gmp": 0.9,
-          "at": "2026-12-14T06:15"
-        },
-        {
           "source": "Tracker C",
           "gmp": -3,
           "at": "2026-12-16T09:02"
@@ -10454,6 +10449,11 @@
           "source": "Tracker B",
           "gmp": -3,
           "at": "2026-12-16T09:11"
+        },
+        {
+          "source": "Tracker D",
+          "gmp": 0.9,
+          "at": "2026-12-14T06:15"
         }
       ],
       "gmp_history": [
@@ -19755,7 +19755,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-30T09:31"
+        "at": "2026-12-30T09:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -20870,7 +20870,7 @@
     {
       "id": "ecofuel",
       "name": "Eco Fuel Systems (India)",
-      "lot": 2400,
+      "lot": 600,
       "size_cr": 64.83,
       "boa": "2026-12-24",
       "listing": "2026-12-29",
@@ -24396,41 +24396,41 @@
         "ofs_cr": 429.07
       },
       "reservation_detail": {
-        "qib": {
-          "shares": 8095750,
-          "pct": 50.0
-        },
         "anchor": {
-          "shares": 4857450,
-          "pct": 30.0
-        },
-        "qib_ex_anchor": {
-          "shares": 3238300,
-          "pct": 20.0
-        },
-        "nii": {
-          "shares": 2428725,
-          "pct": 15.0
+          "pct": 30.0,
+          "shares": 4857450
         },
         "bnii": {
-          "shares": 1619150,
-          "pct": 10.0
+          "pct": 10.0,
+          "shares": 1619150
         },
-        "snii": {
-          "shares": 809575,
-          "pct": 5.0
+        "nii": {
+          "pct": 15.0,
+          "shares": 2428725
+        },
+        "qib": {
+          "pct": 50.0,
+          "shares": 8095750
+        },
+        "qib_ex_anchor": {
+          "pct": 20.0,
+          "shares": 3238300
         },
         "retail": {
-          "shares": 5667025,
-          "pct": 35.0
+          "pct": 35.0,
+          "shares": 5667025
+        },
+        "snii": {
+          "pct": 5.0,
+          "shares": 809575
         }
       },
       "anchor_shares": 4857450,
       "gmp_sources": [
         {
           "source": "Tracker D",
-          "gmp": 5,
-          "at": "2026-12-30T09:01"
+          "gmp": 2.5,
+          "at": "2026-12-30T09:45"
         },
         {
           "source": "Tracker B",
@@ -24473,27 +24473,27 @@
         },
         {
           "date": "2026-12-30",
-          "gmp": 5
+          "gmp": 2.5
         }
       ],
       "history_source": "Tracker D",
-      "gmp_low": 2.75,
+      "gmp_low": 2.5,
       "gmp_high": 19,
       "exchange": "SME",
-      "gmp": 5,
-      "gmp_asof": "2026-12-30T09:01",
+      "gmp": 2.5,
+      "gmp_asof": "2026-12-30T09:45",
       "gmp_source_latest": "Tracker D",
-      "gmp_pct": 1.89,
+      "gmp_pct": 0.94,
       "gmp_spread": {
-        "min": 2.75,
-        "max": 5,
-        "diff": 2.25,
+        "min": 2.5,
+        "max": 2.75,
+        "diff": 0.25,
         "n": 2,
-        "diff_pct_of_price": 0.85
+        "diff_pct_of_price": 0.09
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -6,
+        "change": -8.5,
         "days": 3,
         "since": "2026-12-28"
       },
@@ -24542,7 +24542,7 @@
         "total": 195.63
       },
       "sub_basis": "Tracker B",
-      "sub_asof": "2026-12-30T09:25",
+      "sub_asof": "2026-12-30T09:45",
       "registrar": "Integrated Registry Management Services Private Limited",
       "lead_managers": [
         "GYR Capital Advisors Private Limited"
@@ -24581,56 +24581,56 @@
         "ofs_cr": 0.0
       },
       "reservation_detail": {
-        "qib": {
-          "shares": 1228800,
-          "pct": 47.23
-        },
         "anchor": {
-          "shares": 736000,
-          "pct": 28.29
-        },
-        "qib_ex_anchor": {
-          "shares": 492800,
-          "pct": 18.94
-        },
-        "nii": {
-          "shares": 374400,
-          "pct": 14.39
+          "pct": 28.29,
+          "shares": 736000
         },
         "bnii": {
-          "shares": 249600,
-          "pct": 9.59
-        },
-        "snii": {
-          "shares": 124800,
-          "pct": 4.8
-        },
-        "retail": {
-          "shares": 867200,
-          "pct": 33.33
+          "pct": 9.59,
+          "shares": 249600
         },
         "market_maker": {
-          "shares": 131200,
-          "pct": 5.04
+          "pct": 5.04,
+          "shares": 131200
+        },
+        "nii": {
+          "pct": 14.39,
+          "shares": 374400
+        },
+        "qib": {
+          "pct": 47.23,
+          "shares": 1228800
+        },
+        "qib_ex_anchor": {
+          "pct": 18.94,
+          "shares": 492800
+        },
+        "retail": {
+          "pct": 33.33,
+          "shares": 867200
+        },
+        "snii": {
+          "pct": 4.8,
+          "shares": 124800
         }
       },
       "anchor_shares": 736000,
       "uses": [
         {
-          "use": "Capital",
-          "cr": 9.9
+          "cr": 9.9,
+          "use": "Capital"
         },
         {
-          "use": "Borrowings",
-          "cr": 6.5
+          "cr": 6.5,
+          "use": "Borrowings"
         }
       ],
       "lot_basis": "tracker",
       "gmp_sources": [
         {
           "source": "Tracker D",
-          "gmp": 46,
-          "at": "2026-12-30T09:01"
+          "gmp": 45,
+          "at": "2026-12-30T09:45"
         },
         {
           "source": "Tracker B",
@@ -24673,27 +24673,27 @@
         },
         {
           "date": "2026-12-30",
-          "gmp": 46
+          "gmp": 45
         }
       ],
       "history_source": "Tracker D",
       "gmp_low": 20,
       "gmp_high": 50,
       "exchange": "SME",
-      "gmp": 46,
-      "gmp_asof": "2026-12-30T09:01",
+      "gmp": 45,
+      "gmp_asof": "2026-12-30T09:45",
       "gmp_source_latest": "Tracker D",
-      "gmp_pct": 56.79,
+      "gmp_pct": 55.56,
       "gmp_spread": {
         "min": 45,
-        "max": 46,
-        "diff": 1,
+        "max": 45,
+        "diff": 0,
         "n": 2,
-        "diff_pct_of_price": 1.23
+        "diff_pct_of_price": 0.0
       },
       "gmp_trend": {
         "dir": "falling",
-        "change": -4,
+        "change": -5,
         "days": 3,
         "since": "2026-12-28"
       },
@@ -26346,7 +26346,7 @@
       "sub_asof": "2026-12-25T13:38",
       "gmp_watch": {
         "sources": 2,
-        "at": "2026-12-30T09:31"
+        "at": "2026-12-30T09:45"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -26472,8 +26472,8 @@
       "sub_basis": "Tracker B",
       "sub_asof": "2026-12-23T17:21",
       "gmp_watch": {
-        "sources": 2,
-        "at": "2026-12-30T09:31"
+        "sources": 1,
+        "at": "2026-12-29T12:00"
       },
       "gmp_sources": [],
       "gmp_history": [],
