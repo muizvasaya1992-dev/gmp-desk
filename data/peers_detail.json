@@ -49,15 +49,41 @@
   }
  },
  "nexa-defence-i": {
-  "at": "2026-12-31T16:31+05:30",
+  "at": "2026-12-31T22:31+05:30",
   "detail": {
-   "sub": {
-    "employee": 0.1,
-    "nii": 0.01,
-    "qib": 960.44,
-    "retail": 1.77,
-    "shareholders": 1.89,
-    "total": 0.1
+   "reservation": {
+    "anchor": {
+     "pct": 27.88,
+     "shares": 938000
+    },
+    "bnii": {
+     "pct": 9.63,
+     "shares": 324000
+    },
+    "market_maker": {
+     "pct": 6.0,
+     "shares": 202000
+    },
+    "nii": {
+     "pct": 14.45,
+     "shares": 486000
+    },
+    "qib": {
+     "pct": 46.55,
+     "shares": 1566000
+    },
+    "qib_ex_anchor": {
+     "pct": 18.67,
+     "shares": 628000
+    },
+    "retail": {
+     "pct": 33.0,
+     "shares": 1110000
+    },
+    "snii": {
+     "pct": 4.82,
+     "shares": 162000
+    }
    },
    "uses": [
     {
