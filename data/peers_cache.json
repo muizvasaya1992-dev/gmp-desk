@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2027-01-01T04:01+05:30",
+  "fetched_at": "2027-01-01T04:13+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -1220,7 +1220,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2027-01-01T04:01+05:30",
+  "fetched_at": "2027-01-01T04:13+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1383,44 +1383,44 @@
     "detail_url": "https://ipoindex.in/ipo/shriram-food-industry-ipo/",
     "live": true,
     "detail": {
-     "sub": {
-      "total": 12.53,
-      "qib": 23.03,
-      "nii": 24.68,
-      "retail": 7.36,
-      "employee": 9.24
-     },
-     "sub_at": "2026-12-30T17:41",
      "reservation": {
-      "qib": {
-       "shares": 263000,
-       "pct": 1.0
-      },
-      "nii": {
-       "shares": 7627000,
-       "pct": 28.89
-      },
       "bnii": {
-       "shares": 5084667,
-       "pct": 19.26
-      },
-      "snii": {
-       "shares": 2542333,
-       "pct": 9.63
-      },
-      "retail": {
-       "shares": 18410000,
-       "pct": 69.73
+       "pct": 19.26,
+       "shares": 5084667
       },
       "employee": {
-       "shares": 100000,
-       "pct": 0.38
+       "pct": 0.38,
+       "shares": 100000
+      },
+      "nii": {
+       "pct": 28.89,
+       "shares": 7627000
+      },
+      "qib": {
+       "pct": 1.0,
+       "shares": 263000
+      },
+      "retail": {
+       "pct": 69.73,
+       "shares": 18410000
+      },
+      "snii": {
+       "pct": 9.63,
+       "shares": 2542333
       }
      },
+     "sub": {
+      "employee": 9.24,
+      "nii": 24.68,
+      "qib": 23.03,
+      "retail": 7.36,
+      "total": 12.53
+     },
+     "sub_at": "2026-12-30T17:41",
      "uses": [
       {
-       "use": "Debt",
-       "cr": 70.0
+       "cr": 70.0,
+       "use": "Debt"
       }
      ]
     }
