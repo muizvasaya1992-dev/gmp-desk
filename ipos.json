@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:01+05:30",
+  "generated_at": "2026-12-31T19:15+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2026-12-31T19:01+05:30",
+    "nse_ok_at": "2026-12-31T19:15+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -19755,7 +19755,7 @@
       "sector": "Residential, Commercial Projects",
       "gmp_watch": {
         "sources": 1,
-        "at": "2026-12-31T19:01"
+        "at": "2026-12-31T19:15"
       },
       "gmp_sources": [],
       "gmp_history": [],
@@ -26929,44 +26929,44 @@
         "ofs_cr": 135.0
       },
       "reservation_detail": {
-        "qib": {
-          "shares": 24622730,
-          "pct": 54.55
-        },
         "anchor": {
-          "shares": 12311365,
-          "pct": 27.27
-        },
-        "qib_ex_anchor": {
-          "shares": 12311365,
-          "pct": 27.27
-        },
-        "nii": {
-          "shares": 6155682,
-          "pct": 13.64
+          "pct": 27.27,
+          "shares": 12311365
         },
         "bnii": {
-          "shares": 4103788,
-          "pct": 9.09
+          "pct": 9.09,
+          "shares": 4103788
         },
-        "snii": {
-          "shares": 2051894,
-          "pct": 4.55
+        "nii": {
+          "pct": 13.64,
+          "shares": 6155682
+        },
+        "qib": {
+          "pct": 54.55,
+          "shares": 24622730
+        },
+        "qib_ex_anchor": {
+          "pct": 27.27,
+          "shares": 12311365
         },
         "retail": {
-          "shares": 14363260,
-          "pct": 31.82
+          "pct": 31.82,
+          "shares": 14363260
+        },
+        "snii": {
+          "pct": 4.55,
+          "shares": 2051894
         }
       },
       "anchor_shares": 12311365,
       "uses": [
         {
-          "use": "Expense",
-          "cr": 178.74
+          "cr": 178.74,
+          "use": "Expense"
         },
         {
-          "use": "Debt",
-          "cr": 48.0
+          "cr": 48.0,
+          "use": "Debt"
         }
       ],
       "gmp_sources": [
