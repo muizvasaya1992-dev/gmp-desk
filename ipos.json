@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T12:00+05:30",
+  "generated_at": "2027-01-01T12:15+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2027-01-01T12:00+05:30",
+    "nse_ok_at": "2027-01-01T12:15+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -7290,14 +7290,14 @@
       "bse_ipo_no": "8117",
       "gmp_sources": [
         {
-          "source": "Tracker B",
-          "gmp": 0.5,
-          "at": "2026-12-14T09:11"
-        },
-        {
           "source": "Tracker C",
           "gmp": 0.5,
           "at": "2026-12-14T09:37"
+        },
+        {
+          "source": "Tracker B",
+          "gmp": 0.5,
+          "at": "2026-12-14T09:11"
         }
       ],
       "gmp_history": [
@@ -24707,7 +24707,7 @@
         {
           "source": "Tracker D",
           "gmp": 1.75,
-          "at": "2027-01-01T09:15"
+          "at": "2027-01-01T12:15"
         },
         {
           "source": "Tracker B",
@@ -24770,8 +24770,8 @@
       "gmp_high": 19,
       "exchange": "SME",
       "gmp": 1.75,
-      "gmp_asof": "2027-01-01T12:00",
-      "gmp_source_latest": "Tracker B",
+      "gmp_asof": "2027-01-01T12:15",
+      "gmp_source_latest": "Tracker D",
       "gmp_pct": 0.66,
       "gmp_spread": {
         "min": 1.75,
