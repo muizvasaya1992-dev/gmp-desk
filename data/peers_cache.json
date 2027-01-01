@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2027-01-01T16:22+05:30",
+  "fetched_at": "2027-01-01T16:31+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -1236,7 +1236,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2027-01-01T16:22+05:30",
+  "fetched_at": "2027-01-01T16:31+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1262,47 +1262,47 @@
     "live": true,
     "detail": {
      "reservation": {
-      "anchor": {
-       "pct": 27.88,
-       "shares": 938000
-      },
-      "bnii": {
-       "pct": 9.63,
-       "shares": 324000
-      },
-      "market_maker": {
-       "pct": 6.0,
-       "shares": 202000
-      },
-      "nii": {
-       "pct": 14.45,
-       "shares": 486000
-      },
       "qib": {
-       "pct": 46.55,
-       "shares": 1566000
+       "shares": 1566000,
+       "pct": 46.55
+      },
+      "anchor": {
+       "shares": 938000,
+       "pct": 27.88
       },
       "qib_ex_anchor": {
-       "pct": 18.67,
-       "shares": 628000
+       "shares": 628000,
+       "pct": 18.67
       },
-      "retail": {
-       "pct": 33.0,
-       "shares": 1110000
+      "nii": {
+       "shares": 486000,
+       "pct": 14.45
+      },
+      "bnii": {
+       "shares": 324000,
+       "pct": 9.63
       },
       "snii": {
-       "pct": 4.82,
-       "shares": 162000
+       "shares": 162000,
+       "pct": 4.82
+      },
+      "retail": {
+       "shares": 1110000,
+       "pct": 33.0
+      },
+      "market_maker": {
+       "shares": 202000,
+       "pct": 6.0
       }
      },
      "uses": [
       {
-       "cr": 27.7,
-       "use": "Working Capital"
+       "use": "Working Capital",
+       "cr": 27.7
       },
       {
-       "cr": 2.5,
-       "use": "Capex"
+       "use": "Capex",
+       "cr": 2.5
       }
      ]
     }
