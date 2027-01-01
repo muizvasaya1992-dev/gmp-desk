@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:15+05:30",
+  "generated_at": "2027-01-01T10:31+05:30",
   "dataset": "live",
   "sources": [
     {
@@ -23,7 +23,7 @@
     "fetched_at": "2026-12-04T10:42+05:30"
   },
   "feeds": {
-    "nse_ok_at": "2027-01-01T10:15+05:30",
+    "nse_ok_at": "2027-01-01T10:31+05:30",
     "bse_ok_at": "2026-12-04T10:46+05:30"
   },
   "ipos": [
@@ -19685,7 +19685,7 @@
       "id": "ndrinvit",
       "name": "NDR InvIT Trust",
       "lot": 103,
-      "size_cr": 750.0,
+      "size_cr": null,
       "boa": null,
       "listing": null,
       "anchor": null,
@@ -19752,11 +19752,6 @@
       "nse_status": "Active",
       "shares_offered": 28645845.0,
       "updated_on": "2026-12-22T19:15+05:30",
-      "sector": "Residential, Commercial Projects",
-      "gmp_watch": {
-        "sources": 1,
-        "at": "2027-01-01T10:15"
-      },
       "gmp_sources": [],
       "gmp_history": [],
       "exchange": "SME",
@@ -23907,9 +23902,9 @@
         "Motilal Oswal Investment Advisors Limited"
       ],
       "reservation": {
-        "qib": 50.0,
-        "nii": 15.0,
-        "retail": 35.0
+        "qib": 28.57,
+        "nii": 21.43,
+        "retail": 50.0
       },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_TRANSLINE.zip",
       "retail_max": 200000,
@@ -24714,37 +24709,6 @@
         "fresh_cr": 0.0,
         "ofs_cr": 429.07
       },
-      "reservation_detail": {
-        "anchor": {
-          "pct": 30.0,
-          "shares": 4857450
-        },
-        "bnii": {
-          "pct": 10.0,
-          "shares": 1619150
-        },
-        "nii": {
-          "pct": 15.0,
-          "shares": 2428725
-        },
-        "qib": {
-          "pct": 50.0,
-          "shares": 8095750
-        },
-        "qib_ex_anchor": {
-          "pct": 20.0,
-          "shares": 3238300
-        },
-        "retail": {
-          "pct": 35.0,
-          "shares": 5667025
-        },
-        "snii": {
-          "pct": 5.0,
-          "shares": 809575
-        }
-      },
-      "anchor_shares": 4857450,
       "gmp_sources": [
         {
           "source": "Tracker D",
@@ -24917,61 +24881,15 @@
       "updated_on": "2026-12-30T23:31+05:30",
       "drhp_url": "https://nsearchives.nseindia.com/emerge/corporates/content/AD_IPO_7799_30092026011058.zip",
       "reservation": {
-        "qib": 47.23,
-        "nii": 14.39,
-        "retail": 33.33,
-        "market_maker": 5.04
+        "qib": 49.74,
+        "nii": 15.16,
+        "retail": 35.1
       },
       "sector": "Engineering Services",
       "issue_split": {
         "fresh_cr": 21.07,
         "ofs_cr": 0.0
       },
-      "reservation_detail": {
-        "anchor": {
-          "pct": 28.29,
-          "shares": 736000
-        },
-        "bnii": {
-          "pct": 9.59,
-          "shares": 249600
-        },
-        "market_maker": {
-          "pct": 5.04,
-          "shares": 131200
-        },
-        "nii": {
-          "pct": 14.39,
-          "shares": 374400
-        },
-        "qib": {
-          "pct": 47.23,
-          "shares": 1228800
-        },
-        "qib_ex_anchor": {
-          "pct": 18.94,
-          "shares": 492800
-        },
-        "retail": {
-          "pct": 33.33,
-          "shares": 867200
-        },
-        "snii": {
-          "pct": 4.8,
-          "shares": 124800
-        }
-      },
-      "anchor_shares": 736000,
-      "uses": [
-        {
-          "cr": 9.9,
-          "use": "Capital"
-        },
-        {
-          "cr": 6.5,
-          "use": "Borrowings"
-        }
-      ],
       "lot_basis": "tracker",
       "gmp_sources": [
         {
@@ -25989,38 +25907,6 @@
         "fresh_cr": 120.79,
         "ofs_cr": 29.64
       },
-      "reservation_detail": {
-        "bnii": {
-          "pct": 19.26,
-          "shares": 5084667
-        },
-        "employee": {
-          "pct": 0.38,
-          "shares": 100000
-        },
-        "nii": {
-          "pct": 28.89,
-          "shares": 7627000
-        },
-        "qib": {
-          "pct": 1.0,
-          "shares": 263000
-        },
-        "retail": {
-          "pct": 69.73,
-          "shares": 18410000
-        },
-        "snii": {
-          "pct": 9.63,
-          "shares": 2542333
-        }
-      },
-      "uses": [
-        {
-          "cr": 70.0,
-          "use": "Debt"
-        }
-      ],
       "gmp_sources": [
         {
           "source": "Tracker B",
@@ -26107,9 +25993,9 @@
         "Pantomath Capital Advisors Private Limited"
       ],
       "reservation": {
-        "qib": 54.55,
-        "nii": 13.64,
-        "retail": 31.82
+        "qib": 28.02,
+        "nii": 21.59,
+        "retail": 50.39
       },
       "rhp_url": "https://nsearchives.nseindia.com/content/ipo/RHP_OSWALCABLE.zip",
       "retail_max": 200000,
@@ -26914,47 +26800,6 @@
         "fresh_cr": 300.0,
         "ofs_cr": 135.0
       },
-      "reservation_detail": {
-        "anchor": {
-          "pct": 27.27,
-          "shares": 12311365
-        },
-        "bnii": {
-          "pct": 9.09,
-          "shares": 4103788
-        },
-        "nii": {
-          "pct": 13.64,
-          "shares": 6155682
-        },
-        "qib": {
-          "pct": 54.55,
-          "shares": 24622730
-        },
-        "qib_ex_anchor": {
-          "pct": 27.27,
-          "shares": 12311365
-        },
-        "retail": {
-          "pct": 31.82,
-          "shares": 14363260
-        },
-        "snii": {
-          "pct": 4.55,
-          "shares": 2051894
-        }
-      },
-      "anchor_shares": 12311365,
-      "uses": [
-        {
-          "cr": 178.74,
-          "use": "Expense"
-        },
-        {
-          "cr": 48.0,
-          "use": "Debt"
-        }
-      ],
       "gmp_sources": [
         {
           "source": "Tracker D",

@@ -1,6 +1,6 @@
 {
  "b": {
-  "fetched_at": "2027-01-01T10:15+05:30",
+  "fetched_at": "2027-01-01T10:31+05:30",
   "records": [
    {
     "src": "Tracker B",
@@ -1220,7 +1220,7 @@
   ]
  },
  "d": {
-  "fetched_at": "2027-01-01T10:15+05:30",
+  "fetched_at": "2027-01-01T10:31+05:30",
   "records": [
    {
     "src": "Tracker D",
@@ -1246,47 +1246,47 @@
     "live": true,
     "detail": {
      "reservation": {
-      "anchor": {
-       "pct": 27.88,
-       "shares": 938000
-      },
-      "bnii": {
-       "pct": 9.63,
-       "shares": 324000
-      },
-      "market_maker": {
-       "pct": 6.0,
-       "shares": 202000
-      },
-      "nii": {
-       "pct": 14.45,
-       "shares": 486000
-      },
       "qib": {
-       "pct": 46.55,
-       "shares": 1566000
+       "shares": 1566000,
+       "pct": 46.55
+      },
+      "anchor": {
+       "shares": 938000,
+       "pct": 27.88
       },
       "qib_ex_anchor": {
-       "pct": 18.67,
-       "shares": 628000
+       "shares": 628000,
+       "pct": 18.67
       },
-      "retail": {
-       "pct": 33.0,
-       "shares": 1110000
+      "nii": {
+       "shares": 486000,
+       "pct": 14.45
+      },
+      "bnii": {
+       "shares": 324000,
+       "pct": 9.63
       },
       "snii": {
-       "pct": 4.82,
-       "shares": 162000
+       "shares": 162000,
+       "pct": 4.82
+      },
+      "retail": {
+       "shares": 1110000,
+       "pct": 33.0
+      },
+      "market_maker": {
+       "shares": 202000,
+       "pct": 6.0
       }
      },
      "uses": [
       {
-       "cr": 27.7,
-       "use": "Working Capital"
+       "use": "Working Capital",
+       "cr": 27.7
       },
       {
-       "cr": 2.5,
-       "use": "Capex"
+       "use": "Capex",
+       "cr": 2.5
       }
      ]
     }
@@ -1300,7 +1300,7 @@
     "open": null,
     "close": null,
     "boa": null,
-    "listing": "2027-01-04",
+    "listing": null,
     "price": 81.0,
     "price_low": 77.0,
     "size_cr": 21.07,
@@ -1312,53 +1312,7 @@
     "lot": 3200.0,
     "sector": "Aerospace & Defense",
     "detail_url": "https://ipoindex.in/ipo/conceptia-technologies-sme-ipo/",
-    "live": true,
-    "detail": {
-     "reservation": {
-      "anchor": {
-       "pct": 28.29,
-       "shares": 736000
-      },
-      "bnii": {
-       "pct": 9.59,
-       "shares": 249600
-      },
-      "market_maker": {
-       "pct": 5.04,
-       "shares": 131200
-      },
-      "nii": {
-       "pct": 14.39,
-       "shares": 374400
-      },
-      "qib": {
-       "pct": 47.23,
-       "shares": 1228800
-      },
-      "qib_ex_anchor": {
-       "pct": 18.94,
-       "shares": 492800
-      },
-      "retail": {
-       "pct": 33.33,
-       "shares": 867200
-      },
-      "snii": {
-       "pct": 4.8,
-       "shares": 124800
-      }
-     },
-     "uses": [
-      {
-       "cr": 9.9,
-       "use": "Capital"
-      },
-      {
-       "cr": 6.5,
-       "use": "Borrowings"
-      }
-     ]
-    }
+    "live": false
    },
    {
     "src": "Tracker D",
@@ -1369,7 +1323,7 @@
     "open": null,
     "close": null,
     "boa": null,
-    "listing": "2027-01-04",
+    "listing": null,
     "price": 57.0,
     "price_low": 52.0,
     "size_cr": 150.43,
@@ -1381,49 +1335,7 @@
     "lot": 260.0,
     "sector": "Other Food Products",
     "detail_url": "https://ipoindex.in/ipo/shriram-food-industry-ipo/",
-    "live": true,
-    "detail": {
-     "reservation": {
-      "bnii": {
-       "pct": 19.26,
-       "shares": 5084667
-      },
-      "employee": {
-       "pct": 0.38,
-       "shares": 100000
-      },
-      "nii": {
-       "pct": 28.89,
-       "shares": 7627000
-      },
-      "qib": {
-       "pct": 1.0,
-       "shares": 263000
-      },
-      "retail": {
-       "pct": 69.73,
-       "shares": 18410000
-      },
-      "snii": {
-       "pct": 9.63,
-       "shares": 2542333
-      }
-     },
-     "sub": {
-      "employee": 9.24,
-      "nii": 24.68,
-      "qib": 23.03,
-      "retail": 7.36,
-      "total": 12.53
-     },
-     "sub_at": "2026-12-30T17:41",
-     "uses": [
-      {
-       "cr": 70.0,
-       "use": "Debt"
-      }
-     ]
-    }
+    "live": false
    },
    {
     "src": "Tracker D",
@@ -1434,7 +1346,7 @@
     "open": null,
     "close": null,
     "boa": null,
-    "listing": "2027-01-04",
+    "listing": null,
     "price": 265.0,
     "price_low": 252.0,
     "size_cr": 429.07,
@@ -1446,46 +1358,7 @@
     "lot": 56.0,
     "sector": "Software Products",
     "detail_url": "https://ipoindex.in/ipo/transline-technologies-limited-ipo/",
-    "live": true,
-    "detail": {
-     "reservation": {
-      "anchor": {
-       "pct": 30.0,
-       "shares": 4857450
-      },
-      "bnii": {
-       "pct": 10.0,
-       "shares": 1619150
-      },
-      "nii": {
-       "pct": 15.0,
-       "shares": 2428725
-      },
-      "qib": {
-       "pct": 50.0,
-       "shares": 8095750
-      },
-      "qib_ex_anchor": {
-       "pct": 20.0,
-       "shares": 3238300
-      },
-      "retail": {
-       "pct": 35.0,
-       "shares": 5667025
-      },
-      "snii": {
-       "pct": 5.0,
-       "shares": 809575
-      }
-     },
-     "sub": {
-      "nii": 36.42,
-      "qib": 1.64,
-      "retail": 7.85,
-      "total": 12.2
-     },
-     "sub_at": "2026-12-30T17:42"
-    }
+    "live": false
    },
    {
     "src": "Tracker D",
@@ -1496,7 +1369,7 @@
     "open": null,
     "close": null,
     "boa": null,
-    "listing": "2027-01-04",
+    "listing": null,
     "price": 106.0,
     "price_low": 100.0,
     "size_cr": 435.0,
@@ -1508,78 +1381,6 @@
     "lot": 141.0,
     "sector": "Cables - Electricals",
     "detail_url": "https://ipoindex.in/ipo/oswal-cables-limited-ipo/",
-    "live": true,
-    "detail": {
-     "reservation": {
-      "anchor": {
-       "pct": 27.27,
-       "shares": 12311365
-      },
-      "bnii": {
-       "pct": 9.09,
-       "shares": 4103788
-      },
-      "nii": {
-       "pct": 13.64,
-       "shares": 6155682
-      },
-      "qib": {
-       "pct": 54.55,
-       "shares": 24622730
-      },
-      "qib_ex_anchor": {
-       "pct": 27.27,
-       "shares": 12311365
-      },
-      "retail": {
-       "pct": 31.82,
-       "shares": 14363260
-      },
-      "snii": {
-       "pct": 4.55,
-       "shares": 2051894
-      }
-     },
-     "sub": {
-      "nii": 14.59,
-      "qib": 0.97,
-      "retail": 5.09,
-      "total": 5.33
-     },
-     "sub_at": "2026-12-31T11:25",
-     "uses": [
-      {
-       "cr": 178.74,
-       "use": "Expense"
-      },
-      {
-       "cr": 48.0,
-       "use": "Debt"
-      }
-     ]
-    }
-   },
-   {
-    "src": "Tracker D",
-    "slug": "ndr-invit-trust",
-    "name": "NDR InvIT Trust",
-    "segment": "MAIN",
-    "exchange": null,
-    "open": null,
-    "close": null,
-    "boa": null,
-    "listing": null,
-    "price": 145.0,
-    "price_low": 144.0,
-    "size_cr": 750.0,
-    "gmp": 0.0,
-    "gmp_at": null,
-    "sub_total": null,
-    "sub_retail": null,
-    "sub_at": null,
-    "lot": 103.0,
-    "sector": "Residential, Commercial Projects",
-    "detail_url": "https://ipoindex.in/ipo/ndr-invit-trust-ipo/",
     "live": false
    }
   ]
